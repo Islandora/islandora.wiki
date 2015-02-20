@@ -1,5 +1,5 @@
-* Chair: Don Moses
-* Notetaker: Nick Ruest
+* Chair: Nick Ruest
+* Notetaker: Kirsta Stapelfeldt
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
