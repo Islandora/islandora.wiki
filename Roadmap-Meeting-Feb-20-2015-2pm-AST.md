@@ -17,9 +17,11 @@ _Interest Groups_
 * Archival interest group (Melissa) - Melissa is not here - Sara Allain has stepped down as convener. 
 * Documentation interest group (Kirsta) - still meeting monthly. Planning a reorganization for the next release. Questions will go out to the list after internal consensus in the group is reached. 
 * Fedora 4 Interest Group (Nick) - Danny and Nick were at Code4lib last week and managed to get a lot of stuff done. Cleaning documentation and proof of concept for lightening talk. Andrew Woods pulled a bunch of Hydra people together and there was a meeting/working lunch centred around data modelling. In the Hydra context there are many ways of modelling content. The last Hydraconnnect included groups working on a consistent data model, which was then passed to Nick and Danny. Review link to modelling documentation thus far here: https://wiki.duraspace.org/display/FF/Fedora+Community+Data+Model Chef has been ditched as too difficult to maintain in the Fedora 4 context. Moved to Bash/Vagrant. Everything is in the Github repository. 1:00 p.m. Friday meeting next Friday. Mike D has been working on a 3-4 generic, command-line based migration utility between Fedora 3&4. Migration approach (possible) Drupal's event service (series of hooks) watches Fedora through Apache framework. Fedora hooked to watch folder full of foxml. 
-* GIS Interest Group (Melissa or Donald)
+* GIS Interest Group (Melissa or Donald) - nobody here from the meeting. Brief discussion about GIS - Islandora Mapping pulled out of core. 
  
 _Islandora Camp updates_
+
+Melissa not here - 
 
 * [iCampBC](http://islandora.ca/camps/bc2015)
     * Was awesome.
