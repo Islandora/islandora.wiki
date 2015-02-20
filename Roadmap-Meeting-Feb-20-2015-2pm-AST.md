@@ -38,7 +38,10 @@ Melissa not here -
 * CLA's - Community pull requests - do all contributors need CLA's? - to be discussed in the next agenda. We do our due diligence in that a major contribution requires CLA, and all component managers should be covered. Need to determine who has signed what. 
 
 * Roundtable
-    
+  
+David - right after the call we're designing and developing audit service for Fedora 4. Lots of discussion at Code4Lib. Hoping that Roadmap will put forward use cases and hoping that March/April development sprint will move this feature in Fedora 4 forward. Later this year, there will likely be a Fedora 4 training camp. Curriculum for 2-3 day event is being developed. 
+
+Kirsta - showed most recent interface development for Oral Histories - (Edward Garrett) http://larkpie.net/transcripts/node/1/transcript. Hoping for contribution next Fall back to foundation...
      
 ## Closing Remarks
 
