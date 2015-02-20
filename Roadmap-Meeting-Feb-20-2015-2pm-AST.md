@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Kirsta Stapelfeldt, Mark Cooper, David Wilcox
 * Apologies: 
 
 ## Old Business
@@ -13,9 +13,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
         
 _Interest Groups_
 
-* Preservation Interest Group (Donald/Nick) 
-* Archival interest group (Melissa)
-* Documentation interest group (Kirsta)
+* Preservation Interest Group (Donald/Nick) - no big updates since the last meeting. External services working group is going to refocus toward use cases in the Fedora 4 context. 
+* Archival interest group (Melissa) - Melissa is not here - Sara Allain has stepped down as convener. 
+* Documentation interest group (Kirsta) - still meeting monthly. Planning a reorganization for the next release. 
 * Fedora 4 Interest Group (Nick)
 * GIS Interest Group (Melissa or Donald)
  
