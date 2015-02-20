@@ -16,7 +16,7 @@ _Interest Groups_
 * Preservation Interest Group (Donald/Nick) - no big updates since the last meeting. External services working group is going to refocus toward use cases in the Fedora 4 context. 
 * Archival interest group (Melissa) - Melissa is not here - Sara Allain has stepped down as convener. 
 * Documentation interest group (Kirsta) - still meeting monthly. Planning a reorganization for the next release. Questions will go out to the list after internal consensus in the group is reached. 
-* Fedora 4 Interest Group (Nick) - Danny and Nick were at Code4lib last week and managed to get a lot of stuff done. Cleaning documentation and proof of concept for lightening talk. Andrew Woods pulled a bunch of Hydra people together and there was a meeting/working lunch centred around data modelling. In the Hydra context there are many ways of modelling content. The last Hydraconnnect included groups working on a consistent data model, which was then passed to Nick and Danny. Review link here: https://wiki.duraspace.org/display/FF/Fedora+Community+Data+Model
+* Fedora 4 Interest Group (Nick) - Danny and Nick were at Code4lib last week and managed to get a lot of stuff done. Cleaning documentation and proof of concept for lightening talk. Andrew Woods pulled a bunch of Hydra people together and there was a meeting/working lunch centred around data modelling. In the Hydra context there are many ways of modelling content. The last Hydraconnnect included groups working on a consistent data model, which was then passed to Nick and Danny. Review link to modelling documentation thus far here: https://wiki.duraspace.org/display/FF/Fedora+Community+Data+Model
 * GIS Interest Group (Melissa or Donald)
  
 _Islandora Camp updates_
