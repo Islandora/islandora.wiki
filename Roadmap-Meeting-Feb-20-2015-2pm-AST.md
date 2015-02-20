@@ -33,7 +33,7 @@ _Islandora Camp updates_
 
 * Component offer - [Islandora Form Fieldpanel](https://groups.google.com/forum/#!topic/islandora/lPYiva1Y_vI) - Ashok Modi
 * [Islandora Labs offers](https://github.com/Islandora-Labs/islandora/issues/7#issuecomment-75171036) -- LSAP now or later?
-* CLA's - Community pull request - do all contributors need CLA's?
+* CLA's - Community pull requests - do all contributors need CLA's?
 
 * Roundtable
     
