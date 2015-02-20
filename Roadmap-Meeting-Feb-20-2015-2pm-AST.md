@@ -34,7 +34,7 @@ Melissa not here -
 ## New Business
 
 * Component offer - [Islandora Form Fieldpanel](https://groups.google.com/forum/#!topic/islandora/lPYiva1Y_vI) - Ashok Modi <-- will need some review according to the LSAP. Went through the major steps. Readme adheres to standards. Deferred to the next meeting with Melissa. 
-* [Islandora Labs offers](https://github.com/Islandora-Labs/islandora/issues/7#issuecomment-75171036) -- LSAP now or later? 
+* [Islandora Labs offers](https://github.com/Islandora-Labs/islandora/issues/7#issuecomment-75171036) -- LSAP now or later? We can keep it informal at the moment, and when it goes to the normal Github follow regular LSAP process. Should still be reviewed, but don't need entire process. Bring it up in committers. 
 * CLA's - Community pull requests - do all contributors need CLA's? - to be discussed in the next agenda. We do our due diligence in that a major contribution requires CLA, and all component managers should be covered. Need to determine who has signed what. 
 
 * Roundtable
