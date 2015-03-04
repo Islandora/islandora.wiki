@@ -31,7 +31,7 @@ _Islandora Camp updates_
 
 * CLAs
 
-    * Should we publish a public list, like [Hydra](https://wiki.duraspace.org/pages/viewpage.action?title=CLA+submission+list&spaceKey=hydra)?
+    * Should we publish a public list, like [Duraspace](https://wiki.duraspace.org/display/DSP/Contributor+License+Agreements) and [Hydra](https://wiki.duraspace.org/pages/viewpage.action?title=CLA+submission+list&spaceKey=hydra)?
       * If so, where does it live?
     * Message to the community (again, like [Hydra](https://groups.google.com/forum/#!msg/hydra-tech/vLdaZxLn7zg/4AV_6e1517MJ) )
      
