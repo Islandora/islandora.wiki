@@ -32,7 +32,7 @@ _Islandora Camp updates_
 * CLAs
 
     * Should we publish a public list, like [Hydra](https://wiki.duraspace.org/pages/viewpage.action?title=CLA+submission+list&spaceKey=hydra)?
-      * If s0o, where does it live?
+      * If so, where does it live?
     * Message to the community (again, like [Hydra](https://groups.google.com/forum/#!msg/hydra-tech/vLdaZxLn7zg/4AV_6e1517MJ) )
      
 ## New Business
