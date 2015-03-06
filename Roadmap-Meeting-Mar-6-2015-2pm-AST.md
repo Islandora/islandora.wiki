@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Paul Pound, Melissa Anez, Jen Eustis
+* Attending: Paul Pound, Melissa Anez, Jen Eustis, Mark Cooper, Nick Ruest
 * Apologies: 
 
 ## Old Business
@@ -14,8 +14,30 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 
 * Preservation Interest Group (Donald/Nick)
-* Archival interest group (Melissa)
+   * No updates. Concentrating on use cases
+   * PREMIS working group may take an interest in the audit services sprint happening in Fedora 4 
+      * use cases are in place and will be transposed into JIRA tickets for sprint works
+      * This effort will provide an audit log for Fedora 3-> 4 migrations
+      * [PROV-O vs PREMIS](https://wiki.duraspace.org/display/FF/Audit+Service+PROV-O+vs+PREMIS)
+* Archival Interest group (Melissa)
+   * No updates. Need to find new convenor(s). Melissa to put out call on the listserv.
 * Fedora 4 Interest Group (Nick) 
+   * Nick and Danny had a pseudo- sprint during Code4Lib.
+     * Danny did a proof-of-concept and presented at Code4Lib
+     * Tech design docs have bene updated
+     * Codename: Atonement. Trying to fix past mistakes.
+   * Larger group met on Feb 27th
+      * [Report to the community](http://islandora.ca/content/islandorafedora-4-project-update-ii)
+      * Fedora Community (Hydra/Islandora) data model is now the Portland Data Model
+   * Nick used mkdocs to build documentation in Github.
+      * [docs](http://islandora-labs.github.io/islandora/)
+      * [how to make docs](http://islandora-labs.github.io/islandora/technical-documentation/docs-build/)
+   * Devops/vagrant stuff has been updated.
+      * No more chef. Too much overhead.
+      * Now done with plain old bash scripts. Takes about five minutes to deploy.
+   * Focus for the rest of the month is Migration. Danny is 95% on the project starting Monday, and will work with Mike Durbin on migration.
+      * Migration will happen in three parts: top level moves over, simple objects and container objects move over, then children move over.
+     
 * GIS Interest Group (Melissa or Donald) 
  
 _Islandora Camp updates_
