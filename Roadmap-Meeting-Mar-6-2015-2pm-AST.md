@@ -39,6 +39,7 @@ _Interest Groups_
       * Migration will happen in three parts: top level moves over, simple objects and container objects move over, then children move over.
       * Danny will also chop out tasks that can be completed by contributed/volunteer developers, with Nick's help (from PASIG). These will be recorded as tasks in the GitHub repo. 
 * **GIS Interest Group** (Melissa or Donald) 
+* **Documentation Interest Group** (Kirsta)
  
 _Islandora Camp updates_
 
