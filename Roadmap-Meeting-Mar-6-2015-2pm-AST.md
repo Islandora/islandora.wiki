@@ -37,6 +37,7 @@ _Interest Groups_
       * Now done with plain old bash scripts. Takes about five minutes to deploy.
    * Focus for the rest of the month is Migration. Danny is 95% on the project starting Monday, and will work with Mike Durbin on migration.
       * Migration will happen in three parts: top level moves over, simple objects and container objects move over, then children move over.
+      * Danny will also chop out tasks that can be completed by contributed/volunteer developers, with Nick's help (from PASIG). These will be recorded as tasks in the GitHub repo.
      
 * GIS Interest Group (Melissa or Donald) 
  
