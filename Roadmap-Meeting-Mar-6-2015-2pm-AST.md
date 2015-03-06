@@ -13,15 +13,15 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
         
 _Interest Groups_
 
-* Preservation Interest Group (Donald/Nick)
+* **Preservation Interest Group** (Donald/Nick)
    * No updates. Concentrating on use cases
    * PREMIS working group may take an interest in the audit services sprint happening in Fedora 4 
       * use cases are in place and will be transposed into JIRA tickets for sprint works
       * This effort will provide an audit log for Fedora 3-> 4 migrations
       * [PROV-O vs PREMIS](https://wiki.duraspace.org/display/FF/Audit+Service+PROV-O+vs+PREMIS)
-* Archival Interest group (Melissa)
+* **Archival Interest group** (Melissa)
    * No updates. Need to find new convenor(s). Melissa to put out call on the listserv.
-* Fedora 4 Interest Group (Nick) 
+* **Fedora 4 Interest Group** (Nick) 
    * Nick and Danny had a pseudo- sprint during Code4Lib.
      * Danny did a proof-of-concept and presented at Code4Lib
      * Tech design docs have bene updated
@@ -37,9 +37,8 @@ _Interest Groups_
       * Now done with plain old bash scripts. Takes about five minutes to deploy.
    * Focus for the rest of the month is Migration. Danny is 95% on the project starting Monday, and will work with Mike Durbin on migration.
       * Migration will happen in three parts: top level moves over, simple objects and container objects move over, then children move over.
-      * Danny will also chop out tasks that can be completed by contributed/volunteer developers, with Nick's help (from PASIG). These will be recorded as tasks in the GitHub repo.
-     
-* GIS Interest Group (Melissa or Donald) 
+      * Danny will also chop out tasks that can be completed by contributed/volunteer developers, with Nick's help (from PASIG). These will be recorded as tasks in the GitHub repo. 
+* **GIS Interest Group** (Melissa or Donald) 
  
 _Islandora Camp updates_
 
