@@ -26,9 +26,9 @@ _Islandora Camp updates_
     * [Islandora Conference](http://islandora.ca/camps/conference2015)
     
 
-* Component offer - [Islandora Form Fieldpanel](https://groups.google.com/forum/#!topic/islandora/lPYiva1Y_vI) - Ashok Modi <-- will need some review according to the LSAP. Went through the major steps. Readme adheres to standards. 
+Component offer - [Islandora Form Fieldpanel](https://groups.google.com/forum/#!topic/islandora/lPYiva1Y_vI) - Ashok Modi <-- will need some review according to the LSAP. Went through the major steps. Readme adheres to standards. 
 
-* CLAs
+CLAs
     * Should we publish a public list, like [Duraspace](https://wiki.duraspace.org/display/DSP/Contributor+License+Agreements) and [Hydra](https://wiki.duraspace.org/pages/viewpage.action?title=CLA+submission+list&spaceKey=hydra)?
       * If so, where does it live?
     * Message to the community (again, like [Hydra](https://groups.google.com/forum/#!msg/hydra-tech/vLdaZxLn7zg/4AV_6e1517MJ) )
