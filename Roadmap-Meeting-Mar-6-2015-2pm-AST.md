@@ -53,7 +53,8 @@ _Islandora Camp updates_
 * iCampCT - Will happen in last week of October. Just needs the location finalized.
  
 Component offer - [Islandora Form Fieldpanel](https://groups.google.com/forum/#!topic/islandora/lPYiva1Y_vI) - Ashok Modi <-- will need some review according to the LSAP. Went through the major steps. Readme adheres to standards. 
-  * Code looks solid. Donald has played with it but would like to try the latest version. In use in production at DPL.
+  * Code looks solid. Donald has played with it but would like to try the latest version. In use in production at DPL. 
+  * Nigel did a quick test during the meeting. Vote held: + 1 from all present. Melissa will follow up with absentees.
 
 CLAs
 
@@ -66,8 +67,12 @@ CLAs
 ## New Business
 
 * Roundtable
- 
 
+* Jen: UCT got funding to work with dgi. They will bring their Islandoras all to the latest version.
+* Nick: Release updated. Today is RC day. README and License audit is almost done. A few bug fixes creeping in under the wire. Nick will tag and pull together a release VM and put it up on Dropbox. York has some extra space to hist VMS, so we can have more than one at once.
+* Nigel: Islandora Sync is getting some love. Image Annotation has some small fixes. Mostly client work otherwise. Something mysterious and exciting for ingest is coming, but if Nigel told us...
+
+ 
 ## Closing Remarks
 
 Next meeting: March 20
