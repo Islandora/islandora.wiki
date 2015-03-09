@@ -251,7 +251,7 @@ Name|Type|Description
 `label`|`string`|The datastream label.
 `location`|`string`|A combination of the object ID, the DSID, and the DSID version ID.
 `logMessage`|`string`|The log message associated with actions in the Fedora audit datastream.
-`mimetype`|`string`|The datastream's mimetype.
+`mimetype`|`string`|The datastrean's mimetype.
 `parent`|`AbstractFedoraObject`|The object that the datastream was loaded from.
 `relationships`|`FedoraRelsInt`|The relationships that datastream holds internally within the object.
 `repository`|`FedoraRepository`|The `FedoraRepository` object this particular datastream was loaded from. This functions precisely the same as the `$repository` created in the "Accessing the repository" section above.
@@ -265,7 +265,7 @@ Name|Type|Description
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
 `count()`|The number of revisions in the datastream's history.|None|An `int` representing the number of revisions in the datastream history.
-`getContent($file)`|Gets the binary content of a datastream and writes it to `$file`.|`$file` - the file to write to.|`TRUE` on success, and `FALSE` on failure.
+`getContent()`|Returns the binary content of the datastream.|None|A `string` representing the contents of the datastream.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
 `setContentFromFile($path)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used.|None
 `setContentFromString($string)`|Sets the content of a datastream from a `string`.|`$string` - the string to set the content from.|None
@@ -479,7 +479,7 @@ All of these return results described in an array.
 |`export($pid, $params)`|Exports information about an object.|
 |`getDatastream($pid, $dsid, $params)`|Returns information about the specified datastream.|
 |`getDatastreamHistory($pid, $dsid)`|Returns the datastream's history information.|
-|`getNextPid($namespace, $numpids)`|Gets a new, unused PID, incrementing Fedora's PID counter for that namespace.|
+|`getNextPid($namespace, $numpids)`|Gets a new, unused PID.|
 |`getObjectXml($pid)`|Returns the object's FOXML.|
 |`getRelationships($pid, $relationship)`|Returns the object's relationships.|
 |`ingest($params)`|Ingests an object.|
