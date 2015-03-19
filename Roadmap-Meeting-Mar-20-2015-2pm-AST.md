@@ -1,0 +1,54 @@
+* Chair: Stephen
+* Notetaker: Kirsta
+
+Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
+
+* Attending: 
+* Apologies: 
+
+## Old Business
+
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-Mar-6-2015-2pm-AST)
+   
+        
+_Interest Groups_
+
+* **Preservation Interest Group** (Donald/Nick)
+   
+* **Archival Interest group** (Melissa)
+   
+* **Fedora 4 Interest Group** (Nick) 
+   
+* **GIS Interest Group** (Melissa or Donald) 
+
+* **Documentation Interest Group** (Kirsta)
+   
+* **Dev Ops Interest Group**
+    * Mark Jordan has notified us of his intention to form a new group. 15 or so people on the listserv expressed interest in joining up. Currently seeking convenors.
+ 
+_Islandora Camp updates_
+
+* [iCampEU2](http://islandora.ca/camps/eu2015)
+
+* [Islandora Conference](http://islandora.ca/camps/conference2015)
+
+* iCampCT
+  * Oct 20 - 23 in Hartford.
+ 
+Component offer - [Islandora Form Fieldpanel](https://groups.google.com/forum/#!topic/islandora/lPYiva1Y_vI) - Ashok Modi 
+
+CLAs
+
+* [Nick's draft](https://github.com/Islandora/islandora/wiki/Contributor-License-Agreements)
+* Message to the community (again, like [Hydra](https://groups.google.com/forum/#!msg/hydra-tech/vLdaZxLn7zg/4AV_6e1517MJ) )
+   * Nick and Melissa will draft a message for Islandora, to be approved by Roadmap
+     
+## New Business
+
+* Roundtable
+
+## Closing Remarks
+
+Next meeting: April 3? Good Friday?
+Chair: Melissa
+Notes: Mark Leggott
