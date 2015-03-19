@@ -44,8 +44,12 @@ CLAs
    * Nick and Melissa will draft a message for Islandora, to be approved by Roadmap
      
 ## New Business
+* An Islandora MODS Metadata Profile? [dm]
+    * This [message](https://groups.google.com/forum/#!topic/islandora/G2Fssk6bmxs) got me thinking again about how standardizing Islandora's metadata would be helpful for the community. The development is a bit organic so each solution pack has its own set of forms.  It'd be helpful if developers had a base set of required MODS elements and a set of related vocabularies. Doesn't mean you can't create your own form. It would also give us a reason to review the forms associated with the solution packs.
+    * [Jen's work](https://groups.google.com/forum/#!topic/islandora/G2Fssk6bmxs) at UCONN might help inform the discuss.
 
-* Roundtable
+## Roundtable
+* 
 
 ## Closing Remarks
 
