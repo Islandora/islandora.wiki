@@ -20,7 +20,7 @@ _Interest Groups_
    * A call has gone out to people and another reminder will be sent. 
 
 * **Fedora 4 Interest Group** (Nick) 
-   * Meetings are the 4th Friday of the month. The next meeting is next Friday. This group is actively discussing migration work and data modeling. There is no a Hydra metadata working group that will meet for the 1st time on Tuesday. This group is also fleshing out the audit services.
+   * Meetings are the 4th Friday of the month. The next meeting is next Friday. This group is actively discussing migration work and data modeling. There is new a Hydra metadata working group that will met for the 1st time on Tuesday. This group is also fleshing out the audit services.
    
 * **GIS Interest Group** (Donald) 
   * At the last meeting, there was a discussion on creating user stories and use cases using [behat] (http://docs.behat.org/en/v2.5/). This is like Cucumber.
