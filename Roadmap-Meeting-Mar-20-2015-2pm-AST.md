@@ -14,9 +14,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald/Nick)
-   
+   This is currently on hold.
+
 * **Archival Interest group** (Melissa)
-   
+   A call has gone out to people. 
+
 * **Fedora 4 Interest Group** (Nick) 
    
 * **GIS Interest Group** (Melissa or Donald) 
