@@ -63,6 +63,7 @@ CLAs
     * There is a lot of interest in MODS xml forms. It would be helpful to have a standardized form that users could modify. Adding functionality for taxonomies and autocompletes would also be helpful. Taxonomies and linked data functionality would be great to include in the forms. This would require some programming as the form might have to fetch linked data uri's. Do we need a Metadata IG? Jen will post a message to gather interest and potential names of interested people.
 
 ## Roundtable
+
 * David: Focused on training workshops for Fedora 4 that are coming up. In the long-term, working on developing a curriculum for Fedora 4 camps and YouTube videos.
 *Donald: Working on PREMIS spreadsheet and PREMIS IG
 *Melissa: The CLA is now up on the webpage.
