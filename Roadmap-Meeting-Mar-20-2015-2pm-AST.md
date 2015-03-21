@@ -65,9 +65,9 @@ CLAs
 ## Roundtable
 
 * David: Focused on training workshops for Fedora 4 that are coming up. In the long-term, working on developing a curriculum for Fedora 4 camps and YouTube videos.
-*Donald: Working on PREMIS spreadsheet and PREMIS IG
-*Melissa: The CLA is now up on the webpage.
-*Nick: Worked on the Fedora Omeka Connector at York. [Example](http://archives.library.yorku.ca/exhibits/show/pushingbuttons) and on [GitHub](https://github.com/yorkulibraries/FedoraConnector)
+* Donald: Working on PREMIS spreadsheet and PREMIS IG
+* Melissa: The CLA is now up on the webpage.
+* Nick: Worked on the Fedora Omeka Connector at York. [Example](http://archives.library.yorku.ca/exhibits/show/pushingbuttons) and on [GitHub](https://github.com/yorkulibraries/FedoraConnector)
 
 ## Closing Remarks
 
