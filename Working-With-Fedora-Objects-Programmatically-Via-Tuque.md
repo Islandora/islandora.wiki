@@ -232,7 +232,7 @@ Tuque or Islandora|Islandora Only
 ------------------|--------------
 `$datastream = $object['DSID'];`|`$datastream = islandora_datastream_load($dsid, $object);`|
 
-where `$dsid` is the datastream identifier as a `string`, and `$object` is a loaded Fedora object.
+where `$dsid` is the datastream identifier as a `string`, and `$object` is either an object PID or a loaded Fedora object.
 
 This loads the datastream as a `FedoraDatastream` object. From there, it can be manipulated using the following properties and methods:
 
