@@ -1,4 +1,4 @@
-Two hooks provided by Islandora, hook_islandora_view_object_alter() and hook_cmodel_pid_islandora_view_object_alter(), let developers modify data before it is sent to the Drupal theming layer for rendering to the browser. The data is available in the second parameter to each of those hooks, $rendered, which contains a Drupal [render array](https://www.drupal.org/node/930760). Developers should be aware that this render array differs slightly from the render array used for Drupal nodes.
+Two hooks provided by Islandora, hook_islandora_view_object_alter() and hook_cmodel_pid_islandora_view_object_alter(), let developers modify data after it has been sent to the Drupal theming layer but before it has been rendering to the browser. The data is available in the second parameter to each of those hooks, $rendered, which contains a Drupal [render array](https://www.drupal.org/node/930760). Developers should be aware that this render array differs slightly from the render array used for Drupal nodes.
 
 Ordinary Drupal render arrays are flat associative arrays whose keys contain the renderable data and some information about the render array itself:
 
