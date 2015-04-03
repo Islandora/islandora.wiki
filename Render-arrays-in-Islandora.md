@@ -103,3 +103,5 @@ or they can prepend/append their own render arrays to the one provided within $r
     array_push($rendered, array('#markup' => '<div>Hello world</div>'));
   }
 ```
+
+If you're interested in the reasons why Islandora render arrays differ from node render arrays, see [this Jira ticket](https://jira.duraspace.org/browse/ISLANDORA-1255).
