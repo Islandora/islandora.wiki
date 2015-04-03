@@ -23,7 +23,12 @@ Array
 // ...
 ```
 
-Islandora render arrays differ in two ways: 1) they contain an intermediate array between the top level of the render array and the data representing the Islandora object, and 2) they only contain a single key, `#markup`. One further difference distinguishes between collection objects and non-collection objects.
+Islandora render arrays differ in two ways:
+
+1. they contain an intermediate array between the top level of the render array and the data representing the Islandora object, and
+2. they only contain a single key, `#markup`.
+
+One further difference distinguishes between collection objects and non-collection objects.
 
 For example, the render array for a collection object has the following structure:
 
