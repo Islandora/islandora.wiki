@@ -19,7 +19,8 @@ Array
                     [nodes] => Array
                         (
                             [1] => Array
-[...]
+
+// ...
 ```
 
 Islandora render arrays differ in two ways: 1) they contain an intermediate array between the top level of the render array and the data representing the Islandora object, and 2) they only contain a single key, `#markup`. One further difference distinguishes between collection objects and non-collection objects.
@@ -44,7 +45,8 @@ Array
           </li>
               </ul>
     </span>
-[...]
+
+// ...
 ```
 
 Notice the intermediate key 'Collection View', which contains '#markup'. For a non-collection object, this intermediate array has a NULL key:
@@ -64,7 +66,8 @@ Array
     <div class="islandora-metadata-sidebar">
   </div>
           <div>
-[...]
+
+// ...
 ```
 
 Within implementations of hook_islandora_view_object_alter() and hook_cmodel_pid_islandora_view_object_alter(), developers can access and modify the markup in the render array before it gets sent to the theming layer:
