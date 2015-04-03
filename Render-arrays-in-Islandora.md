@@ -97,7 +97,7 @@ or
   }
 ```
 
-or they can prepend/append their own render arrays to the one provided within $rendered:
+or they can prepend/append their own render arrays to $rendered:
 
 ```php
   if (isset($rendered[NULL])) {
