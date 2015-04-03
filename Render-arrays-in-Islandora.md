@@ -67,3 +67,27 @@ Array
 [...]
 ```
 
+Within implementations of hook_islandora_view_object_alter() and hook_cmodel_pid_islandora_view_object_alter(), developers can access and modify the markup in the render array before it gets sent to the theming layer:
+
+```php
+  if (isset($rendered[NULL])) {
+    // Do something with the content of $rendered[NUL]['#markup']
+  }
+```
+
+or 
+
+```php
+  if (isset($rendered['Collection View'])) {
+    // Do something with the content of $rendered['Collection View']['#markup']
+  }
+```
+
+or they can append their own render arrays to the one provided within $rendered:
+
+```php
+  if (isset($rendered[NULL])) {
+    // Do something with the content of $rendered[NUL]['#markup']
+    array_push($rendered, array('#markup' => '<div>Hello world</div>'));
+  }
+```
