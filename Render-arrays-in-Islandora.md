@@ -28,7 +28,7 @@ Islandora render arrays differ in three ways:
 
 1. they contain an intermediate array between the top level of the render array and the data representing the Islandora object, and
 2. they only contain a single key, `#markup`, and
-3. this value contains markup that has already passed through the theming layer.
+3. this key's value contains markup that has already passed through the theming layer.
 
 One further difference distinguishes between collection objects and non-collection objects.
 
