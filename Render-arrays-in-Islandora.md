@@ -58,7 +58,7 @@ Array
 )
 ```
 
-Notice the intermediate key 'Collection View', which contains '#markup'. For a non-collection object, this intermediate array has a NULL key:
+Notice the intermediate key 'Collection View', which contains the single key '#markup'. For non-collection objects, this intermediate array has a NULL key:
 
 ```php
 Array
@@ -81,7 +81,7 @@ Array
 )
 ```
 
-Within implementations of hook_islandora_view_object_alter() and hook_cmodel_pid_islandora_view_object_alter(), developers can access and modify the markup in the render array before it gets sent to the theming layer:
+Within implementations of hook_islandora_view_object_alter() and hook_cmodel_pid_islandora_view_object_alter(), developers can access and modify the markup in the render array before it gets sent to the browser:
 
 ```php
   if (isset($rendered[NULL])) {
