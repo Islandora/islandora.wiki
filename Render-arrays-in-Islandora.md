@@ -90,7 +90,6 @@ or they can append their own render arrays to the one provided within $rendered:
 
 ```php
   if (isset($rendered[NULL])) {
-    // Do something with the content of $rendered[NUL]['#markup']
     array_push($rendered, array('#markup' => '<div>Hello world</div>'));
   }
 ```
