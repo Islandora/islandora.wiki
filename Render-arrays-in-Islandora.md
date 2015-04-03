@@ -84,7 +84,7 @@ Within implementations of hook_islandora_view_object_alter() and hook_cmodel_pid
 
 ```php
   if (isset($rendered[NULL])) {
-    // Do something with the content of $rendered[NUL]['#markup']
+    // Do something with the content of $rendered[NULL]['#markup']
   }
 ```
 
