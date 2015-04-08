@@ -17,3 +17,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | discoverygarden inc.    |              | :+1:         |
 |                      | UPEI                    |              | :+1:         |
 |                      | Worthington Libraries   |              | :+1:         |
+|                      | University of Manitoba  |              | :+1:         |
