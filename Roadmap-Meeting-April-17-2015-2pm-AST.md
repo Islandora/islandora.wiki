@@ -41,7 +41,7 @@ CLAs
 * New [CLAS](https://github.com/Islandora/islandora/wiki/Contributor-License-Agreements) from Melissa Anez (thanks for noticing, Nick!) and University of Manitoba (covering Jared Whiklo's contributions).
 
 * Message to the community 
-   * For review
+   * Next time...
      
 ## New Business
 
