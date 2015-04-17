@@ -429,7 +429,34 @@ Array
 
 Tuque can work with the Fedora repository's "Access" and "Manage" API services in much the same way one would using standard Fedora API requests. This functionality is mimicked using an instantiated `$repository`'s `api` property.
 
-Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality (e.g. `addRelationship()` here versus `$repository->relationships->add()` above, or `listDatastreams()` here versus `$datastreams = array; foreach ($object as $datastream) { $datastreams[] = $datastream; }` above), it is **always** recommended to use the method above, as we cannot predict the composition of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality.
+Note that the methods above provide a much more PHP-friendly way of performing many of the tasks provided by API-A and API-M. They are nonetheless listed in full below for documentation purposes. When a method in this section and a method above share functionality, it is **always** recommended to use the method above, as not only is it nearly guaranteed to be easier to work with, but also we cannot predict the nature of the Fedora APIs in the future; if any Fedora functionality changes or is removed, your code may also lose functionality. For example:
+
+```php
+/**
+ * Adding a relationship to an object. The API method is clunky and requires information you wouldn't
+ * need if you did things the tuque way, which is more Drupal-friendly as well.
+ */
+// API method.
+$repository->api->m->addRelationship();
+// Tuque method.
+$object->relationships->add();
+
+/**
+ * Iterating through datastreams. The API method only gives you an associative array of DSIDs
+ * containing the label and mimetype - you would have to load each datastream if you wanted to
+ * work with it. Working through tuque is faster.
+ */
+// API method.
+$array = $repository->api->a->listDatastreams($object->id);
+foreach ($array as $dsid => $properties) {
+  $datastream = islandora_datastream_load($dsid, $object);
+  // Now you can do stuff with the datastream.
+}
+// Tuque method.
+foreach ($object as $datastream) {
+  // Do stuff with the datastream.
+}
+```
 
 Documentation for the current version of each API can be found at:
 
