@@ -19,7 +19,6 @@ _Interest Groups_
 * **Fedora 4 Interest Group** (Nick) 
    
 * **GIS Interest Group** (Donald) 
-   * Last meeting cancelled. Nothing to report
  
 * **Documentation Interest Group** (Melissa)
      
