@@ -177,7 +177,6 @@ Under "Advanced form controls":
 - **Disabled**: Greys out the element and makes it inaccessible through regular browser input. This is generally done in situations where a more advanced form designer could toggle this option using Drupal form states.
 - **Prefix** and **Suffix**: Text or markup to add before or after an element when it is rendered in Drupal. This is often used to encapsulate a Drupal form element within `<div>` or other types of tags with specific attributes holding some kind of meaning to the current theme or other enabled modules.
 - **Max Length**: Allows you to limit the number of characters in a *textfield*.
-- **Value**: Allows you to set a static value to an element, for elements not rendered such as *markup* fields.
 - **Size**: Sets the width of *select* and *textfield* Drupal form elements.
 
 Under "More advanced controls":
@@ -288,7 +287,16 @@ For example, a `<parent>` element may have a `<child>` with a value, as well as 
 1. Create an element that can contain children, like a *fieldset* or *markup*
 2. Set the element's Create and Read actions to Create and Read from `<parent>`
 3. Create a child of `<parent>`. Let it Create and Read from `<child>` and Update it with a value
-4. Create a second child of `<parent>`. Let it Create, Read from and Update an 'attribute' **Type**, from the **Path Context** of 'parent', with a **path** of 'child/@attributeName'.
+4. Create a second child of `<parent>`. Let it Create, Read from and Update an 'attribute' **Type**, from the **Path Context** of 'parent', with a **path** of 'child/@attributeName'
+
+#### Creating a hidden element with static content
+
+For example, you may want to append non-configurable rights information to all XML created using your form.
+
+1. Create an element and give it the *markup* type so that it will be invisible to the user
+2. Give the element a Create action, and give it Read and Update actions as well so that additional elements are not generated when the form is edited
+3. Set the Create action's **Type** to 'xml'
+4. Set the Create action's **Value** to the exact XML you wish to add, e.g. `<accessCondition>Here is some rights information</accessCondition>`
 
 ***
 
