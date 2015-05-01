@@ -28,13 +28,18 @@ _Interest Groups_
    * testing vagrant documentation.
 * **Metadata Interest Group**
    * Draft Terms of Reference prepared.
+   * Would be useful to intersect with the Hydra Metadata group re: PCDM.
+
+* General discussion
+   * developing an Islandora Ontology (Nick) for use in the F4 context
+   * how content model would be modeled eg. as an RDF type
  
 _Islandora Camp updates_
 
 * [iCampEU2](http://islandora.ca/camps/eu2015)
-   *
+   * Will be opening up to day registrations shortly.  16 full camp registrations thus far.
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
-   *
+   * In the process of securing instructors for sessions. 
 * iCampCT
 
 _CLAs_
