@@ -63,6 +63,10 @@ _TO DO_
 ## New Business
 
 * GPLv2 vs GPLv3 - Request from potential contributor to consider v2 for patent reasons.
+   * Drexel would like to contribute back, but some issues with the GPLv3 license. 
+   * Drexel legal feel that v2 does not have the same patent implications that v3 does.
+   * general discussion
+   * the GPLv2 is acceptable to include.
 * UI Solutions Pack - [discussion on the listserv](https://groups.google.com/d/msg/islandora-dev/fcBFzn-65X8/cOJOUPKW0IkJ). Maybe a temporary interest group? 
 
 ## Roundtable
