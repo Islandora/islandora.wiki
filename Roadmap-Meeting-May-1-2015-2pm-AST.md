@@ -17,21 +17,24 @@ _Interest Groups_
 * **Archival Interest group** (Melissa)
    * the AIG will have met by the next meeting of the Road Map.
 * **Fedora 4 Interest Group** (Nick) 
-   * Meeting last Friday. Migration tools, mapping, new visualization of PCDM for Large Image, Services Documentation (Danny Lamb), update on Audit Service (now in phase 2), issues related to XML Forms and a call is scheduled to devote meeting on XML Forms and what is the path forward. Other updates include Islandora/F4 DevOps update, code sniffer, fuseki2.0.  
+   * Meeting last Friday. Migration utilities work, mapping, new visualization of PCDM for Large Image, Services Documentation (Danny Lamb), update on Audit Service (now in phase 2), issues related to XML Forms and a call is scheduled to devote meeting on XML Forms and what is the path forward. Other updates include Islandora/F4 DevOps update, code sniffer, fuseki2.0. A demo will be ready for Open Repositories.
+   * meeting notes: https://github.com/Islandora/Islandora-Fedora4-Interest-Group/blob/master/meetings/06.md
 * **GIS Interest Group** (Donald) 
- 
+   * nothing to report
 * **Documentation Interest Group** (Melissa)
-     
+   * Work still being done to bring the new documentation in line with the new release. The documentation has been reorganized. Still in Confluence.
+   * meeting notes: https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-04-21
 * **Dev Ops Interest Group** 
-  
+   * testing vagrant documentation.
 * **Metadata Interest Group**
-   
+   * Draft Terms of Reference prepared.
+ 
 _Islandora Camp updates_
 
 * [iCampEU2](http://islandora.ca/camps/eu2015)
-   
+   *
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
-
+   *
 * iCampCT
 
 _CLAs_
