@@ -300,7 +300,7 @@ For example, you may want to append non-configurable rights information to all X
 
 #### Adding a markup element with display text
 
-In almost all cases, it's preferred to add descriptive text to form elements using the **Description** property of elements. However, there may be situations where you wish to add descriptive text to the form where the **Dexcription** would not suffice - for example, describing the contents of a *fieldset* that has **Collapsed** and **Collapsible** checked, or explaining the content your *markup* element will append to the form. In this case:
+In almost all cases, it's preferred to add descriptive text to form elements using the **Description** property of elements. However, there may be situations where you wish to add descriptive text to the form where the **Description** would not suffice - for example, describing the contents of a *fieldset* that has **Collapsed** and **Collapsible** checked, or explaining the content your *markup* element will append to the form. In this case:
 
 1. Create an element and set its **Type** to *defaultable_markup*
 2. Set the **Default Value** to the markup text you would like to display
