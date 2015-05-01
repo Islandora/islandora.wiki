@@ -3,8 +3,8 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Mark Leggott, Donald Moses, Nick Ruest, Melissa Anez, Krista Stapelfeldt, Gaber
-* Apologies: 
+* Attending: Mark Leggott, Donald Moses, Nick Ruest, Melissa Anez, Krista Stapelfeldt, Gabriela Mircea
+* Apologies: Jennifer Eustis
 
 ## Old Business
 
