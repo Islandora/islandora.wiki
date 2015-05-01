@@ -78,6 +78,6 @@ _TO DO_
 
 ## Closing Remarks
 
-Next meeting: May 1st
-Chair: Mark L
+Next meeting: May 15st
+Chair: Jennifer
 Notes: Gabriela
