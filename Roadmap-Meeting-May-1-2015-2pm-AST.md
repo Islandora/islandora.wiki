@@ -53,7 +53,12 @@ _CLAs_
 _Release Update_
    * 7.x-1.5 was released April 30, 2015.  Next release due out in October 2015.
    * http://alpha.library.yorku.ca/releases/7.x-1.5/Islandora_7x-1.5.ova
+   * thank you to everyone in the community that helped with the release.
+   * Nick, David, Tom on a panel to discuss the repository community at OR2015.
      
+_TO DO_
+* Melissa to list the Islandora presentations at OR2015.
+ 
 ## New Business
 
 * GPLv2 vs GPLv3 - Request from potential contributor to consider v2 for patent reasons.
