@@ -1,9 +1,9 @@
-* Chair: Needed
+* Chair: Mark Leggott
 * Notetaker: Donald
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Mark Leggott, Donald Moses, Nick Ruest, Melissa Anez, Krista Stapelfeldt, Gaber
 * Apologies: 
 
 ## Old Business
@@ -13,11 +13,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald/Nick)
-    
+   * nothing to report
 * **Archival Interest group** (Melissa)
-   
+   * the AIG will have met by the next meeting of the Road Map.
 * **Fedora 4 Interest Group** (Nick) 
-   
+   * Meeting last Friday. Migration tools, mapping, new visualization of PCDM for Large Image, Services Documentation (Danny Lamb), update on Audit Service (now in phase 2), issues related to XML Forms and a call is scheduled to devote meeting on XML Forms and what is the path forward. Other updates include Islandora/F4 DevOps update, code sniffer, fuseki2.0.  
 * **GIS Interest Group** (Donald) 
  
 * **Documentation Interest Group** (Melissa)
