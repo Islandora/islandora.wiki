@@ -30,7 +30,7 @@ _Interest Groups_
    * Draft Terms of Reference prepared.
    * Would be useful to intersect with the Hydra Metadata group re: PCDM.
 
-* General discussion
+* **General discussion**
    * developing an Islandora Ontology (Nick) for use in the F4 context
    * how content model would be modeled eg. as an RDF type
  
@@ -48,9 +48,11 @@ _CLAs_
 * Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
    * revise draft to reflect the various contexts and IP ownership (eg. university may sign a cCLA, but that would not cover a faculty member ... who would sign a iCLA)
 * New CLA: Marmot Library Network
+   * Interested in contributing to Fedora 4 project.  
    
 _Release Update_
-  
+   * 7.x-1.5 was released April 30, 2015.  Next release due out in October 2015.
+   * http://alpha.library.yorku.ca/releases/7.x-1.5/Islandora_7x-1.5.ova
      
 ## New Business
 
