@@ -33,6 +33,12 @@ _Islandora Camp updates_
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
 
 * iCampCT
+
+_CLAs_
+
+* Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
+
+* New CLA: Marmot Library Network
    
 _Release Update_
   
