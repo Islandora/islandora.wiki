@@ -39,8 +39,9 @@ _Islandora Camp updates_
 * [iCampEU2](http://islandora.ca/camps/eu2015)
    * Will be opening up to day registrations shortly.  16 full camp registrations thus far.
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
-   * In the process of securing instructors for sessions. 
+   * In the process of securing instructors for sessions. Proposals ended yesterday, but will provide an extension. Do a blitz soon because the Island is busy in August.
 * iCampCT
+   * no updates.
 
 _CLAs_
 
