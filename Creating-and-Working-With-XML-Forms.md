@@ -298,6 +298,14 @@ For example, you may want to append non-configurable rights information to all X
 3. Set the Create action's **Type** to 'xml'
 4. Set the Create action's **Value** to the exact XML you wish to add, e.g. `<accessCondition>Here is some rights information</accessCondition>`
 
+#### Adding a markup element with display text
+
+In almost all cases, it's preferred to add descriptive text to form elements using the **Description** property of elements. However, there may be situations where you wish to add descriptive text to the form where the **Dexcription** would not suffice - for example, describing the contents of a *fieldset* that has **Collapsed** and **Collapsible** checked, or explaining the content your *markup* element will append to the form. In this case:
+
+1. Create an element and set its **Type** to *defaultable_markup*
+2. Set the **Default Value** to the markup text you would like to display
+3. If the element is only for display purposes, ensure the CRUD options are all left unchecked. Otherwise, Create and Read should be set.
+
 ***
 
 # Working Programmatically with XML Forms
