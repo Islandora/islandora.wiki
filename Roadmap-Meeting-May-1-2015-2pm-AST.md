@@ -70,7 +70,11 @@ _TO DO_
 * UI Solutions Pack - [discussion on the listserv](https://groups.google.com/d/msg/islandora-dev/fcBFzn-65X8/cOJOUPKW0IkJ). Maybe a temporary interest group? 
 
 ## Roundtable
-
+* Nick - 250K publicly available objects
+* Nigel - Usage Stats module in conjunction with Ryerson.  Can potentially come back to the Foundation. Metrics for Islandora objects. 
+* Gabriela - video project ... ingesting large video files.
+* Mark - data research project, generalized version of the SFUdora module, integrating pydio, and providing a drupal based DMP tool.
+* Kirsta - on leave shortly. Oral history project ... hoping to commit that work back. Getting more stable institutional support over then next few months.
 
 ## Closing Remarks
 
