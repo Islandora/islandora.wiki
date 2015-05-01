@@ -46,7 +46,7 @@ _Islandora Camp updates_
 _CLAs_
 
 * Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
-
+   * revise draft to reflect the various contexts and IP ownership (eg. university may sign a cCLA, but that would not cover a faculty member ... who would sign a iCLA)
 * New CLA: Marmot Library Network
    
 _Release Update_
