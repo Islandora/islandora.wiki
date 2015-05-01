@@ -55,6 +55,7 @@ _Release Update_
    * http://alpha.library.yorku.ca/releases/7.x-1.5/Islandora_7x-1.5.ova
    * thank you to everyone in the community that helped with the release.
    * Nick, David, Tom on a panel to discuss the repository community at OR2015.
+   * T-Shirt image - http://islandora.ca/sites/default/files/images/715releaseTpreview.png 
      
 _TO DO_
 * Melissa to list the Islandora presentations at OR2015.
