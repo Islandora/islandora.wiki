@@ -48,6 +48,8 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >>
 >> [Methods](#methods-2)
 >>
+>> [Common predicate URIs](#common-predicate-uris)
+>>
 >> [Example of retrieving a filtered relationship](#example-of-retrieving-a-filtered-relationship)
 >>
 >> [Example of setting an isMemberOfCollection relationship](#example-of-setting-an-ismemberofcollection-relationship)
@@ -363,6 +365,19 @@ Name|Description|Parameters|Return Value
 `get($predicate_uri, $predicate, $object, $type)`|Queries an object's relationships based on the parameters given. See below for an example of filtering relationships using parameters.|`$predicate_uri` - the URI to use as the namespace predicate, or `NULL` for any predicate (defaults to `NULL`); `$predicate` - the predicate tag to filter by, or 'NULL' for any tag (defaults to `NULL`); `$object` - the object to filter the relationship by (not required if this is called using `$object->relationships->get()`); `$type` - what type `RELS_TYPE_XXX` attribute the retrieved should be (defaults to `RELS_TYPE_URI`).|The relationships as an `array`. See the note below for an example.
 `registerNamespace($alias, $uri)`|Registers a namespace to be used by predicate URIs.|`$alias` - the namespace alias; `$uri` - the URI to associate with that alias.|None
 `remove($predicate_uri, $predicate, $object, $type)`|Removes a relationship from the object.|`$predicate_uri` - the namespace of the relationship predicate to be removed, or `NULL` to ignore (defaults to `NULL`); `$predicate` - the predicate tag to filter removed results by. or `NULL` to remove all (defaults to `NULL`); `$object` - the object to add the relationship to (not required if this is called using `$object->relationships->remove()`); `$type` - what type `RELS_TYPE_XXX` attribute the removed should be (defaults to `RELS_TYPE_URI`).|None
+
+***
+
+#### Common predicate URIs
+
+The following predicate URIs are commonly used when setting or getting relationships from or on an object. Also listed here are PHP constants defined by the tuque library you should **almost certainly** use when writing predicate URIs into your code.
+
+Name|URI|Constant
+----|---|--------
+Fedora External Relations|`info:fedora/fedora-system:def/relations-external#`|`FEDORA_RELS_EXT_URI`
+Fedora Models|`info:fedora/fedora-system:def/model#`|`FEDORA_MODEL_URI`
+Islandora RELS-EXT Ontology|`http://islandora.ca/ontology/relsext#`|`ISLANDORA_RELS_EXT_URI`
+Islandora RELS-INT Ontology|`http://islandora.ca/ontology/relsint#`|`ISLANDORA_RELS_INT_URI`
 
 ***
 
