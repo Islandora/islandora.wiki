@@ -48,6 +48,7 @@ _CLAs_
 
 ## New Business
 
+Create a contributing section/appendix on the confluence wiki (nruest)
 
 ## Roundtable
 
