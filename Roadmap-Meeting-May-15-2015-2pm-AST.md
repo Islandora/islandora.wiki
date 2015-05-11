@@ -35,6 +35,8 @@ _Islandora Camp updates_
 * [iCampEU2](http://islandora.ca/camps/eu2015)
 
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
+    * More promotion needed. Please spread the word
+    * CFP extension closed today
 
 * iCampCT
 
@@ -42,9 +44,7 @@ _Islandora Camp updates_
 _CLAs_
 
 * Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
-   * revise draft to reflect the various contexts and IP ownership (eg. university may sign a cCLA, but that would not cover a faculty member ... who would sign a iCLA)
-  
-   
+    
 
 ## New Business
 
