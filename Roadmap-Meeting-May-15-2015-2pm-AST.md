@@ -48,7 +48,8 @@ _CLAs_
 
 ## New Business
 
-Create a contributing section/appendix on the confluence wiki (nruest)
+Discussion: Create a contributing section/appendix on the confluence wiki (nruest)
+Discussion: Moving non-release modules out of Islandora GitHub organization over to Islandora-Labs
 
 ## Roundtable
 
