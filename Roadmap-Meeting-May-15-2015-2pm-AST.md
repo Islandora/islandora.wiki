@@ -45,6 +45,7 @@ _CLAs_
 
 * Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
     
+* Concerns remain over the language of our CLA regarding patents. Please see suggestions [here](https://docs.google.com/document/d/1jSuWhBCFwV3g85_42XmWtHiAGoNhL7WEyFkctbza16s/).
 
 ## New Business
 
