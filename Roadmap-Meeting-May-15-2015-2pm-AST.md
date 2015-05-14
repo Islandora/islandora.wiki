@@ -50,7 +50,9 @@ _CLAs_
 ## New Business
 
 Discussion: Create a contributing section/appendix on the confluence wiki (nruest)
+
 Discussion: Moving non-release modules out of Islandora GitHub organization over to Islandora-Labs (nruest)
+
 Discussion: [Islandora ontology](https://github.com/Islandora-Labs/islandora_ontology)
 
 ## Roundtable
