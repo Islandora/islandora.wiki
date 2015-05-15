@@ -127,7 +127,13 @@ Nigel also recommends publishing. Good reference for people. Nick: If published 
 
 ## Roundtable
 
+- David. F4 new release soon. Java 8 support and audit service. And: https://wiki.duraspace.org/display/FF/Proposed+Workshop+Training+Modules+and+Structure
+- Nick. Testing audio solution pack with RS64.
+- Paul. New Islandora Sandbox 7.x-1.5 soon.
+
 ## Closing Remarks
+
+No remarks.
 
 Next meeting: May 29
 Chair: Donald
