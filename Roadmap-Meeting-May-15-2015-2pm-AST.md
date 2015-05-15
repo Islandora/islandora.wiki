@@ -24,11 +24,11 @@ Nothing to report. Expect June / July update.
 
 * **Fedora 4 Interest Group** (Nick) 
 
-- Prelim. agenda out for meeting next Friday (05/22).
-- Expect lots of updates.
-- Migration utils.
-- Drupal integration.
-- Upgration pilots.
+Prelim. agenda out for meeting next Friday (05/22).
+Expect lots of updates.
+Migration utils.
+Drupal integration.
+Upgration pilots.
 
 * **GIS Interest Group** (Donald) 
 
@@ -40,29 +40,43 @@ https://docs.google.com/feeds/vt?gd=true&id=1lK484HouAJTB5I-NRDrTQNMII4UEiivjOKs
 
 * **Documentation Interest Group** (Melissa)
 
+May 28th meeting.
+
 * **Dev Ops Interest Group** 
+
+Meeting postponed. No updates.
 
 * **Metadata Interest Group**
 
+Call for meeting July / August.
 
 * **General discussion**
 
+No topics.
  
 _Islandora Camp updates_
 
 * [iCampEU2](http://islandora.ca/camps/eu2015)
 
+Smallish attendance, but self sustaining. Big dev track. Small admin track. Will use a hosted VM instead of usb sticks. VM too slow.
+
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
     * More promotion needed. Please spread the word
     * CFP extension closed today
 
+Call for proposals flood!
+Publish schedule next week -- presentation and workshop.
+
 * iCampCT
 
+Planning underway.
 
 _CLAs_
 
 * Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
-    
+
+
+
 * Concerns remain over the language of our CLA regarding patents. Please see suggestions [here](https://docs.google.com/document/d/1jSuWhBCFwV3g85_42XmWtHiAGoNhL7WEyFkctbza16s/).
 
 ## New Business
