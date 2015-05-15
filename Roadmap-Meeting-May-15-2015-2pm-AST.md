@@ -3,13 +3,15 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Melissa, Paul, Nick, David, Donald, Jen, Mark
+* Attending: Melissa, Paul, Nick, David, Donald, Jen, Mark, Nigel
 * Apologies: 
 
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-1-2015-2pm-AST)
-         
+
+- no comments on old business
+
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald/Nick)
