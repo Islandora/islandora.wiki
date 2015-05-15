@@ -81,6 +81,10 @@ GPL2 vs 3 (latter is fine for Drupal, 3 is issue for some institutions). Concern
 
 Discussion: Create a contributing section/appendix on the confluence wiki (nruest)
 
+Aim to avoid confusion about how to contribute. Make more consistent and put information in one place (clear for devs vs. users). Nick will do work and labor (draft for approval):
+
+http://islandora-labs.github.io/islandora/contributing/contributing/
+
 Discussion: Moving non-release modules out of Islandora GitHub organization over to Islandora-Labs (nruest)
 
 Discussion: [Islandora ontology](https://github.com/Islandora-Labs/islandora_ontology)
