@@ -79,15 +79,29 @@ GPL2 vs 3 (latter is fine for Drupal, 3 is issue for some institutions). Concern
 
 ## New Business
 
-Discussion: Create a contributing section/appendix on the confluence wiki (nruest)
+_Discussion: Create a contributing section/appendix on the confluence wiki (nruest)_
 
 Aim to avoid confusion about how to contribute. Make more consistent and put information in one place (clear for devs vs. users). Nick will do work and labor (draft for approval):
 
 http://islandora-labs.github.io/islandora/contributing/contributing/
 
-Discussion: Moving non-release modules out of Islandora GitHub organization over to Islandora-Labs (nruest)
+_Discussion: Moving non-release modules out of Islandora GitHub organization over to Islandora-Labs (nruest)_
 
-Discussion: [Islandora ontology](https://github.com/Islandora-Labs/islandora_ontology)
+Things in main islandora repository should be just for release. If it's not for release it should be in labs. This will clean things up.
+
+Question: is process to get things in labs the same as for main? Nick: No. It's a collaborative space. When / if ready for promotion goes through regular contribution process. Otherwise labs is just a place to share and collaborate. Low bar for entry - get community participation.
+
+Melissa: good to move old stuff out of main repository. Labs good home for the obscure =)
+
+Nick: moving things is simple.
+
+Question: what about deprecated modules? Nick: possibly another org "islandora-deprecated"? David: good idea to keep deprecated separate. This is stuff that no one will work on again vs. labs, stuff that is being worked on.
+
+Question: (Donald) Harvest? Go looking to put stuff in labs. David says Fedora will encourage projects be added to labs for community interest.
+
+Nick is starting list of things to move, for next meeting to review.
+
+_Discussion: [Islandora ontology](https://github.com/Islandora-Labs/islandora_ontology)_
 
 ## Roundtable
 
