@@ -91,6 +91,8 @@ Things in main islandora repository should be just for release. If it's not for 
 
 Question: is process to get things in labs the same as for main? Nick: No. It's a collaborative space. When / if ready for promotion goes through regular contribution process. Otherwise labs is just a place to share and collaborate. Low bar for entry - get community participation.
 
+[Here](https://gist.github.com/ruebot/db34a4405c6110a40306) is a list.
+
 Melissa: good to move old stuff out of main repository. Labs good home for the obscure =)
 
 Nick: moving things is simple.
