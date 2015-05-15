@@ -95,9 +95,7 @@ Melissa: good to move old stuff out of main repository. Labs good home for the o
 
 Nick: moving things is simple.
 
-Question: what about deprecated modules? Nick: possibly another org "islandora-deprecated"? David: good idea to keep deprecated separate. This is stuff that no one will work on again vs. labs, stuff that is being worked on.
-
-Question: (Donald) Harvest? Go looking to put stuff in labs. David says Fedora will encourage projects be added to labs for community interest.
+Question: what about deprecated modules? Nick: possibly another org "islandora-deprecated"? David: good idea to keep deprecated separate. This is stuff that no one will work on again vs. labs, stuff that is being worked on. David says Fedora "team" encourage projects be added to labs for community interest.
 
 Nick is starting list of things to move, for next meeting to review.
 
@@ -123,7 +121,7 @@ Can be tested now! (ask Nick).
 
 Islandora ontology is partly for documentation, partly for implementation where existing ontologies (Fedora 4, elsewhere) don't have "coverage" for the predicate.
 
-Nigel also recommends publishing. Good reference for people. Nick: If published html files will need to be added to islandora.ca (ontology folder). Donald: sounds good. Then, we have an ontology!
+Nigel also recommends publishing. Good reference for people. Nick: If published html files will need to be added to islandora.ca (ontology folder).
 
 ## Roundtable
 
