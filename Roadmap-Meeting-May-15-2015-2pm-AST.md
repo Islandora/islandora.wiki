@@ -103,6 +103,24 @@ Nick is starting list of things to move, for next meeting to review.
 
 _Discussion: [Islandora ontology](https://github.com/Islandora-Labs/islandora_ontology)_
 
+https://github.com/islandora-labs/islandora_ontology
+
+Should this be published? Nick happy to lead charge. Decisions to make over versioning. Predicates will migrate to Fedora4.
+
+David thinks it's a good idea to publish. Recommends moving to Fedora4 terms where possible.
+
+Question: RELS-EXT not reflected in Fedora ontology? Nick: these are predicates from the Islandora code base:
+
+https://github.com/Islandora-Labs/islandora/blob/7.x-2.x/docs/technical-documentation/islandora-namespace-predicates.md
+
+https://github.com/Islandora-Labs/islandora/blob/7.x-2.x/docs/technical-documentation/fedora-namespace-predicates.md
+
+RELS-EXT and RELS-INT comes over as properties for object via migration-utils. For F3 to F4 migration:
+
+https://github.com/fcrepo4-labs/migration-utils/pull/13/files
+
+Can be tested now! (ask Nick)
+
 ## Roundtable
 
 ## Closing Remarks
