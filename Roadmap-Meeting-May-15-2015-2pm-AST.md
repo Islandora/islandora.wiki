@@ -24,11 +24,7 @@ Nothing to report. Expect June / July update.
 
 * **Fedora 4 Interest Group** (Nick) 
 
-Prelim. agenda out for meeting next Friday (05/22).
-Expect lots of updates.
-Migration utils.
-Drupal integration.
-Upgration pilots.
+Prelim. agenda out for meeting next Friday (05/22). Expect lots of updates. Migration utils. Drupal integration. Upgration pilots.
 
 * **GIS Interest Group** (Donald) 
 
@@ -65,7 +61,7 @@ Smallish attendance, but self sustaining. Big dev track. Small admin track. Will
     * CFP extension closed today
 
 Call for proposals flood!
-Publish schedule next week -- presentation and workshop.
+Publish schedule next week -- for presentations and workshops.
 
 * iCampCT
 
@@ -75,9 +71,11 @@ _CLAs_
 
 * Draft [notice to the community](https://www.dropbox.com/s/xjswmq14groccbc/islandora-cla-email.txt?dl=0) for review
 
-
+No concerns.
 
 * Concerns remain over the language of our CLA regarding patents. Please see suggestions [here](https://docs.google.com/document/d/1jSuWhBCFwV3g85_42XmWtHiAGoNhL7WEyFkctbza16s/).
+
+GPL2 vs 3 (latter is fine for Drupal, 3 is issue for some institutions). Concerns about patent portfolio in CLA. So could bring CLA more in line with GPL. Complicated. Needs to be evaluated.
 
 ## New Business
 
