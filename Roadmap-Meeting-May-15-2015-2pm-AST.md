@@ -10,17 +10,33 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-1-2015-2pm-AST)
 
-- no comments on old business
+- **no comments on old business**
 
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald/Nick)
 
+Work related to technical metadata, migration ongoing. Opportunity for F2F meeting at conference in Augest.
+
 * **Archival Interest group** (Melissa)
+
+Nothing to report. Expect June / July update.
 
 * **Fedora 4 Interest Group** (Nick) 
 
+- Prelim. agenda out for meeting next Friday (05/22).
+- Expect lots of updates.
+- Migration utils.
+- Drupal integration.
+- Upgration pilots.
+
 * **GIS Interest Group** (Donald) 
+
+James wants to step down as chair. Interest Group may disband.
+
+https://github.com/Islandora/Islandora-GIS-Interest-Group/blob/master/meetings/03.md
+
+https://docs.google.com/feeds/vt?gd=true&id=1lK484HouAJTB5I-NRDrTQNMII4UEiivjOKsP4rZHm7Q&v=0&s=AMedNnoAAAAAVVZEcGdjFO7F00hX5RB0ZPGva45XGrNE&sz=s220
 
 * **Documentation Interest Group** (Melissa)
 
