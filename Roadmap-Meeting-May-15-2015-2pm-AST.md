@@ -119,7 +119,9 @@ RELS-EXT and RELS-INT comes over as properties for object via migration-utils. F
 
 https://github.com/fcrepo4-labs/migration-utils/pull/13/files
 
-Can be tested now! (ask Nick)
+Can be tested now! (ask Nick).
+
+Islandora ontology is partly for documentation, partly for implementation where existing ontologies (Fedora 4, elsewhere) don't have "coverage" for the predicate.
 
 ## Roundtable
 
