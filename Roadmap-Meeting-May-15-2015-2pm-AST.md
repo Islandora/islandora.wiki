@@ -123,6 +123,8 @@ Can be tested now! (ask Nick).
 
 Islandora ontology is partly for documentation, partly for implementation where existing ontologies (Fedora 4, elsewhere) don't have "coverage" for the predicate.
 
+Nigel also recommends publishing. Good reference for people. Nick: If published html files will need to be added to islandora.ca (ontology folder). Donald: sounds good. Then, we have an ontology!
+
 ## Roundtable
 
 ## Closing Remarks
