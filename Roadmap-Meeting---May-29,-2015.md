@@ -3,7 +3,7 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
-* Apologies: Nick Ruest, Melissa Anez
+* Apologies: Nick Ruest, Melissa Anez, Mark Leggott, Paul Pound, Jen Eustis
 
 ## Old Business
 
