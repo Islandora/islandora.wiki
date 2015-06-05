@@ -4,7 +4,7 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
-* Apologies: 
+* Apologies: Nick Ruest
 
 ## Old Business
 
@@ -14,7 +14,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Create a contributing section/appendix on the confluence wiki. [Draft](http://islandora-labs.github.io/islandora/contributing/contributing/)
 
-* Islandora Ontology (nick)
+* Islandora Ontology - [published](http://islandora.ca/content/islandora-ontology)! (nick)
+  * [Islandora RELS-EXT](http://islandora.ca/ontology/relsext/#)
+  * [Islandora RELS-INT](http://islandora.ca/ontology/relsint/#)
 
 _Interest Groups_
 
