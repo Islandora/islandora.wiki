@@ -3,8 +3,12 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Paul, David, Donald, Melissa 
 * Apologies: Nick Ruest
+
+## Due to lack of attendees meeting was very brief
+
+* Briefly discussed Fedora 4 and date for next meeting (see New Business and Closing Remarks)
 
 ## Old Business
 
@@ -55,51 +59,13 @@ _CLAs_
 
 ## New Business
 
-_Discussion: Create a contributing section/appendix on the confluence wiki (nruest)_
+_Fedora 4 Discussion_
 
-Aim to avoid confusion about how to contribute. Make more consistent and put information in one place (clear for devs vs. users). Nick will do work and labor (draft for approval):
+* Fedora 4 to support web access control at the Fedora level
+* committed async storage 
+* possibility of human readable storage (sprint possible middle of summer), rdf storage.
+* Fedora 4 Training camps coming up at Duke in Nov. similar to islandora camp.  Registration open to public next week.
 
-http://islandora-labs.github.io/islandora/contributing/contributing/
-
-_Discussion: Moving non-release modules out of Islandora GitHub organization over to Islandora-Labs (nruest)_
-
-Things in main islandora repository should be just for release. If it's not for release it should be in labs. This will clean things up.
-
-Question: is process to get things in labs the same as for main? Nick: No. It's a collaborative space. When / if ready for promotion goes through regular contribution process. Otherwise labs is just a place to share and collaborate. Low bar for entry - get community participation.
-
-[Here](https://gist.github.com/ruebot/db34a4405c6110a40306) is a list.
-
-Melissa: good to move old stuff out of main repository. Labs good home for the obscure =)
-
-Nick: moving things is simple.
-
-Question: what about deprecated modules? Nick: possibly another org "islandora-deprecated"? David: good idea to keep deprecated separate. This is stuff that no one will work on again vs. labs, stuff that is being worked on. David says Fedora "team" encourage projects be added to labs for community interest.
-
-Nick is starting list of things to move, for next meeting to review.
-
-_Discussion: [Islandora ontology](https://github.com/Islandora-Labs/islandora_ontology)_
-
-https://github.com/islandora-labs/islandora_ontology
-
-Should this be published? Nick happy to lead charge. Decisions to make over versioning. Predicates will migrate to Fedora4.
-
-David thinks it's a good idea to publish. Recommends moving to Fedora4 terms where possible.
-
-Question: RELS-EXT not reflected in Fedora ontology? Nick: these are predicates from the Islandora code base:
-
-https://github.com/Islandora-Labs/islandora/blob/7.x-2.x/docs/technical-documentation/islandora-namespace-predicates.md
-
-https://github.com/Islandora-Labs/islandora/blob/7.x-2.x/docs/technical-documentation/fedora-namespace-predicates.md
-
-RELS-EXT and RELS-INT comes over as properties for object via migration-utils. For F3 to F4 migration:
-
-https://github.com/fcrepo4-labs/migration-utils/pull/13/files
-
-Can be tested now! (ask Nick).
-
-Islandora ontology is partly for documentation, partly for implementation where existing ontologies (Fedora 4, elsewhere) don't have "coverage" for the predicate.
-
-Nigel also recommends publishing. Good reference for people. Nick: If published html files will need to be added to islandora.ca (ontology folder).
 
 ## Roundtable
 
@@ -107,6 +73,6 @@ Nigel also recommends publishing. Good reference for people. Nick: If published 
 ## Closing Remarks
 
 
-Next meeting: June 12? Another conflict for OR2015. Reschedule?
+Next meeting: June 26
 Chair: Paul
 Notes: Mark C
