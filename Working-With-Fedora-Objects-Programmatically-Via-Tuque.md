@@ -594,7 +594,7 @@ $sparql_query_results = $ri->sparqlQuery($query, $limit); // For a SPARQL query.
 
 #### Example of a simple SPARQL query
 
-This query would return the PIDs and labels of the first ten objects found in the repository index using the **islandora:sp_pdf** content model.
+This query would return the PIDs and labels of the first ten objects found in the resource index using the **islandora:sp_pdf** content model.
 
 ```php
 // Queries are generally defined using PHP heredoc strings so that formatting
