@@ -65,6 +65,10 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 > [Using the Resource Index](#using-the-resource-index)
 >
 >> [Methods](#methods-3)
+>>
+>> [Example of a simple SPARQL query](#example-of-a-simple-sparql-query)
+>>
+>> [Example of a returned query array](#example-of-a-returned-query-array)
 
 # Variables repeated often in this guide
 
@@ -585,4 +589,60 @@ $sparql_query_results = $ri->sparqlQuery($query, $limit); // For a SPARQL query.
 |Method|Description|Parameters|Return Value|
 |------|-----------|----------|------------|
 |`itqlQuery($query, $limit)`|Executes an iTQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
-|`sparqlQuery($query, $limit)`|Executes a SparQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
+|`sparqlQuery($query, $limit)`|Executes a SPARQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
+|`countQuery($query, $type)`|Executes a 'count' query of the given `$type` and returns a result count.|`$query` - a `string` containing the query parameters; `$type` - a `string` representing the type of query contained in `$query` ('itql' 'sparql', defaulting to 'itql')|An integer representing the number of tuples found by the query.|
+
+#### Example of a simple SPARQL query
+
+This query would return the PIDs and labels of the first ten objects found in the repository index using the **islandora:sp_pdf** content model.
+
+```php
+// Queries are generally defined using PHP heredoc strings so that formatting
+// can be maintained and variables can be passed in easily.
+$content_model = 'islandora:sp_pdf';
+// ?pid and ?label define our two variables we want to return. Then, our first
+// WHERE asks for any object that has a label, and gives us the PID and label
+// back. We then don't need to reuse ?pid when setting our query filter.
+$query = <<<EOQ
+SELECT ?pid ?label
+FROM <#ri>
+WHERE {
+  ?pid <fedora-model:label> ?label ;
+       <fedora-model:hasModel> <info:fedora/$content_model>
+}
+EOQ;
+// Connect to Tuque and grab the results.
+$connection = islandora_get_tuque_connection();
+$results = $connection->repository->ri->sparqlQuery($query, 10);
+```
+
+#### Example of a returned query array
+
+The results from the above query would be formatted thusly:
+
+```php
+$results = array(
+  array(
+    'pid' => array(
+      'value' => 'islandora:pdf1',
+      'uri' => 'info:fedora/islandora:pdf1',
+      'type' => 'pid',
+    ),
+    'label' => array(
+      'type' => 'literal',
+      'value' => 'First PDF label',
+    ),
+  ),
+  array(
+    'pid' => array(
+      'value' => 'islandora:pdf2',
+      'uri' => 'info:fedora/islandora:pdf2',
+      'type' => 'pid',
+    ),
+    'label' => array(
+      'type' => 'literal',
+      'value' => 'Second PDF label',
+    ),
+  ),
+);
+```
