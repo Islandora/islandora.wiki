@@ -148,8 +148,8 @@ As of Islandora 7.x, there is a wrapper object, `IslandoraFedoraObject`, that ha
 
 Method|Code|On Success|On Fail
 ------|----|----------|-------
-Tuque or Islandora, from a `FedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns a `FedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
-Islandora only, from an `IslandoraFedoraRepository`|`$object = $this->repository->getObject($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
+Tuque or Islandora, from a `FedoraRepository`|`$object = $connection->repository->getObject($pid);`|Returns a `FedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
+Islandora only, from an `IslandoraFedoraRepository`|`$object = $connection->repository->getObject($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
 Islandora only, using the module itself|`$object = islandora_object_load($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Returns `FALSE`
 
 Because the third method returns FALSE on failure, you can check if the object loaded correctly using `!$object`, e.g.:
@@ -171,15 +171,43 @@ In the case of the other two methods, `try` to load the object and `catch` the l
 
 ```php
 try {
-  $object = $this->repository->getObject($pid);
+  $object = $connection->repository->getObject($pid);
+  /**
+   * Logic for working with the loaded object would go here.
+   */
 }
 catch (Exception $e) {
   /**
    * Logic for object load failure would go here.
    */
 }
+```
+
+Because loading objects through Tuque is convoluted, and because the purpose of Islandora is partially to manage the process for you, it's almost always recommended to load objects using `islandora_object_load()`. In cases where this is undesired (typically in debugging cases where you wish to bypass the Drupal hooks that fire on object or datastream manipulation), you can load an object directly through Tuque - but you'll need to instantiate all the various Tuque components as well:
+
+```php
+// If this script isn't being run from the Tuque folder, you'll have to
+// specify the path before loading Tuque files.
+ $path_to_tuque = '';
+ 
+require_once($path_to_tuque . 'Cache.php');
+require_once($path_to_tuque . 'FedoraApi.php');
+require_once($path_to_tuque . 'FedoraApiSerializer.php');
+require_once($path_to_tuque . 'Object.php');
+require_once($path_to_tuque . 'Repository.php');
+require_once($path_to_tuque . 'RepositoryConnection.php');
+
+// These components need to be instantiated to load the object.
+$serializer = new FedoraApiSerializer();
+$cache = new SimpleCache();
+$connection = new RepositoryConnection('http://path/to/fedora', 'username', 'password');
+$api = new FedoraApi($connection, $serializer);
+$repository = new FedoraRepository($api, $cache);
+
+// Replace 'object:pid' with the PID of the object to be loaded.
+$object = new FedoraObject('object:pid', $repository);
 /**
- * Logic for object load success would continue through the rest of the method here.
+ * Finally, you can manipulate your object here.
  */
 ```
 
