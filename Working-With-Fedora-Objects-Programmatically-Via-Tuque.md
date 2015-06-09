@@ -151,6 +151,7 @@ Method|Code|On Success|On Fail
 Tuque or Islandora, from a `FedoraRepository`|`$object = $connection->repository->getObject($pid);`|Returns a `FedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
 Islandora only, from an `IslandoraFedoraRepository`|`$object = $connection->repository->getObject($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Throws a 'Not Found' `RepositoryException`.
 Islandora only, using the module itself|`$object = islandora_object_load($pid);`|Returns an `IslandoraFedoraObject` loaded from the given `$pid`.|Returns `FALSE`
+Tuque only, from a bootstrapped Tuque environment|`$object = new FedoraObject($pid, $repository);`|Instantiates a FedoraObject for the given PID `$pid` in the given `FedoraRepository` `$repository`|Throws a `RepositoryException` error.
 
 Because the third method returns FALSE on failure, you can check if the object loaded correctly using `!$object`, e.g.:
 
@@ -167,7 +168,7 @@ if (!$object) {
  */
 ```
 
-In the case of the other two methods, `try` to load the object and `catch` the load failure exception, e.g.:
+In the case of the other methods, `try` to load the object and `catch` the load failure exception, e.g.:
 
 ```php
 try {
