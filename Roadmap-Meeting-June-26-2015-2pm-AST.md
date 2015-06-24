@@ -42,6 +42,9 @@ _Islandora Camp updates_
 * iCampCT
    * Hylandora Day!
 
+* iCampEU 2016 
+  * Limerick has asked to host. Possible conflict with OR in Dublin. 
+
 _CLAs_
 
 * Concerns remain over the language of our CLA regarding patents. Please see suggestions [here](https://docs.google.com/document/d/1jSuWhBCFwV3g85_42XmWtHiAGoNhL7WEyFkctbza16s/). Further discussion? Next steps?
