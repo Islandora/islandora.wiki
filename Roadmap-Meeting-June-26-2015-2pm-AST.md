@@ -12,6 +12,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Create a contributing section/appendix on the confluence wiki. [Draft](http://islandora-labs.github.io/islandora/contributing/contributing/)
 
+* Nick's updates: 
+    * Draft contributing documentation: https://gist.github.com/ruebot/97feeda58cf0768bea41 I'd like to also have something similar to Fedora for new developers: https://wiki.duraspace.org/display/FF/Guide+for+New+Developers
+
+    * List of Github organizations, and what should be in each: https://gist.github.com/ruebot/db34a4405c6110a40306﻿
+
 
 _Interest Groups_
 
