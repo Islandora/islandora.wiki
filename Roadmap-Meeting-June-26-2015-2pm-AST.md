@@ -112,9 +112,6 @@ Went really well. Fedora 4 drew a big crowd.
 
 ## Roundtable
 
-
-## Closing Remarks
-
 **David**
 * Fedora 4 module for Web Access Control.
 * Asynchronous storage (Amazon, Hierarchical Storage)
@@ -134,6 +131,8 @@ Went really well. Fedora 4 drew a big crowd.
 
 **Paul** 
 * Can embed video or audio tag in a node to reference Islandora Content
+
+## Closing Remarks
 
 Next meeting: 
 Chair: 
