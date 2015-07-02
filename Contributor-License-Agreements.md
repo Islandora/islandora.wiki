@@ -15,6 +15,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Melissa Anez         | Islandora Foundation    | :+1:         | :-1:         |
 | Jonathan Roby        | University of Manitoba  | :+1:         | :+1:         |
 | Jared Whiklo         | University of Manitoba  | :+1:         | :+1:         |
+| Paul Church          | Ryerson University      | :+1:         | :-1:         |
 |                      | LYRASIS                 |              | :+1:         |
 |                      | discoverygarden inc.    |              | :+1:         |
 |                      | UPEI                    |              | :+1:         |
