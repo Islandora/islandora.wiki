@@ -366,7 +366,7 @@ $datastream = $object->constructDatastream($dsid) // You may also set the $contr
 /**
  * Here, you can manipulate the constructed datastream using the properties and methods described above.
  */
-$object->ingestDatastream($dsid, $object);
+$object->ingestDatastream($datastream);
 ```
 
 ***
