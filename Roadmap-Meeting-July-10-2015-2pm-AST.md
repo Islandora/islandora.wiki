@@ -1,5 +1,5 @@
 * Chair: Melissa
-* Notetaker: David
+* Notetaker: Jennifer
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -59,7 +59,10 @@ _CLAs_
 * New modules for LSAP: [Usage stats](https://github.com/discoverygarden/islandora_usage_stats)
      * [submitted by Will from dgi](https://groups.google.com/d/msg/islandora/KVOYzlqrPdI/itPn2F5RjXAJ)
      * dgi is under cCLA and Paul Church gave an iCLA
+
 * Accessibility Compliance in Islandora (dm)
+
+* Live Show & Tell/ "What We're Working On"
 
 ## Roundtable
 
