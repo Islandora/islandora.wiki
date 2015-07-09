@@ -59,6 +59,7 @@ _CLAs_
 * New modules for LSAP: [Usage stats](https://github.com/discoverygarden/islandora_usage_stats)
      * [submitted by Will from dgi](https://groups.google.com/d/msg/islandora/KVOYzlqrPdI/itPn2F5RjXAJ)
      * dgi is under cCLA and Paul Church gave an iCLA
+* Accessibility Compliance in Islandora (dm)
 
 ## Roundtable
 
