@@ -23,10 +23,10 @@ _Interest Groups_
 * **Preservation Interest Group** (Donald/Paul)  
 Nothing to report. The next meeting will be at the Islandora Conferece.
 
-* **Archival Interest group** (Melissa)
+* **Archival Interest group** (Melissa)  
 Nothing to report. 
 
-* **Fedora 4 Interest Group** (David) 
+* **Fedora 4 Interest Group** (David)   
 Nothing to report.
 
 * **GIS Interest Group** (Donald)   
