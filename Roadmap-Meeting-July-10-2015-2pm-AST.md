@@ -20,7 +20,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 _Interest Groups_
 
-* **Preservation Interest Group** (Donald/Paul)
+* **Preservation Interest Group** (Donald/Paul)  
 Nothing to report. The next meeting will be at the Islandora Conferece.
 
 * **Archival Interest group** (Melissa)
