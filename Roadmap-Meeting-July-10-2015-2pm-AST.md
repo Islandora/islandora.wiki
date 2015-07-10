@@ -29,18 +29,19 @@ Nothing to report.
 * **Fedora 4 Interest Group** (David) 
 Nothing to report.
 
-* **GIS Interest Group** (Donald) 
+* **GIS Interest Group** (Donald)   
 The meeting for this week was rescheduled for next July and the agenda can be found at (https://github.com/Islandora/Islandora-GIS-Interest-Group/blob/master/meetings/05.md).
 
-* **Documentation Interest Group** (Melissa)
+* **Documentation Interest Group** (Melissa)  
 They are dealing with suggestions from our last meeting. There is a recommendation for a current documentation (https://jira.duraspace.org/browse/ISLANDORA-1343) and the group will discuss how to make this possible.
-* **Dev Ops Interest Group** (Noah)
+
+* **Dev Ops Interest Group** (Noah)  
 Currently, this IG is working on documentation (https://github.com/Islandora/Islandora-DevOps-Interest-Group/blob/master/meetings/02.md). They are putting together a panel for a conference.
 
-* **Metadata Interest Group** (Jennifer)
+* **Metadata Interest Group** (Jennifer)  
 The IG met last month and took care of housekeeping such as updated the IG site and getting the wiki going. The next meeting is this Monday.
 
-* **UI Interest Group** (Melissa)
+* **UI Interest Group** (Melissa)  
 The brainstorming ideas can be found at (https://docs.google.com/document/d/1HIq1qPD65GrhPjo7ejLArj0yRPZIb0w6ucemCaX5tIk/edit#heading=h.h7swd0vvvkly)
 First meeting will be the 22nd of July.
 https://github.com/Islandora/Islandora-UI-Interest-Group/blob/master/meetings/01.md
@@ -51,10 +52,10 @@ _Islandora Camp updates_
 
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
 
-     * 44 Attendees, more pending. 
+     * 44 Attendees, more pending.   
 Numbers are strong and keep growing.
 
-* iCampCT
+* iCampCT  
 Nothing to report. Noah would like to help with planning.
 
 _CLAs_
