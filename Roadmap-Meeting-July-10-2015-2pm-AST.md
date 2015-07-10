@@ -12,7 +12,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Nick's updates: 
 
-    * List of Github organizations, and what should be in each: https://gist.github.com/ruebot/db34a4405c6110a40306﻿
+    * List of Github organizations, and what should be in each: https://gist.github.com/ruebot/db34a4405c6110a40306
 
 **Action Item** — Forward on the Drafts to the Documentation Interest Group so they can review and update the Wiki with the Draft (https://gist.github.com/ruebot/97feeda58cf0768bea41). - **Done**
 
