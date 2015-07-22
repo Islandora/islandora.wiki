@@ -50,8 +50,6 @@ _CLAs_
 
 ## New Business
 
-* New Roadmap Member: Welcome, Noah Smith!
-
 * Solicitation in the community - what do we want to allow?
 
 ## Roundtable
