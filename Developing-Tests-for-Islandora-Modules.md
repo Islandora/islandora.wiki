@@ -71,7 +71,7 @@ Tests are contained within a class, ending in TestCase, that is extended from a 
 Tests should **probably** contain:
 * A public `setUp()` function. This is not necessary unless you want to select more modules besides Islandora to enable during the setup phase, or establish global settings across all of the tests in the class. These are better detailed in the [base skeleton](#a-base-test-skeleton) below.
 
-Tests should **ABSOLUTELY NOT CONTAIN** an extension of the test `tearDown()` function. **THIS CANNOT BE STRESSED ENOUGH**. The existing `tearDown()` functionality does everything in its power to establish the Fedora environment to the same as it was before the tests began. Changing this functionality through extensions of the method **can irreparably damage your Fedora repository**. **Do not** extend this method.
+Tests should **ABSOLUTELY NOT CONTAIN** an extension of the test `tearDown()` function **WITHOUT CALLING** `parent::tearDown()`. **THIS CANNOT BE STRESSED ENOUGH**. The existing parent `tearDown()` functionality does everything in its power to establish the Fedora environment to the same as it was before the tests began. Changing this functionality through extensions of the method **can irreparably damage your Fedora repository**. **Do not** extend this method without calling `parent::tearDown()`.
 
 ***
 
