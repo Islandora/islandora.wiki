@@ -46,13 +46,17 @@ Tests in Drupal are defined at the end of a tree of classes extended from the Dr
 >>
 >>>IslandoraUnitTestCase
 >>>
->>>> **WhateverUnitTestCase**
+>>>> **WhateverTestCase**
 >>
 >> DrupalWebTestCase
 >>
 >>> IslandoraWebTestCase
 >>>
->>>> **WhateverWebTestCase**
+>>>> **WhateverTestCase**
+>>>
+>>> IslandoraCollectionWebTestCase
+>>>
+>>>> **WhateverTestCase**
 
 Where the bolded class names are the actual test classes. These test classes define the test as it shows up in the list of tests, as well as what the test does.
 
