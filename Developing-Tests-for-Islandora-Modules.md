@@ -30,11 +30,11 @@ This document is designed to help developers create tests using the existing fra
 >
 >> [Enabling the Travis-CI webhook](#enabling-the-travis-ci-webhook)
 >>
->> [Creating a .travis.yml](#creating-a-travis-yml)
+>> [Creating a .travis.yml](#creating-a-travisyml)
 >>>
 >>> [The Travis-CI Islandora environment](#the-travis-ci-islandora-environment)
 >>>
->>> [A sample .travis.yml](#a-sample-travis-yml)
+>>> [A sample .travis.yml](#a-sample-travisyml)
 
 # The Base Test Classes
 
