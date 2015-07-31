@@ -210,7 +210,7 @@ $api = new FedoraApi($connection, $serializer);
 $repository = new FedoraRepository($api, $cache);
 
 // Replace 'object:pid' with the PID of the object to be loaded.
-$object = new FedoraObject('object:pid', $repository);
+$object = $repository->getObject('object:pid');
 /**
  * Finally, you can manipulate your object here.
  */
