@@ -32,7 +32,7 @@ _Interest Groups_
 
 * **UI Interest Group** (Melissa)  
 
-* **IR Interest Group (new!)
+* **IR Interest Group** (new!)
  
 _Islandora Camp updates_
 
