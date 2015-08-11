@@ -1,0 +1,62 @@
+* Chair: Nick
+* Notetaker: Donald
+
+Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
+
+* Attending: 
+* Apologies: 
+
+## Old Business
+
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-24-2015-2pm-AST)
+
+* GitHub re-org (Nick)
+
+* New module for LSAP: [Usage stats](https://github.com/discoverygarden/islandora_usage_stats) - accepted and moved.
+    
+_Interest Groups_
+
+* **Preservation Interest Group** (Donald/Paul)  
+
+* **Archival Interest group** (Melissa)  
+
+* **Fedora 4 Interest Group** (David)   
+
+* **GIS Interest Group** (Donald)   
+
+* **Documentation Interest Group** (Melissa)  
+
+* **Dev Ops Interest Group** (Noah)  
+
+* **Metadata Interest Group** (Jennifer)  
+
+* **UI Interest Group** (Melissa)  
+
+* **IR Interest Group (new!)
+ 
+_Islandora Camp updates_
+
+* [Islandora Conference](http://islandora.ca/camps/conference2015)   
+
+* iCampCT  
+
+_CLAs_
+
+
+## New Business
+
+* New member: Rosie LeFaive
+   * Mark Leggott and Paul Pound departing
+
+* New LSAP offers:
+   * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) offered by Mark Jordan
+
+* 7.x-16 release 
+
+## Roundtable
+
+## Closing Remarks
+
+Next meeting: 
+Chair: Gabriela Mircea
+Notes: Mark Cooper
