@@ -50,6 +50,7 @@ _CLAs_
 
 * New LSAP offers:
    * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) offered by Mark Jordan
+   * [Islandora Altmetrics](https://github.com/willtp87/islandora_altmetrics) offered by Will Panting and Donald Moses
 
 * 7.x-16 release 
 
