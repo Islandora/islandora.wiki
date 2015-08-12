@@ -52,6 +52,8 @@ _CLAs_
    * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) offered by Mark Jordan
    * [Islandora Altmetrics](https://github.com/willtp87/islandora_altmetrics) offered by Will Panting and Donald Moses
 
+* Update LSAP to reflect common practices (offer on the lists, definition of "known software)
+
 * 7.x-16 release 
 
 ## Roundtable
