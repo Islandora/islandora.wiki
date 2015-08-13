@@ -56,7 +56,7 @@ _CLAs_
 
 * Update LSAP to reflect common practices (offer on the lists, definition of "known software)
 
-* 7.x-16 release
+* 7.x-1.6 release
 
 * Formalize "Committers" -- see also [Fedora Committers](https://wiki.duraspace.org/display/FF/Fedora+Committers)
 
