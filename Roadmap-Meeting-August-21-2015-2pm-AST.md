@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * GitHub re-org (Nick)
 
 * New module for LSAP: [Usage stats](https://github.com/discoverygarden/islandora_usage_stats) - accepted and moved.
+
+* CLAs
     
 _Interest Groups_
 
@@ -54,7 +56,9 @@ _CLAs_
 
 * Update LSAP to reflect common practices (offer on the lists, definition of "known software)
 
-* 7.x-16 release 
+* 7.x-16 release
+
+* Formalize "Committers" -- see also [Fedora Committers](https://wiki.duraspace.org/display/FF/Fedora+Committers)
 
 ## Roundtable
 
