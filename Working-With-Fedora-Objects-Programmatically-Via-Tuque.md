@@ -302,7 +302,7 @@ Name|Description|Parameters|Return Value
 `count()`|The number of revisions in the datastream's history.|None|An `int` representing the number of revisions in the datastream history.
 `getContent()`|Returns the binary content of the datastream.|None|A `string` representing the contents of the datastream.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
-`setContentFromFile($path)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used.|None
+`setContentFromFile($path, $copy)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used; `$copy` - a `boolean` representing whether the object should be copied and managed by Tuque.|None
 `setContentFromString($string)`|Sets the content of a datastream from a `string`.|`$string` - the string to set the content from.|None
 `setContentFromUrl($url)`|Attempts to set the content of a datastream from content downloaded using a standatd HTTP request (NOT HTTPS).|`$url` - the URL to grab the data from.|None
 
