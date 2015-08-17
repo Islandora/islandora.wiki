@@ -3,7 +3,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Commiter/Contributor | Institution             | iCLA on file | cCLA on file |
 |----------------------|-------------------------|--------------|--------------|
 | Nick Ruest           | York University         | :+1:         | :-1:         |
-| Peter Murray         | LYRASIS                 | :+1:         | :+1:         |
+| Peter Murray         | Cherry Hill             | :+1:         | :-1:         |
 | Mark Jordan          | Simon Fraser University | :+1:         | :-1:         |
 | Donald Moses         | UPEI                    | :+1:         | :+1:         |
 | Jordan Dukart        | discoverygarden inc.    | :+1:         | :+1:         |
