@@ -72,13 +72,15 @@ module_load_include('inc', 'islandora', 'includes/solution_packs');
 $form += islandora_viewers_form('islandora_example_viewers', 'some_mimetype');
 ```
 
-If a custom viewer is required the islandora_example.module page hook_CMODEL_PID_islandora_view_object must be implemented.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
+If a custom view is required the islandora_example.module page hook_CMODEL_PID_islandora_view_object must be implemented.  The code which invokes this hook will supply an IslandoraFedoraObject representing the object being displayed. 
 
-A theme function must be registered with hook_theme telling Drupal the name of the theme function where it is located.  The theme function will create an array of variable to passed to a .tpl file which will then expose the object.
+Please note that great care should be taken when changing the behavior of existing implementations as backwards compatibility is critical.
+
+One possible approach is to have a theme function registered with hook_theme telling Drupal the name of the theme function where it is located.  The theme function will create an array of variable to passed to a .tpl file which will then expose the object.
+The Content Model hook function can then call a theme function in the file identified hook_theme(theme/theme.inc in this example) and attempts to find a function matching the pattern identified as a parameter of hook_theme.  If theme.inc has a function called islandora_example_preprocess_mymodule, that function will allow you to extract and interpolate object data to pass on to the .tpl file for display.  The preprocess hook is not an Islandora hook, it supplied by Drupal. 
 
 Example:
 
-hook_theme:
 ```php
 function my_example_theme($existing, $type, $theme, $path) {
   return array(
@@ -90,17 +92,13 @@ function my_example_theme($existing, $type, $theme, $path) {
     )
   );
 }
-```
-
-hook_CMODEL_PID_islandora_view_object:
-```php
 islandora_example_islandora_exampleCModel_islandora_view_object($object, $page_number, $page_size) {
   $output = theme('mymodule', array('islandora_object' => $object));
   return array('' => $output);
 }
 ```
 
-When a Fedora object is called for exposure, an IslandoraFedoraObject is passed to the view object hook.  The Content Model hook function then calls a theme function in the file identified hook_theme(theme/theme.inc in this example) and attempts to find a function matching the pattern identified as a parameter of hook_theme.  If theme.inc has a function called islandora_example_preprocess_mymodule, that function will allow you to extract and interpolate object data to pass on to the .tpl file for display.  The preprocess hook is not an Islandora hook, it supplied by Drupal. 
+We have learned over time through hard experience and example of core Drupal that it is much easier to work with Drupal's renderable arrays rather than fully rendered markup created through the the themeing system at this level. So the preferred approach is now to return renderable arrays from islandora_view_object so that they are easily modified in islandora_view_object_alter. Many core solution packs still use the method above however as the cost to change their workings is very high.
 
 == Organization
 
