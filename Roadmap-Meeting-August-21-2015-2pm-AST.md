@@ -55,6 +55,8 @@ _CLAs_
    * [Islandora Altmetrics](https://github.com/willtp87/islandora_altmetrics) offered by Will Panting and Donald Moses
    * [Archidora](https://github.com/discoverygarden/archidora) offered by [Tim Hutchinson](https://groups.google.com/d/msg/islandora/ecg_rmtXV4s/hQB7MOnlCQAJ) (Mark Jordan volunteered to be CM)
    * [Islandora Datastream Exporter](https://github.com/discoverygarden/islandora_datastream_exporter) offer by [Tim Hutchinson](https://groups.google.com/d/msg/islandora/p9oyeRchhPg/BB-QAOjlCQAJ)
+   * [Binary Solution Pack](https://github.com/discoverygarden/islandora_binary_object) offered by dgi (CM has been arranged)
+   * [Islandora Populator](https://github.com/willtp87/islandora_altmetrics) offered by dgi (CM has been arranged)
 
 * Update LSAP to reflect common practices (offer on the lists, definition of "known software)
 
