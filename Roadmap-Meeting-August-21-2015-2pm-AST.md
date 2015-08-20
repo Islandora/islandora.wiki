@@ -47,12 +47,14 @@ _CLAs_
 
 ## New Business
 
-* New member: Rosie LeFaive
-   * Mark Leggott and Paul Pound departing
+* New members: Rosie LeFaive and Will Panting
+   * NIel Banks, Mark Leggott, and Paul Pound departing
 
 * New LSAP offers:
    * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) offered by Mark Jordan
    * [Islandora Altmetrics](https://github.com/willtp87/islandora_altmetrics) offered by Will Panting and Donald Moses
+   * [Archidora](https://github.com/discoverygarden/archidora) offered by [Tim Hutchinson](https://groups.google.com/d/msg/islandora/ecg_rmtXV4s/hQB7MOnlCQAJ) (Mark Jordan volunteered to be CM)
+   * [Islandora Datastream Exporter](https://github.com/discoverygarden/islandora_datastream_exporter) offer by [Tim Hutchinson](https://groups.google.com/d/msg/islandora/p9oyeRchhPg/BB-QAOjlCQAJ)
 
 * Update LSAP to reflect common practices (offer on the lists, definition of "known software)
 
