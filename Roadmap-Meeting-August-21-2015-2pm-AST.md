@@ -48,7 +48,7 @@ _CLAs_
 ## New Business
 
 * New members: Rosie LeFaive and Will Panting
-   * NIel Banks, Mark Leggott, and Paul Pound departing
+   * Nigel Banks, Mark Leggott, and Paul Pound departing
 
 * New LSAP offers:
    * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) offered by Mark Jordan
