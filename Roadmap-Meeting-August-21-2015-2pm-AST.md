@@ -19,6 +19,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * CLAs
    * Aaron Coburn has submitted a CLA.
    * Message to the list re: CLA submissions from the community. Nick to sent out next week.
+* Review LSAP procedures and clarify
+   * http://islandora.ca/developers/lsap
+   * step 3 - add option to transfer to Islandora Labs if not well known.
+       * once code has been reviewed by committers, it can progress to core if appropriate.
+   * discuss about F4 Github orgs and the steps code flow through - https://wiki.duraspace.org/display/FF/F4+GitHub+Organizations
+   * Further steps amended and updated document will appear
+      * votes 6 +1, 1 +0
 
 _Interest Groups_
 
@@ -48,19 +55,30 @@ _Islandora Camp updates_
 
 _CLAs_
 
-
 ## New Business
 
-* New members: Rosie LeFaive and Will Panting
-   * Nigel Banks, Mark Leggott, and Paul Pound departing
+* New members: Welcome to Rosie Le Faive and Will Panting
+* Departing members: Thank you to Nigel Banks, Mark Leggott, and Paul Pound 
 
 * New LSAP offers:
    * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) offered by Mark Jordan
+       * LSAP - need to clarify on rights to offer code.
+       * Vote can follow via email after clarification.
    * [Islandora Altmetrics](https://github.com/willtp87/islandora_altmetrics) offered by Will Panting and Donald Moses
+       * votes 5 +1, 1 abstain, seek votes from Noah, Jenn, 
    * [Archidora](https://github.com/discoverygarden/archidora) offered by [Tim Hutchinson](https://groups.google.com/d/msg/islandora/ecg_rmtXV4s/hQB7MOnlCQAJ) (Mark Jordan volunteered to be CM)
+       * LSAP
+          * first 2 steps completed. Need CLA from Tim.
+          * Need to clarify on rights to offer code.
+          * 7 +1 to move to Labs
    * [Islandora Datastream Exporter](https://github.com/discoverygarden/islandora_datastream_exporter) offer by [Tim Hutchinson](https://groups.google.com/d/msg/islandora/p9oyeRchhPg/BB-QAOjlCQAJ)
+       * LSAP - need to clarify on rights to offer code.
+       * 7 +1 to move to labs
    * [Binary Solution Pack](https://github.com/discoverygarden/islandora_binary_object) offered by dgi (CM has been arranged)
+       * LSAP - steps 1-3 covered. CLAs covered. 
+       * 5 +1, move to labs
    * [Islandora Populator](https://github.com/discoverygarden/islandora_populator) offered by dgi (CM has been arranged)
+       * 5 +1, move to core
 
 * Update LSAP to reflect common practices (offer on the lists, definition of "known software)
 
