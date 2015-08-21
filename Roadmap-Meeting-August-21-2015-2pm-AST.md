@@ -3,19 +3,23 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
-* Apologies: 
+* Attending: Nick (Chairing), Melissa, Rosie, Mark, David, William
+* Apologies: Jenn E.
 
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-24-2015-2pm-AST)
 
 * GitHub re-org (Nick)
-
+   * https://github.com/islandora-deprecated regain control
+   * private githubs removed from Islandora org
+   * core is now (open) free so some funds are saved
 * New module for LSAP: [Usage stats](https://github.com/discoverygarden/islandora_usage_stats) - accepted and moved.
-
+   * thank you to Ryerson, DGI
 * CLAs
-    
+   * Aaron Coburn has submitted a CLA.
+   * Message to the list re: CLA submissions from the community. Nick to sent out next week.
+
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald/Paul)  
