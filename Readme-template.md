@@ -29,6 +29,10 @@ Set the paths for `example` and `module` in Administration » Islandora » MODUL
 
 Include a screenshot of configuration page.
 
+## Documentation
+
+Further documentation for this module is available at [include link to relevant documentation in the Islandora wiki]
+
 ## Troubleshooting/Issues
 
 Having problems or solved a problem? Check out the Islandora google groups for a solution.
