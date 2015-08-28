@@ -61,6 +61,8 @@ _CLAs_
    * Move Islandora Image Annotation to labs
    * Deprecate JWPlayer
 
+* 7.x-1.x vs. 7.x-2.x -- No more features/improvements?
+ 
 ## Roundtable
 
 ## Closing Remarks
