@@ -18,6 +18,8 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Paul Church          | Ryerson University      | :+1:         | :-1:         |
 | Aaron Coburn         | Amherst College         | :+1:         | :-1:         |
 | Diego Pino           | REUNA Chile             | :+1:         | :-1:         |
+| Althaf Mohamed       | Honeywell               | :+1:         | :-1:         |
+| Bryan Brown          | Florida State University| :+1:         | :-1:         |
 |                      | LYRASIS                 |              | :+1:         |
 |                      | discoverygarden inc.    |              | :+1:         |
 |                      | UPEI                    |              | :+1:         |
