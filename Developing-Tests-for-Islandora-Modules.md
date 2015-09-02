@@ -428,7 +428,6 @@ To use this, you will need:
 * The above [Travis build environment](http://alpha.library.yorku.ca/travis-vm/travis-cookbooks_php-precise_1441196236460_23267.ova)
 * [VirtualBox](https://www.virtualbox.org/), which is expected as the .ova import environment
 * Git; how to install this (or whether it even needs to be installed) depends on your operating system
-* Your .travis.yml file
 * The ability to install Ruby gems
 
 To run the build (on a POSIX-y machine):
