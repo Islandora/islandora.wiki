@@ -440,7 +440,8 @@ To run the build (on a POSIX-y machine):
 * `ln -s /path/to/travis-build ~/.travis/travis-build`
 * `git clone https://github.com/your-account/your-module.git`
 * `cd your-module`
-* `travis compile n > build.sh` where n is the number of the build you'd like to run; it may ask you if the detected GitHub repository is correct
+* `travis compile m.n > build.sh` where m is the number of the build you'd like to run, and n is the expanded number of the job you'd like to run from the matrix (e.g. for Islandora use cases that have 3 PHP versions and 3 Fedora versions, n 1 represents the first listed PHP version and the first listed Fedora version, n 2 represents the first listed PHP version and the second listed Fedora version, and so on)
+* **NOTE**: the Git repository and branch aren't populated into the resultant shell script. Until we figure out why, these will have to be added in by hand to the git.checkout portion of the script.
 * Import the Travis build environment into VirtualBox
 * Take a snapshot of it; otherwise, you'll need to re-import every time you want to re-run the build
 * Log into the environment
