@@ -446,7 +446,7 @@ To run the build (on a POSIX-y machine):
 * Take a snapshot of it; otherwise, you'll need to re-import every time you want to re-run the build
 * Log into the environment
 * Move the build.sh script created with travis-build to your box's `/home/travis/builds` folder using Wizard Magic
-* `chmod +x build.sh`
-* `./build.sh`
+* `chmod +x /home/travis/builds/build.sh`
+* `/home/travis/builds/build.sh`
 
 This should run your build. You can then revert your snapshot, re-copy over build.sh, and run it again to run it again.
