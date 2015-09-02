@@ -35,6 +35,8 @@ This document is designed to help developers create tests using the existing fra
 >>> [The Travis-CI Islandora environment](#the-travis-ci-islandora-environment)
 >>>
 >>> [A sample .travis.yml](#a-sample-travisyml)
+>>>
+>> [Troubleshooting Travis builds](#troubleshooting-travis-builds)
 
 # The Base Test Classes
 
@@ -344,7 +346,6 @@ The Drupal installation includes the following modules downloaded and enabled:
 
 #### A sample .travis.yml
 
-
 ```
 # The language section tells Travis how to customize the environment. We tend
 # to test against PHP 5.3 through 5.5
@@ -402,3 +403,50 @@ after_failure:
   - cat $HOME/sites/default/files/simpletest/verbose/*
   - cat /home/travis/islandora_tomcat/server/logs/*
 ```
+
+### Troubleshooting Travis builds
+
+Two chief methods exist for troubleshooting Travis builds:
+
+* The .travis.yml after_failure section
+* A local Travis environment
+
+The after_failure section is appropriate for troubleshooting if you know where error logs should end up for the part that's failing and can simply `cat` or `cat | grep "what i'm looking for"` them.
+
+If you don't, however, a local Travis environment can be used to dig around in the failed build, check the status of things, re-run tests rapidly, and see what happens. Building a local Travis box is unfortunately, however, an incredibly time-intensive process (about four hours would have to be set aside just to build the base box and Vagrant instance, and that assumes everything goes smoothly), so an exported Travis PHP virtual machine is available here:
+
+[Travis Build Environment](http://alpha.library.yorku.ca/travis-vm/travis-cookbooks_php-precise_1441196236460_23267.ova)
+
+This build:
+
+* Uses the Travis travis-precise base box (Ubuntu 12.04)
+* Is provisioned by the chef-solo php-precise provisioner from [travis-cookbooks](https://github.com/travis-ci/travis-cookbooks)
+* Has the login credentials 'travis' for both the username and password
+
+To use this, you will need:
+
+* The above [Travis build environment](http://alpha.library.yorku.ca/travis-vm/travis-cookbooks_php-precise_1441196236460_23267.ova)
+* [VirtualBox](https://www.virtualbox.org/), which is expected as the .ova import environment
+* Git; how to install this (or whether it even needs to be installed) depends on your operating system
+* Your .travis.yml file
+* The ability to install Ruby gems
+
+To run the build (on a POSIX-y machine):
+
+* `gem install travis`
+* `gem install bundler`
+* `git clone https://github.com/travis-ci/travis-build.git`
+* `cd travis-build`
+* `bundle install --gemfile Gemfile`
+* `ln -s /path/to/travis-build ~/.travis/travis-build`
+* `git clone https://github.com/your-account/your-module.git`
+* `cd your-module`
+* `travis compile n > build.sh` where n is the number of the build you'd like to run; it may ask you if the detected GitHub repository is correct
+* Import the Travis build environment into VirtualBox
+* Take a snapshot of it; otherwise, you'll need to re-import every time you want to re-run the build
+* Log into the environment
+* Move the build.sh script created with travis-build to your box using Wizard Magic
+* `chmod +x build.sh`
+* `./build.sh`
+
+This should run your build. You can then revert your snapshot, re-copy over build.sh, and run it again to run it again.
