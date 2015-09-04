@@ -44,6 +44,8 @@ No updates. Need to schedule next meeting. Hoping for a regularly scheduled date
 
 * **Archival Interest group** (Melissa)  
 
+Nothing to report. Working on date to reconvene.
+
 * **Fedora 4 Interest Group** (David)   
 
 * **GIS Interest Group** (Donald)   
