@@ -3,17 +3,22 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
-* Apologies: 
+* Attending: Gabriela, Melissa, Will, Nick, Rosie
+* Apologies: Jennifer, Mark C, Donald, Noah
 
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-21-2015-2pm-AST)
+     * Approved
 
 * CLAs
-      * Message to the list re: CLA submissions from the community. 
+      * Message to the list re: CLA submissions from the community. Melissa and Nick to coordinate and send this on Sept 9.
 
 * 7.x-1.6 release
+     * Code freeze was Tuesday. We have [volunteers](https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkIUgY/edit#gid=1041823630) for all roles on every module. Record number of volunteers overall - 41. Check out this [graph](https://twitter.com/islandora/status/638390552334086144)
+     * Auditors have started work, should be done by Sept 15
+     * RC will be out on time.
+     * Community sprint is underway as well, feeding into the release. 10 volunteers with varying levels of expertise. Finished about 20 tickets since Monday.
 
 * LSAP offers:
    * [Newspaper Batch](https://github.com/mjordan/islandora_newspaper_batch) 
