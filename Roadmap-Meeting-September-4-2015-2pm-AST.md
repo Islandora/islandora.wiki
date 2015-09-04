@@ -28,7 +28,15 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    * [Binary Solution Pack](https://github.com/discoverygarden/islandora_binary_object)
    * [Islandora Populator](https://github.com/discoverygarden/islandora_populator)
 
+All accepted. Labs for:
+
+- Archidora
+- Binary Solution Pack
+- Islandora Datastream Exporter
+
 * Formalize "Committers" -- see also [Fedora Committers](https://wiki.duraspace.org/display/FF/Fedora+Committers)
+
+No current process to say "who is, who isn't" committer. Looking to adopt (something similar to) Fedora Committer process. Need to work out how to formalize who the core committer's are.
 
 _Interest Groups_
 
