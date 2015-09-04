@@ -56,6 +56,8 @@ Problem is momentum behind new stack, not enough with 2.5 people (Danny, Nick, J
 
 * **GIS Interest Group** (Donald)   
 
+No update. Last meeting 07/14.
+
 * **Documentation Interest Group** (Melissa)  
 
 * **Dev Ops Interest Group** (Noah)  
