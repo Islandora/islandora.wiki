@@ -109,7 +109,9 @@ No new ones.
 No component manager for Image Annotation, therefore move from core to labs.
 
 * 7.x-1.x vs. 7.x-2.x -- No more features/improvements?
- 
+
+See Fedora4 IG notes.
+
 ## Roundtable
 
 ## Closing Remarks
