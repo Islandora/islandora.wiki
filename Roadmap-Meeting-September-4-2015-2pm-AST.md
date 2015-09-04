@@ -104,7 +104,6 @@ No new ones.
 
 * Module moves:
    * Move Islandora Image Annotation to labs
-   * Deprecate JWPlayer
 
 No component manager for Image Annotation, therefore move from core to labs.
 
