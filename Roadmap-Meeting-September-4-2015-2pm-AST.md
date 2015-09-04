@@ -94,6 +94,10 @@ _CLAs_
 
 ## New Business
 
+* Board vote to extend Roadmap members:
+
+Original partners have board representation but not a Roadmap member, which is unequal. Will add 3 (?) new Roadmap members.
+
 * New LSAP offers:
    
 * Module moves:
