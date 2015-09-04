@@ -84,6 +84,8 @@ _Islandora Camp updates_
 
 * [Islandora Conference](http://islandora.ca/camps/conference2015)   
 
+Conference will only happen every other year (board decision) -- next one 2017. Next summer covered by Vancouver camp.
+
 * iCampCT  
 
 _CLAs_
