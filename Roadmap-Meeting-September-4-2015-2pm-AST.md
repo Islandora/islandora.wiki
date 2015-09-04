@@ -40,6 +40,8 @@ _Interest Groups_
 
 * **Preservation Interest Group** (Donald)  
 
+No updates. Need to schedule next meeting. Hoping for a regularly scheduled date.
+
 * **Archival Interest group** (Melissa)  
 
 * **Fedora 4 Interest Group** (David)   
