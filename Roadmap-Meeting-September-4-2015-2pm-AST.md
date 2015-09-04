@@ -34,7 +34,7 @@ All accepted. Labs for: Archidora, Binary Solution Pack, Islandora Datastream Ex
 
 No current process to say "who is, who isn't" committer. Looking to adopt (something similar to) Fedora Committer process. Need to work out how to formalize who the core committers are. Fedora process for adding new committers is same as Apache process. Also, some overlap in communities (with Fedora) so shared experience benefits.
 
-Next steps: draft proposal for next Roadmap meeting to vote on. General support for grandfathering in "existing" known committers.
+Next steps: draft proposal for next Roadmap meeting to vote on. General support for grandfathering in "existing" known committers. There will be a private mailing list for the committer group (where voting to add new committers can happen).
 
 _Interest Groups_
 
