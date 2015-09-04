@@ -48,6 +48,10 @@ Nothing to report. Working on date to reconvene.
 
 * **Fedora 4 Interest Group** (David)   
 
+https://github.com/islandora-interest-groups/Islandora-Fedora4-Interest-Group/blob/master/meetings/10.md
+
+Talked about the future of the project. Leads: Danny, Nick -- formally "off" project. Topic for Roadmap Committee (and community) -- whether to "pause" development of current stack and focus on new stack.
+
 * **GIS Interest Group** (Donald)   
 
 * **Documentation Interest Group** (Melissa)  
