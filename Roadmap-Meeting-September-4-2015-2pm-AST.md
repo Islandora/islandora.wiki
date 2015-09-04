@@ -60,13 +60,25 @@ No update. Last meeting 07/14.
 
 * **Documentation Interest Group** (Melissa)  
 
+No update.
+
 * **Dev Ops Interest Group** (Noah)  
+
+No update.
 
 * **Metadata Interest Group** (Jennifer)  
 
+No update.
+
 * **UI Interest Group** (Rosie)  
 
+Fixed day of month to meet established. Lots of tickets to address (not all in JIRA yet). Looking forward to solving stuff.
+
 * **IR Interest Group** (new!)
+
+In process.
+
+New report method for Interest Groups: quarterly reports.
  
 _Islandora Camp updates_
 
