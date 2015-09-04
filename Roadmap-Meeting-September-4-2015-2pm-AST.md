@@ -52,6 +52,8 @@ https://github.com/islandora-interest-groups/Islandora-Fedora4-Interest-Group/bl
 
 Talked about the future of the project. Leads: Danny, Nick -- formally "off" project. Topic for Roadmap Committee (and community) -- whether to "pause" development of current stack and focus on new stack.
 
+Problem is momentum behind new stack, not enough with 2.5 people (Danny, Nick, Jared). Needs focus to succeed.
+
 * **GIS Interest Group** (Donald)   
 
 * **Documentation Interest Group** (Melissa)  
