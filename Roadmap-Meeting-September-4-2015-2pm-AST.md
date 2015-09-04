@@ -99,10 +99,14 @@ _CLAs_
 Original partners have board representation but not a Roadmap member, which is unequal. Will add 3 (?) new Roadmap members.
 
 * New LSAP offers:
-   
+
+No new ones.
+
 * Module moves:
    * Move Islandora Image Annotation to labs
    * Deprecate JWPlayer
+
+No component manager for Image Annotation, therefore move from core to labs.
 
 * 7.x-1.x vs. 7.x-2.x -- No more features/improvements?
  
