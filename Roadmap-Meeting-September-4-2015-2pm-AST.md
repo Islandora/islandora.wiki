@@ -114,6 +114,8 @@ See Fedora4 IG notes.
 
 ## Roundtable
 
+Focused on Sprints. General sense it's going well, lots of good effort.
+
 ## Closing Remarks
 
 Next meeting: 
