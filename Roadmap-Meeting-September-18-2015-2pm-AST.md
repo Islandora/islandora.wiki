@@ -1,0 +1,63 @@
+* Chair: Nick Ruest
+* Notetaker: Jennifer Eustis
+
+Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
+
+* Attending: 
+* Apologies: 
+
+## Old Business
+
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-4-2015-2pm-AST)
+     * Approved
+
+* CLAs
+      * Message to the list re: CLA submissions from the community. Sent September 8. See CLA section below for feedback.
+
+* 7.x-1.6 release
+
+* Formalize "Committers" -- see also [Fedora Committers](https://wiki.duraspace.org/display/FF/Fedora+Committers)
+   * Proposal [here](https://gist.github.com/ruebot/e61897ec38eba492143a)
+
+_Interest Groups_
+
+* **Preservation Interest Group** (Donald)  
+
+* **Archival Interest group** (Melissa)  
+
+* **Fedora 4 Interest Group** (David)   
+
+* **GIS Interest Group** (Donald)   
+
+* **Documentation Interest Group** (Melissa)  
+
+* **Dev Ops Interest Group** (Noah)  
+
+* **Metadata Interest Group** (Jennifer)  
+
+* **UI Interest Group** (Rosie)  
+
+* **IR Interest Group** (new!)
+
+
+_Islandora Camp updates_
+
+* iCampCT  
+
+_CLAs_
+
+* Patent language is a problem for many institutions. We didn't add it - do we need to keep it?
+
+## New Business
+
+* Board vote to extend Roadmap members:
+
+
+## Roundtable
+
+
+## Closing Remarks
+
+Next meeting: 
+Chair: Jennifer
+Notes: Will
