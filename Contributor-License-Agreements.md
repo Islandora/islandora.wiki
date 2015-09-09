@@ -20,6 +20,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Diego Pino           | REUNA Chile             | :+1:         | :-1:         |
 | Althaf Mohamed       | Honeywell               | :+1:         | :-1:         |
 | Bryan Brown          | Florida State University| :+1:         | :-1:         |
+| Phil Redmon          | University of Missouri  | :+1:         | :-1:         |
 |                      | LYRASIS                 |              | :+1:         |
 |                      | discoverygarden inc.    |              | :+1:         |
 |                      | UPEI                    |              | :+1:         |
