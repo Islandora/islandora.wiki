@@ -6,7 +6,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Attending: 
 * Apologies: 
 
-# First business: Welcome to new members!
+* First business: Welcome to new members!
 
 ## Old Business
 
