@@ -52,7 +52,7 @@ _CLAs_
 
 ## New Business
 
-* Board vote to extend Roadmap members:
+* Islandora 7.x-1.7 - last feature release. New development should be 7.x-2.x
 
 
 ## Roundtable
