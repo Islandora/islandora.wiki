@@ -54,6 +54,8 @@ _CLAs_
 
 * Islandora 7.x-1.7 - last feature release. New development should be 7.x-2.x
 
+* Islandora 7.x-2.x needs early adopters
+
 
 ## Roundtable
 
