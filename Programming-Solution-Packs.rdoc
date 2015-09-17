@@ -111,3 +111,7 @@ Fedora Objects may be members of one or more collections.  When an object is add
 Relationships associated with an object's datastreams are stored in RELS-INT.  This allows an object's internal datastreams to have their own URI's and to have relationships between them clearly expressed.  
 
 Both REL-EXT and RELS-INT are expressed in RDF, and both are searchable using either SPARQL or ITQL through the resource index.
+
+== Multiple Content Models
+
+In general multiple content models are not well supported in Islandora.  Our CModel use was originally for traditional typification and while mixin style use is possible and exists in some places supporting it is not a priority and preserving existing functionality has priority.  Some of the issues implementing this are with (display)[https://jira.duraspace.org/browse/ISLANDORA-1440] and derivative collision.
