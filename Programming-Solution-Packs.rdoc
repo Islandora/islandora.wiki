@@ -114,4 +114,4 @@ Both REL-EXT and RELS-INT are expressed in RDF, and both are searchable using ei
 
 == Multiple Content Models
 
-In general multiple content models are not well supported in Islandora.  Our CModel use was originally for traditional typification and while mixin style use is possible and exists in some places supporting it is not a priority and preserving existing functionality has priority.  Some of the issues implementing this are with [display](https://jira.duraspace.org/browse/ISLANDORA-1440) and derivative collision.
+In general multiple content models are not well supported in Islandora.  Our CModel use was originally for traditional typification and while mixin style use is possible and exists in some places supporting it is not a priority and preserving existing functionality has priority.  Some of the issues implementing this are with (display)[https://jira.duraspace.org/browse/ISLANDORA-1440] and derivative collision.
