@@ -38,7 +38,7 @@ _Interest Groups_
 * **Archival Interest group** (Melissa)  
 
 * **Fedora 4 Interest Group** (Nick)
-  * [Fedora 4 Interest Group Report}(https://docs.google.com/document/d/15TEYhj9HCyO6AR7_UobB2PzDIx0brr4C8x47seu1si0/edit)   
+  * [Fedora 4 Interest Group Report](https://docs.google.com/document/d/15TEYhj9HCyO6AR7_UobB2PzDIx0brr4C8x47seu1si0/edit)   
   * General discussion about sustainability of Islandora 7.x-2 project and the need to continue to develop and push toward supporting F4.
 
 * **GIS Interest Group** 
