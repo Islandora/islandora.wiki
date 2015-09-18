@@ -3,8 +3,8 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
-* Apologies: 
+* Attending: Rosie, William, Nick, David, Mark, Melissa 
+* Apologies: Noah, Jennifer, 
 
 * First business: Welcome to new members!
 
@@ -14,7 +14,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      * Approved
 
 * CLAs
-      * Message to the list re: CLA submissions from the community. Sent September 8. See CLA section below for feedback.
+    * Message to the list re: CLA submissions from the community. Sent September 8. See CLA section below for feedback.
+      * CLA Item 3 - Patent Language
+           * CLA Language reflects GPLv3
 
 * 7.x-1.6 release
 
