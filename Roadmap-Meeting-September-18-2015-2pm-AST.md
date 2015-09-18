@@ -29,8 +29,8 @@ _Interest Groups_
 
 * **Fedora 4 Interest Group** (David)   
 
-* **GIS Interest Group** (Donald)   
-
+* **GIS Interest Group** 
+   * May need to be closed down
 * **Documentation Interest Group** (Melissa)  
 
 * **Dev Ops Interest Group** (Noah)  
