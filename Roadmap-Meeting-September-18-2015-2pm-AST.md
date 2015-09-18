@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Rosie, William, Nick, David, Mark, Melissa 
+* Attending: Rosie, William, Nick, David, Mark, Melissa, Carrel 
 * Apologies: Noah, Jennifer, 
 
 * First business: Welcome to new members!
@@ -22,7 +22,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      * This is an issue that the Board should review and resolve.
 
 * 7.x-1.6 release
-    * Tweet re: Release team growth
+    * [Tweet](https://twitter.com/islandora/status/644144566032027648) re: Release team growth
     * 1st Islandora Sprint - 38 tickets resolved
        * Variety of experts and noobies
 
@@ -33,13 +33,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald)  
+  * preparing annual report for the Islandora Foundation Board of Directors
 
 * **Archival Interest group** (Melissa)  
 
-* **Fedora 4 Interest Group** (David)   
+* **Fedora 4 Interest Group** (Nick)
+  * [Fedora 4 Interest Group Report}(https://docs.google.com/document/d/15TEYhj9HCyO6AR7_UobB2PzDIx0brr4C8x47seu1si0/edit)   
+  * General discussion about sustainability of Fedora
 
 * **GIS Interest Group** 
-   * May need to be closed down
+  * May need to be closed down
+
 * **Documentation Interest Group** (Melissa)  
 
 * **Dev Ops Interest Group** (Noah)  
