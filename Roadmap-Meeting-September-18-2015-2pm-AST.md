@@ -7,6 +7,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Apologies: Noah, Jennifer, 
 
 * First business: Welcome to new members!
+   * Welcome Carell and Mark
 
 ## Old Business
 
