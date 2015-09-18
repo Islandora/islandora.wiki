@@ -17,6 +17,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Message to the list re: CLA submissions from the community. Sent September 8. See CLA section below for feedback.
       * CLA Item 3 - Patent Language
            * CLA Language reflects GPLv3
+           * Will's comment - to prevent workarounds of the license.
+           * David's comment - Declan Fleming may be a good person to consult how the issue was resolved.
 
 * 7.x-1.6 release
 
