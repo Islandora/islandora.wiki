@@ -86,12 +86,15 @@ _CLAs_
   * Carell - discussion re: fundraising for F4 project and the timeline.
 
 * Islandora 7.x-2.x needs early adopters
-
+  * YUDL and UManitoba would be interested
+  * UPEI plan to migrate herbarium site as a learning/development project    
 
 ## Roundtable
 
 
+
 ## Closing Remarks
+
 
 Next meeting: 
 Chair: Jennifer
