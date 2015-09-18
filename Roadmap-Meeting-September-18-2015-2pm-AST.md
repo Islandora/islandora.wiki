@@ -46,10 +46,10 @@ _Interest Groups_
 
 * **GIS Interest Group** 
   * May need to be closed down.
-  * 
+  * Roadmap voted to dissolve the 
 
 * **Documentation Interest Group** (Melissa)
-   * no report  
+   * nothing to report  
 
 * **Dev Ops Interest Group** (Noah)  
   * [DGI shared Ubuntu documentation](https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group/issues/6#issuecomment-138987264)
@@ -73,10 +73,16 @@ _Islandora Camp updates_
 _CLAs_
 
 * Patent language is a problem for many institutions. We didn't add it - do we need to keep it?
+** see discussion above.
 
 ## New Business
 
 * Islandora 7.x-1.7 - last feature release. New development should be 7.x-2.x
+  * Nick proposes a vote on this recommendation. 
+  * Will - DGI continues to develop against 7.x-1 and create new features and modules. 
+  * General discussion about an approach to moving the community to 7.x-2.x. 
+  * Sprint for 7.x-2.x is Nov. 2-13
+  * No decision yet. Await community reaction to the F4 Interest Group report.
 
 * Islandora 7.x-2.x needs early adopters
 
