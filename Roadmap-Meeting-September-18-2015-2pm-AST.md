@@ -36,28 +36,39 @@ _Interest Groups_
   * preparing annual report for the Islandora Foundation Board of Directors
 
 * **Archival Interest group** (Melissa)  
+  * No meeting updates, no convenor
+  * Roapmap committee votes to dissolve
 
 * **Fedora 4 Interest Group** (Nick)
   * [Fedora 4 Interest Group Report](https://docs.google.com/document/d/15TEYhj9HCyO6AR7_UobB2PzDIx0brr4C8x47seu1si0/edit)   
   * General discussion about sustainability of Islandora 7.x-2 project and the need to continue to develop and push toward supporting F4.
+  * UPEI starting a F4 study group Friday mornings to get up to speed re: F4.
 
 * **GIS Interest Group** 
-  * May need to be closed down
+  * May need to be closed down.
+  * 
 
-* **Documentation Interest Group** (Melissa)  
+* **Documentation Interest Group** (Melissa)
+   * no report  
 
 * **Dev Ops Interest Group** (Noah)  
+  * [DGI shared Ubuntu documentation](https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group/issues/6#issuecomment-138987264)
 
 * **Metadata Interest Group** (Jennifer)  
+   * From Jennifier - We're going to have some back and forth with the IR interest group. The subgroups for MIG begin meeting on or after 9/29. We're still looking for people to volunteer for the subgroups.
 
 * **UI Interest Group** (Rosie)  
+  * Preparing report for Board.
 
 * **IR Interest Group** (new!)
+  * Meeting on Sept. 24
 
 
 _Islandora Camp updates_
 
 * iCampCT  
+  * Registrations coming along.
+  * Hylandora needs to be promoted.
 
 _CLAs_
 
