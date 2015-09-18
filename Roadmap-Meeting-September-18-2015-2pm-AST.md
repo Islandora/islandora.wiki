@@ -22,9 +22,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      * This is an issue that the Board should review and resolve.
 
 * 7.x-1.6 release
+    * Tweet re: Release team growth
+    * 1st Islandora Sprint - 38 tickets resolved
+       * Variety of experts and noobies
 
 * Formalize "Committers" -- see also [Fedora Committers](https://wiki.duraspace.org/display/FF/Fedora+Committers)
    * Proposal [here](https://gist.github.com/ruebot/e61897ec38eba492143a)
+   * Vote: Will, Nick, David, Rosemary, Mark B., Melissa all +1, Donald 0	
 
 _Interest Groups_
 
