@@ -92,7 +92,14 @@ _CLAs_
 
 ## Roundtable
 
-
+ * Carell - UManitoba ... splitting servers ... view only server for front end display and backend server for processing.
+ * David - F4 Camp event is sold out. Interest in developer focused camp - classroom style.
+ * Donald - generalizing data.upei.ca
+ * Mark Baggett - moving away from Digital Commons and perhaps adopting Islandora IR. Discussing with Bryan Brown (UFlorida).  Hiring a team lead for development.  Trying to transition from putting collections online to being more developer focused. Hoping to finish migrations.
+ * Rosie - migration projects coming up - D6 > D7.
+ * Will - nothing to report ... but will have something next meeting.
+ * Nick - 350K digital objects in the YUDL repo.
+   
 
 ## Closing Remarks
 
