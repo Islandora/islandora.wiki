@@ -83,6 +83,7 @@ _CLAs_
   * General discussion about an approach to moving the community to 7.x-2.x. 
   * Sprint for 7.x-2.x is Nov. 2-13
   * No decision yet. Await community reaction to the F4 Interest Group report.
+  * Carell - discussion re: fundraising for F4 project and the timeline.
 
 * Islandora 7.x-2.x needs early adopters
 
