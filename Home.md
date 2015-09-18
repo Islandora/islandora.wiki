@@ -14,6 +14,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ### Documentation for developers
 - [[Contributor License Agreements]]
+- [[Islandora Committers]]
 - [[Working With Fedora Objects Programmatically Via Tuque]]
 - [[Creating and Working With XML Forms]]
 - [[Programming Solution Packs]]
