@@ -300,7 +300,7 @@ Name|Type|Description
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
 `count()`|The number of revisions in the datastream's history.|None|An `int` representing the number of revisions in the datastream history.
-`getContent()`|Returns the binary content of the datastream.|None|A `string` representing the contents of the datastream.
+`getContent($file)`|Writes the the binary content of the datastream to the given file.|`$file` - the path to write the contents to.|A `boolean` asserting the success or failure of writing the contents.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
 `setContentFromFile($path, $copy)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used; `$copy` - a `boolean` representing whether the object should be copied and managed by Tuque.|None
 `setContentFromString($string)`|Sets the content of a datastream from a `string`.|`$string` - the string to set the content from.|None
@@ -316,7 +316,7 @@ Since they exist on an object as an array, datastreams can be iterated over usin
 foreach ($object as $datastream) {
   strtoupper($datastream->id);
   $datastream->label = "new label";
-  $datastream_content = $datastream->getContent();
+  $datastream_content = $datastream->content;
 }
 ```
 
