@@ -300,7 +300,7 @@ Name|Type|Description
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
 `count()`|The number of revisions in the datastream's history.|None|An `int` representing the number of revisions in the datastream history.
-`getContent($file)`|Writes the the binary content of the datastream to the given file.|`$file` - the path to write the contents to.|A `boolean` asserting the success or failure of writing the contents.
+`getContent($path)`|Writes the the binary content of the datastream to the given file.|`$path` - the path to a file that the contents will be written to.|A `boolean` asserting the success or failure of writing the contents.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
 `setContentFromFile($path, $copy)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used; `$copy` - a `boolean` representing whether the object should be copied and managed by Tuque.|None
 `setContentFromString($string)`|Sets the content of a datastream from a `string`.|`$string` - the string to set the content from.|None
