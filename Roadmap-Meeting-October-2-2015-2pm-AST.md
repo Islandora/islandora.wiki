@@ -8,6 +8,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * First business: Welcome to new members!
 
+* [Islandora 7.x-2.x Committers](https://gist.github.com/ruebot/74ada12e0813319eec51)
+
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-18-2015-2pm-AST)
