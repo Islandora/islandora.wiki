@@ -42,6 +42,6 @@ _Islandora Camp updates_
 ## Closing Remarks
 
 
-Next meeting: 
-Chair: Will
-Notes: Noah
+* Next meeting: 
+  * Chair: Will
+  * Notes: Noah
