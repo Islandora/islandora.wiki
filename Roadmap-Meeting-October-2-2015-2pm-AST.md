@@ -50,7 +50,7 @@ Nick: Will try and make a virtual event. skype/youtube/hangouts undecided.
 * [Islandora 7.x-2.x Committers](https://gist.github.com/ruebot/74ada12e0813319eec51)
 
   * Nick: reviewed previous committers formalization. Just 3 members in 2.x
-  * Will & Rosemary: thought last committers
+  * Will & Rosemary: thought last committers proposal was for all Islandora not 1.x specific.
   * Nick: different stack, DGI is a conflict wants to close loop in next stack. Wants to use mentoring process from scratch.
   * Rosemary: how would be check and balance DGI?
   * Nick: Committers from different org would handle it to prevent conflict of interest.
