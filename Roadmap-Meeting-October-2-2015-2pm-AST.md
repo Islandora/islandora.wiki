@@ -75,14 +75,14 @@ Nick: Will try and make a virtual event. skype/youtube/hangouts undecided.
   * Donald: Should we move to a single committer. Melisa & David disagree many hands make light (and stronger) work.
   * Nick: Tech lead would be mostly facilitator. 
   * Carell: In the old stack could discoverygarden commit code but weren't committers? Melissa explained details of 2.x committers and some project history.
-  * Mark J & Nick & Will: the concerns over organizations merging their own commits is separate from the 2.x workflow. Nick thinks the private list may be a good place to discuss this.
+  * Mark J & Nick & Will: the concerns over organizations merging their own commits are related the 2.x GitHub workflow, but not to the proposed method for nominating new 2.x committers. Nick thinks the private list may be a good place to discuss the latter.
   * Rosemary: This will slowdown the 2.x dev. Nick: But it will make it more sustainable, better quality and transparent.
   * Melissa: Can we expand the group? 
   * Question was asked about who?
   * Nick: There are some more people that were (names redacted because the haven't been contacted) That would likely have nominations in the near future.
   * Eric: For this project, do we need to limit the approval of new committers to existing committers or should we have a check and balance by allowing the road map committee some level input/approval? 
   * Response lost due to tech.
-  * Mark: People on this call vote for the proposal. If it passes, Nick in good faith, then nominates the people he mentioned a few minutes ago.
+  * Mark: People on this call vote for the proposal. If it passes, Nick, in good faith, then nominates the people he mentioned a few minutes ago.
     * 1: Carell, Rosemary, Mark B, David, Caleb, Mark J, Rosemary
     * 0: William, Erick, Nick
 
