@@ -26,6 +26,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 - [[Windows support]]
 - [[Committers call agendas & notes]]
 - [[LOC transforms]]
+- [[SPARQL-and-ITQL]]
 
 ***
 
