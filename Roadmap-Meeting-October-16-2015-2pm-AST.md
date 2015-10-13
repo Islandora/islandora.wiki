@@ -34,7 +34,7 @@ _Islandora Camp updates_
 
 ## New Business
 
-* Licences for 7.x-2.x related things. Discussion [here](https://github.com/Islandora-Labs/chullo/issues/4) and [here](https://github.com/Islandora-Labs/chullo/pull/13)
+* Licenses for 7.x-2.x related things. Discussion [here](https://github.com/Islandora-Labs/chullo/issues/4) and [here](https://github.com/Islandora-Labs/chullo/pull/13)
 * 7.x-1.7 Release manager
 
 ## Roundtable
