@@ -68,7 +68,7 @@ _Islandora Camp updates_
  * Perhaps a formal nomination process is required?
 * 7.x-2.x Sandbox
  * Big thanks to University of Manitoba and Carrell for making this happen! They are sponsoring the Digital Ocean hosting. 
- * [future.sandbox.ca](http://future.islandora.ca) (still some bugs to work out with user 1)
+ * [future.islandora.ca](http://future.islandora.ca) (still some bugs to work out with user 1)
 
 
 ## Roundtable
