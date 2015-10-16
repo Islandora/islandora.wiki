@@ -1,4 +1,4 @@
-* Chair: Jennifer
+*  Chair: Jennifer
 * Notetaker: Noah
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
@@ -11,12 +11,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-Meeting-October-2-2015-2pm-AST)
   
 * 7.x-1.6 release
-** Almost all green, release expected as planned (two weeks from yesterday)
+ * Almost all green, release expected as planned (two weeks from yesterday)
     
 _Interest Groups_
 
 * **Preservation Interest Group** (Donald)  
-** Meeting for sure next month, and hopefully regularly after that
+ * Meeting for sure next month, and hopefully regularly after that
   
 * **Fedora 4 Interest Group** (Nick)
 ** Meeting at Hylandora day. Agenda: https://github.com/islandora-interest-groups/Islandora-Fedora4-Interest-Group/blob/master/meetings/12.md
