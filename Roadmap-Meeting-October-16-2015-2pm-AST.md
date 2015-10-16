@@ -65,6 +65,7 @@ _Islandora Camp updates_
  * Nick is moving on to 7x.2x, so a new release manager is necessary
  * This position needs to be established by December in order to hit the next release
  * Nick has made his scripts available, but more documentation of actual processes and responsibilities may be necessary
+ * Perhaps a formal nomination process is required?
 * 7.x-2.x Sandbox
  * 
 
