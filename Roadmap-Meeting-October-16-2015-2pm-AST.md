@@ -29,7 +29,7 @@ _Interest Groups_
 
 * **Dev Ops Interest Group** (Mark Jordan)  
  * Productive meeting this week; still bootstrapping out of excellent meeting at conference
- * Phil Souda will liase between Documentation and DevOps
+ * Phil Suda will liase between Documentation and DevOps
  * Looking for a new maintainer for vagrant; nothing decided but progress is being made
 
 * **Metadata Interest Group** (Jennifer)  
@@ -42,7 +42,7 @@ _Interest Groups_
 * **IR Interest Group** (new!)
  * Looking for representative; Jennifer volunteered
  * Previous meeting notes: https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/02.md
- * Meetings every 4th Thursday of month at 3pm ET on Skype (notify Emily Toner or Brian Brown)
+ * Meetings every 4th Thursday of month at 3pm ET on Skype (notify Emily Toner or Bryan Brown)
 
 _Islandora Camp updates_
 
@@ -68,7 +68,7 @@ _Islandora Camp updates_
  * Perhaps a formal nomination process is required?
 * 7.x-2.x Sandbox
  * Big thanks to University of Manitoba and Carrell for making this happen! They are sponsoring the Digital Ocean hosting. 
- * [future.sandbox.ca](http://future (still some bugs to work out with user 1)
+ * [future.sandbox.ca](http://future.islandora.ca) (still some bugs to work out with user 1)
 
 
 ## Roundtable
