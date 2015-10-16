@@ -67,9 +67,15 @@ _Islandora Camp updates_
  * Nick has made his scripts available, but more documentation of actual processes and responsibilities may be necessary
  * Perhaps a formal nomination process is required?
 * 7.x-2.x Sandbox
- * 
+ * Big thanks to University of Manitoba and Carrell for making this happen! They are sponsoring the Digital Ocean hosting. 
+ * [future.sandbox.ca](http://future (still some bugs to work out with user 1)
+
 
 ## Roundtable
+* Melissa just concluded a membership drives. Several positive responses, no commitments yet. Big funding goal is to hire a tech lead, and we are getting closer.
+* Mark J has started migrating content!
+* Nick created a JIRA ticket for Fedora 3.8.1 testing, December last year. With a big helping hand from QADan, it is very nearly complete and may make it into the 7.x-1.6 release. Also, nearly 400,000 objects in York's Islandora
+* Jennifer - UConn is now running on HEAD and has a project to bring all sites to HEAD quarterly. Also - DPLA has 80% of their metadata.
 
 ## Closing Remarks
 
