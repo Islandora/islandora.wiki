@@ -16,3 +16,4 @@
 * [September 18](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-18-2015-2pm-AST)
 * [October 2](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-October-2-2015-2pm-AST)
 * [October 16](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-October-16-2015-2pm-AST)
+* [October 30](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-October-30-2015-2pm-AST)
