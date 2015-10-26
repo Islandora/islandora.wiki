@@ -37,6 +37,7 @@ _Islandora Camp updates_
 * GitHub policies
    * Owners
    * Merging
+* 7.x-2.x GitHub organization
 
 ## Roundtable
 
