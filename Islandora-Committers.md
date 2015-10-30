@@ -36,7 +36,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Nelson Hart      | discoverygarden inc.              |
 | Mark Jordan      | Simon Fraser University           |
 | Danny Lamb       | discoverygarden inc.              |
-| Rosemay Le Faive | University of Price Edward Island |
+| Rosie Le Faive   | University of Price Edward Island |
 | Mitch MacKenzie  | discoverygarden inc.              |
 | Donald Moses     | University of Price Edward Island |
 | William Panting  | discoverygarden inc.              |
