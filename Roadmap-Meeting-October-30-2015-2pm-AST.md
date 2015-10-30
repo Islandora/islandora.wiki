@@ -79,8 +79,9 @@ _Islandora Camp updates_
         * Nick: wouldn't object to losing his role. 
         * Melissa: we have already put in rules about what people can do and can't - technically Owners should not be doing anything without permission/request from another islandora group. 
         * Eric: This is a positive step towards creating process and checks to ensure sustainable administration of the project. Whether Road Map or the Board assume the authority to designate repo owners, it is better than the current status quo.
-        * Vote called on: Nick Ruest Proposal: Islandora Foundation GitHub organization "Owners" should be Community Manger, Release Manager, Board of Directors Chair. Nick Ruest: Owners: The GitHub role that Melissa just described. Nick Ruest: Organizations: Islandora, Islandora-Labs, Islandora Interest Groups, Islandora Deprecated, Islandora CLAW. +0 from Dan and Melissa. +1 from all others. (Melissa to follow up with non-attendees) 
-          * Donald: we should post a note to the community about this work so that it won't surprise anyone
+        * Donald: we should post a note to the community about this work so that it won't surprise anyone
+        * Vote called on: Nick Ruest Proposal: Islandora Foundation GitHub organization "Owners" should be Community Manger, Release Manager, Board of Directors Chair. Nick Ruest: Owners: The GitHub role that Melissa just described. Nick Ruest: Organizations: Islandora, Islandora-Labs, Islandora Interest Groups, Islandora Deprecated, Islandora CLAW. +0 from Dan and Melissa. +1 from all others. (Melissa to follow up with non-attendees and email the list summarizing the change if it is voted in) 
+          
    * Merging
       * Current policy is not to merge one's own commits. A few Roadmap's ago we floated the idea that we should also not merge commits from other members of our own institutions, because of potential conflicts of interest.
       * Add some formality around this so that there is more time for review (not a quick merge)
@@ -98,7 +99,9 @@ _Islandora Camp updates_
       * Donald: looking at the examples of where internal merges have caused issues, could we address the issue with procedures about giving community members or component mangers time to review/comment before merging? Wary of changing the system in reaction to a few incidents.
       * David: the top level discussion is just that people from the same institution should not merge each others code. We can decide if that is a good idea without looking to individual incidents. Fedora doesn't have this rule, and does have some Committers from the same institution - but they also have not had issues with it, and perhaps we have.
       * Nick: we are in a tricky spot where we are a community of both academic institutions and private services companies. This can create a conflict of interest if a service company is paid to make a change and they can insert that change without review. In the academic world, you recuse yourself if you have a conflict of interest - we should hold ourselves to a similar standard.
-      * Mark: How can we continue this discussion productively, since we are out of time? Can we make this topic the first item of business on the next Roadmap Call? How about a Special Topics Call? (Melissa will send out a Doodle poll for this special meeting). At the end of that call we should plan to have a clear understanding of the implications of this decisions and how it will play out on a practical level. Because this will have an outsized impact on dgi, we ask that the dgi rep at the meeting come prepared to discuss.
+      * Mark: How can we continue this discussion productively, since we are out of time? Can we make this topic the first item of business on the next Roadmap Call? 
+      * David: How about a Special Topics Call? (Melissa will send out a Doodle poll for this special meeting). 
+      * At the end of that call we should plan to have a clear understanding of the implications of this decisions and how it will play out on a practical level. Because this will have an outsized impact on dgi, we ask that the dgi rep at the meeting come prepared to discuss.
      
 
 ## Roundtable
