@@ -102,6 +102,7 @@ _Islandora Camp updates_
      
 
 ## Roundtable
+  * skipped because we are over time already
 
 ## Closing Remarks
 
