@@ -31,3 +31,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of Manitoba  |              | :+1:         |
 |                      | Marmot Library Network  |              | :+1:         |
 |                      | Common Media            |              | :+1:         |
+|                      | UNC Charlotte           |              | :+1:         |
