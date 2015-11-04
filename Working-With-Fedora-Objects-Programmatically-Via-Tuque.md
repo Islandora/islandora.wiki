@@ -405,8 +405,8 @@ Name|Description|Parameters|Return Value
 
 The following predicate URIs are commonly used when setting or getting relationships from or on an object. Also listed here are PHP constants defined by the tuque library you should **almost certainly** use when writing predicate URIs into your code.
 
-Name|URI|Constant
-----|---|--------
+Name|URI|Constant|
+----|---|--------|
 Fedora External Relations|`info:fedora/fedora-system:def/relations-external#`|`FEDORA_RELS_EXT_URI`
 Fedora Models|`info:fedora/fedora-system:def/model#`|`FEDORA_MODEL_URI`
 Islandora RELS-EXT Ontology|`http://islandora.ca/ontology/relsext#`|`ISLANDORA_RELS_EXT_URI`
@@ -581,6 +581,14 @@ From there, queries can be made to the resource index. It is generally best to u
 $itql_query_results = $ri->itqlQuery($query, $limit);     // For an iTQL query.
 $sparql_query_results = $ri->sparqlQuery($query, $limit); // For a SPARQL query.
 ```
+
+Some predicate URIs are automatically namespaced in RI queries by virtue of having that query run through tuque. This way, PREFIXes don't have to be defined in the query; they are set up by tuque and ready for use. These namespaces are as follows, and match the [Common predicate URIs](#common-predicate-uris) table above:
+
+Name|URI|Namespace
+----|---|---------
+Fedora External Relations|`info:fedora/fedora-system:def/relations-external#`|fedora:
+Fedora Models|`info:fedora/fedora-system:def/model#`|fedora-model:
+Islandora RELS-EXT Ontology|`http://islandora.ca/ontology/relsext#`|islandora:
 
 ***
 
