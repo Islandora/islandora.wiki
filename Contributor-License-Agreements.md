@@ -24,6 +24,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Rashmi Amlani        | Quotient-Inc            | :+1:         | :-1:         |
 | Danny Lamb           | discoverygarden inc.    | :+1:         | :+1:         |
 | Josh d'Entremont     | Acadia University       | :+1:         | :-1:         |
+| John Yobb            | USask                   | :+1:         | :-1:         |
 |                      | LYRASIS                 |              | :+1:         |
 |                      | discoverygarden inc.    |              | :+1:         |
 |                      | UPEI                    |              | :+1:         |
