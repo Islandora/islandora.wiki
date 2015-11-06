@@ -28,24 +28,24 @@ Committers share the following responsibilities:
 The following is an alphabetized list of the current Islandora committers:
 
 | Name             | Organization                      |
-|------------------|-----------------------------------|
-| Daniel Aitken    | discoverygarden inc.              |
-| Melissa Anez     | Islandora Foundation              |
-| Morgan Dawe      | discoverygarden inc.              |
-| Jordan Dukart    | discoverygarden inc.              |
-| Nelson Hart      | discoverygarden inc.              |
-| Mark Jordan      | Simon Fraser University           |
-| Danny Lamb       | discoverygarden inc.              |
-| Rosie Le Faive   | University of Price Edward Island |
-| Mitch MacKenzie  | discoverygarden inc.              |
-| Donald Moses     | University of Price Edward Island |
-| William Panting  | discoverygarden inc.              |
-| Matthew Perry    | discoverygarden inc.              |
-| Diego Pino       | REUNA                             |
-| Paul Pound       | University of Price Edward Island |
-| Nick Ruest       | York University                   |
-| Alan Stanley     | Agile Humanities                  |
-| Adam Vessey      | discoverygarden inc.              |
+|------------------|------------------------------------|
+| Daniel Aitken    | discoverygarden inc.               |
+| Melissa Anez     | Islandora Foundation               |
+| Morgan Dawe      | discoverygarden inc.               |
+| Jordan Dukart    | discoverygarden inc.               |
+| Nelson Hart      | discoverygarden inc.               |
+| Mark Jordan      | Simon Fraser University            |
+| Danny Lamb       | discoverygarden inc.               |
+| Rosie Le Faive   | University of Prince Edward Island |
+| Mitch MacKenzie  | discoverygarden inc.               |
+| Donald Moses     | University of Prince Edward Island |
+| William Panting  | discoverygarden inc.               |
+| Matthew Perry    | discoverygarden inc.               |
+| Diego Pino       | REUNA                              |
+| Paul Pound       | University of Prince Edward Island |
+| Nick Ruest       | York University                    |
+| Alan Stanley     | Agile Humanities                   |
+| Adam Vessey      | discoverygarden inc.               |
 | Jared Whiklo     | University of Manitoba            |
 
 
