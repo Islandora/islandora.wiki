@@ -26,6 +26,18 @@ Will
    * timelines - can be solved with discussion and follow through 
    * merging code that doesn't meet the standards should be addressed with the committer/coder
 * The tools already facilitate the practice.
+* How DGI committers handle merging internally:
+   * in the interest to act in the interest in the community
+   * if issues have happened has been an honest mistake
+   * code is developed using best practice
+   * encourage clients to create code in a sustainable compliant
+   * for custom code it is done in a custom module and not committed to core
+      * reflected in DGI github org
+   * many hooks are added to allow for customization.
+   * hooks written to follow best practices.
+
+
+
 
 Nick
 * Contributions from community are stopped ... no conversation.
@@ -42,7 +54,12 @@ Gabriela
 * Is for a transparent process.
 
 Rosie
-* shouldn't be able to push their own code ... 
+* shouldn't be able to push their own code. 
+* No doubt that DGI has been the major contributor and developer of the codebase.
+* A desire to have a disinterested third party for merging.
+* Wants to ensure the community has a chance to review the code.
+* Wants to create a collaborative working practice.
+
 
 Carell
 * wondering about probation/term period to trial to see if process/communication improves.
