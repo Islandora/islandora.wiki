@@ -64,6 +64,9 @@ Rosie
 Carell
  * wondering about probation/term period to trial to see if process/communication improves.
 
+The Proposal:
+ * The proposal is: Anything that is merged, can only be merged by committers/developers and that committers at the same organization not be allowed to merge code. They can review the code, they can provide feedback, but they can't merge code that is coming out of the same organization.
+
 Votes on the proposal:
  * Mark Baggett: +1
  * Nick Ruest: +1
@@ -72,6 +75,7 @@ Votes on the proposal:
  * Gabriela M: +1
  * William Panting: 0
  * Donald Moses: +1
+ * Melissa: 0
 
 Melissa will email those not in attendance.
 
