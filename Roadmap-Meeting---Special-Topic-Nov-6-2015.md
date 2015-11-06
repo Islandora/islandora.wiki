@@ -1,7 +1,37 @@
 *  Chair: Mark Jordan
-* Notetaker: 
+* Notetaker: Donald Moses
 
-* Attending:
-* Apologies: 
+* Attending: Melissa Anez, Mark Jordan (Chair), Will Panting, Rosie Le Faive, Jenn E., Gabriela M, Nick Ruest 
+* Apologies: Cabel Dervin
 
 ## Topic: Internal Merges
+
+The proposal is: Anything that is merged, can only be merged by committers/developers and that committers at the same organization not be allowed to merge code. They can review the code, they can provide feedback, but they can't merge code that is coming out of the same organization.
+
+* Concern with conflict of interest.
+* Community review should be the goal
+
+Will 
+* concerned about the proposal itself.
+** will create a second class of committers ... they will have less rights.
+* An abnormal approach. Proposal is non-standard.
+* The code is openly posted and is open to feedback. DGI is part of the community.
+* Concerned that there will be less rights.
+* Wants to provide more information to the community.
+* Documentation is for the committers ... should written for all contributions and not targeted at Organizations.
+ 
+Melissa
+* While this does have a disproportionate effect on dgi in the short term, we need to look at this as a general policy - and look ahead to other potential committers.
+* DGI has put out some great work and have share well (eg. recent templates) 
+
+
+Gabriela
+* was a DSpace community member for a while
+* Doesn't remember having to put the check in place.
+* Is for a transparent process.
+
+Rosie
+* shouldn't be able to push their own code ... 
+
+
+
