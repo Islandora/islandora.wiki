@@ -3,7 +3,7 @@
 
 * Attending: Melissa Anez, Mark Jordan (Chair), Will Panting, Rosie Le Faive, Jennifer Eustis, Gabriela Mircea, Nick Ruest, Carell, Donald Moses (notes), Mark Baggett
 
-* Apologies: Cabel Dervin
+* Apologies: Caleb Dervin, David Wilcox, Kirsta Stapelfeldt, Mark Cooper, Noah Smith, Eric Koester
 
 ## Topic: Internal Merges
 
