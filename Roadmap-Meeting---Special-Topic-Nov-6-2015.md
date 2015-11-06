@@ -6,7 +6,7 @@
 
 ## Topic: Internal Merges
 
-The proposal is: Anything that is merged, can only be merged by committers/developers and that committers at the same organization not be allowed to merge code. They can review the code, they can provide feedback, but they can't merge code that is coming out of the same organization.
+The proposal is: Anything that is merged, can only be merged by committers, and that committers at the same organization or institution cannot merge their colleagues code. They can review the code, they can provide feedback, but they can't merge code that is coming out of the same organization or institution.
 
 * Concern with conflict of interest.
 * Community review should be the goal
@@ -19,6 +19,10 @@ Will
 * Concerned that there will be less rights.
 * Wants to provide more information to the community.
 * Documentation is for the committers ... should written for all contributions and not targeted at Organizations.
+* practical concerns include:
+   * timelines - can be solved with discussion and follow through 
+   * 
+
  
 Melissa
 * While this does have a disproportionate effect on dgi in the short term, we need to look at this as a general policy - and look ahead to other potential committers.
