@@ -13,7 +13,7 @@ The proposal is: Anything that is merged, can only be merged by committers/devel
 
 Will 
 * concerned about the proposal itself.
-** will create a second class of committers ... they will have less rights.
+   * will create a second class of committers ... they will have less rights.
 * An abnormal approach. Proposal is non-standard.
 * The code is openly posted and is open to feedback. DGI is part of the community.
 * Concerned that there will be less rights.
