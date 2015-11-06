@@ -18,7 +18,7 @@ Committer composition
 
 Will 
 * concerned about the proposal itself.
-   * will create a second class of committers ... they will have less rights.
+   * will potentially create a second class of committers.
 * An abnormal approach. Proposal is non-standard.
 * The code is openly posted and is open to feedback. DGI is part of the community.
 * Concerned that there will be less rights.
@@ -27,7 +27,7 @@ Will
 * practical concerns include:
    * timelines - can be solved with discussion and follow through 
    * merging code that doesn't meet the standards should be addressed with the committer/coder
-   * 
+   * WP had another concern ... more pressure on the community of committers
 * The tools already facilitate the practice.
 * How DGI committers handle merging internally:
    * in the interest to act in the interest in the community
