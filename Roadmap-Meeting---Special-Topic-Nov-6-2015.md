@@ -1,7 +1,7 @@
 *  Chair: Mark Jordan
 * Notetaker: Donald Moses
 
-* Attending: Melissa Anez, Mark Jordan (Chair), Will Panting, Rosie Le Faive, Jenn E., Gabriela M, Nick Ruest, Carell, Donald Moses (notes), Mark Baggett
+* Attending: Melissa Anez, Mark Jordan (Chair), Will Panting, Rosie Le Faive, Jennifer Eustis, Gabriela Mircea, Nick Ruest, Carell, Donald Moses (notes), Mark Baggett
 
 * Apologies: Cabel Dervin
 
