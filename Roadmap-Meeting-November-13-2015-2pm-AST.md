@@ -1,10 +1,10 @@
-*  Chair: Mark Jordan
-* Notetaker: Melissa
+*  Chair: Rosie
+* Notetaker: David
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Mark Jordan, Melissa Anez, Donald Moses, Rosie LeFaive, Nick Ruest, Eric Koester, Dan Aitken, Jennifer Eustis, David Wilcox, Carell Jackimiek
-* Apologies:  Noah Smith, Mark Baggett, Mark Cooper, Caleb Derven, Gabriela Mircea
+* Attending: 
+* Apologies:  
 
 ## Old Business
 
