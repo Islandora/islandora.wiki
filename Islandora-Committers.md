@@ -31,6 +31,7 @@ The following is an alphabetized list of the current Islandora committers:
 |------------------|------------------------------------|
 | Daniel Aitken    | discoverygarden inc.               |
 | Melissa Anez     | Islandora Foundation               |
+| Nigel Banks      | Independent Contractor             |
 | Morgan Dawe      | discoverygarden inc.               |
 | Jordan Dukart    | discoverygarden inc.               |
 | Nelson Hart      | discoverygarden inc.               |
@@ -46,7 +47,8 @@ The following is an alphabetized list of the current Islandora committers:
 | Nick Ruest       | York University                    |
 | Alan Stanley     | Agile Humanities                   |
 | Adam Vessey      | discoverygarden inc.               |
-| Jared Whiklo     | University of Manitoba            |
+| Jared Whiklo     | University of Manitoba             |
+
 
 
 ## Guidelines for assessing new candidates for committership
