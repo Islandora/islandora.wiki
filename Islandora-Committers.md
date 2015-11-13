@@ -67,7 +67,7 @@ How do we evaluate? By the interactions they have through mail. By how clear the
 
 How do we evaluate? By the interactions they have through mail. Do they help to answer questions raised on the mailing list; do they show a helpful attitude and respect for other's ideas.
 
-### Committment
+### Commitment
 
 How do we evaluate? By time, by sticking through tough issues, by helping on not-so-fun tasks as well.
 
