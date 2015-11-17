@@ -1,38 +1,39 @@
 The Islandora community has generated a wide range of wonderful tools and additions to expand the utility of Islandora. Some of these contributions make it into the core set of modules that constitute an Islandora release, while others are shared more informally for use by the community as needed. In order to recognize these contributions and officially adopt them into future releases, we require that contributors complete a [Contributor License Agreement](http://islandora.ca/sites/default/files/islandora_cla.pdf) or [Corporate Contributor License Agreement](http://islandora.ca/sites/default/files/islandora_ccla.pdf). This license is for your protection as a contributor as well as the protection of the Foundation and its users; it does not change your rights to use your own contributions for any other purpose.
 
-| Commiter/Contributor | Institution             | iCLA on file | cCLA on file |
-|----------------------|-------------------------|--------------|--------------|
-| Nick Ruest           | York University         | :+1:         | :-1:         |
-| Peter Murray         | Cherry Hill             | :+1:         | :-1:         |
-| Mark Jordan          | Simon Fraser University | :+1:         | :-1:         |
-| Donald Moses         | UPEI                    | :+1:         | :+1:         |
-| Jordan Dukart        | discoverygarden inc.    | :+1:         | :+1:         |
-| Rosemary Lefaive     | UPEI                    | :+1:         | :+1:         |
-| Ashok Modi           | Cherry Hill             | :+1:         | :-1:         |
-| Nelson Hart          | discoverygarden inc.    | :+1:         | :+1:         |
-| nina de jesus        | York University         | :+1:         | :-1:         |
-| Kevin Bowrin         | Carleton University     | :+1:         | :-1:         |
-| Melissa Anez         | Islandora Foundation    | :+1:         | :-1:         |
-| Jonathan Roby        | University of Manitoba  | :+1:         | :+1:         |
-| Jared Whiklo         | University of Manitoba  | :+1:         | :+1:         |
-| Paul Church          | Ryerson University      | :+1:         | :-1:         |
-| Aaron Coburn         | Amherst College         | :+1:         | :-1:         |
-| Diego Pino           | REUNA Chile             | :+1:         | :-1:         |
-| Althaf Mohamed       | Honeywell               | :+1:         | :-1:         |
-| Bryan Brown          | Florida State University| :+1:         | :-1:         |
-| Phil Redmon          | University of Missouri  | :+1:         | :-1:         |
-| Rashmi Amlani        | Quotient-Inc            | :+1:         | :-1:         |
-| Danny Lamb           | discoverygarden inc.    | :+1:         | :+1:         |
-| Josh d'Entremont     | Acadia University       | :+1:         | :-1:         |
-| John Yobb            | USask                   | :+1:         | :-1:         |
-| Adam Soroka          | University of Virginia  | :+1:          | :-1:         |
-| Nigel Banks          |                         | :+1:         | :-1:         |
-| Logan Cox            | University of Oklahoma  | :+1:         | :-1:         |
-|                      | LYRASIS                 |              | :+1:         |
-|                      | discoverygarden inc.    |              | :+1:         |
-|                      | UPEI                    |              | :+1:         |
-|                      | Worthington Libraries   |              | :+1:         |
-|                      | University of Manitoba  |              | :+1:         |
-|                      | Marmot Library Network  |              | :+1:         |
-|                      | Common Media            |              | :+1:         |
-|                      | UNC Charlotte           |              | :+1:         |
+| Committer/Contributor | Institution                            | iCLA on file | cCLA on file |
+|----------------------|----------------------------------------|--------------|--------------|
+| Nick Ruest           | York University                        | :+1:         | :-1:         |
+| Peter Murray         | Cherry Hill                            | :+1:         | :-1:         |
+| Mark Jordan          | Simon Fraser University                | :+1:         | :-1:         |
+| Donald Moses         | UPEI                                   | :+1:         | :+1:         |
+| Jordan Dukart        | discoverygarden inc.                   | :+1:         | :+1:         |
+| Rosemary Lefaive     | UPEI                                   | :+1:         | :+1:         |
+| Ashok Modi           | Cherry Hill                            | :+1:         | :-1:         |
+| Nelson Hart          | discoverygarden inc.                   | :+1:         | :+1:         |
+| nina de jesus        | York University                        | :+1:         | :-1:         |
+| Kevin Bowrin         | Carleton University                    | :+1:         | :-1:         |
+| Melissa Anez         | Islandora Foundation                   | :+1:         | :-1:         |
+| Jonathan Roby        | University of Manitoba                 | :+1:         | :+1:         |
+| Jared Whiklo         | University of Manitoba                 | :+1:         | :+1:         |
+| Paul Church          | Ryerson University                     | :+1:         | :-1:         |
+| Aaron Coburn         | Amherst College                        | :+1:         | :-1:         |
+| Diego Pino           | REUNA Chile                            | :+1:         | :-1:         |
+| Althaf Mohamed       | Honeywell                              | :+1:         | :-1:         |
+| Bryan Brown          | Florida State University               | :+1:         | :-1:         |
+| Phil Redmon          | University of Missouri                 | :+1:         | :-1:         |
+| Rashmi Amlani        | Quotient-Inc                           | :+1:         | :-1:         |
+| Danny Lamb           | discoverygarden inc.                   | :+1:         | :+1:         |
+| Josh d'Entremont     | Acadia University                      | :+1:         | :-1:         |
+| John Yobb            | USask                                  | :+1:         | :-1:         |
+| Adam Soroka          | University of Virginia                 | :+1:         | :-1:         |
+| Nigel Banks          |                                        | :+1:         | :-1:         |
+| Logan Cox            | University of Oklahoma                 | :+1:         | :-1:         |
+|                      | LYRASIS                                |              | :+1:         |
+|                      | discoverygarden inc.                   |              | :+1:         |
+|                      | UPEI                                   |              | :+1:         |
+|                      | Worthington Libraries                  |              | :+1:         |
+|                      | University of Manitoba                 |              | :+1:         |
+|                      | Marmot Library Network                 |              | :+1:         |
+|                      | Common Media                           |              | :+1:         |
+|                      | University of North Carolina Charlotte |              | :+1:         |
+|                      | Louisiana State University             |              | :+1:         |
