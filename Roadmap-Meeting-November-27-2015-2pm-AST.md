@@ -24,7 +24,6 @@ _Interest Groups_
 * **Fedora 4 Interest Group** (Nick)
        
 * **Documentation Interest Group** (Melissa)
-   * Nothing to report
   
 * **Dev Ops Interest Group** (Mark Jordan)  
        
