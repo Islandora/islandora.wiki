@@ -40,6 +40,8 @@ _Islandora Camp updates_
    
 ## New Business
 
+* Drupal 8
+
 ## Roundtable
 
 ## Closing Remarks
