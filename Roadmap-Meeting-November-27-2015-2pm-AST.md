@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * GitHub policies
    * Committers recommendations for implementation
+   * [Document](https://docs.google.com/document/d/1UlPJvu6f8t_4j1mMux8NATtsTIPpTEirEPaByqkwzi0/edit)
   
     
 _Interest Groups_
