@@ -31,6 +31,9 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 ***
 
 ### Roadmap Meetings
+
+To suggest an agenda item, please contact community@islandora.ca
+
 * [2012 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012)
 * [2013 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013)
 * [2014 Meetings](https://github.com/Islandora/islandora/wiki/2014-Meetings)
