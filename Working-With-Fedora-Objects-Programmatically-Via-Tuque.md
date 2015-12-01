@@ -385,7 +385,7 @@ From there, the object's relationships can be viewed and manipulated using the f
 
 Name|Type|Description
 ----|----|-----------
-`autoCommit`|`bool`|Whether or not changes to the RELS should be automatically committed. **WARNING**: Probably don't touch this if you're not absolutely sure what you're doing.
+`autoCommit`|`bool`|Whether or not changes to the RELS should be automatically committed. See the `commitRelationships()` method below for more details. **WARNING**: Probably don't touch this if you're not absolutely sure what you're doing.
 `datastream`|`AbstractFedoraDatastream`|The datastream that this relationship is manipulating, if any.
 
 #### Methods
