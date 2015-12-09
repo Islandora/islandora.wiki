@@ -20,3 +20,4 @@
 * [Special Topics Meeting - November 6](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting---Special-Topic-Nov-6-2015)
 * [November 13](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-13-2015-2pm-AST)
 * [November 27](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-27-2015-2pm-AST)
+* [December 10](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-December-11-2015-2pm-AST)
