@@ -13,10 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Roadmap Committee Terms of Reference
     * [Document](https://docs.google.com/document/d/1cu6gpwd9q7CHOgP5L2NfSGNQ1oy7noig9OkMdDLmRk8/edit)
 
-* GitHub policies
-   * Committers recommendations for implementation
-   * [Document](https://docs.google.com/document/d/1UlPJvu6f8t_4j1mMux8NATtsTIPpTEirEPaByqkwzi0/edit)
-  
+* Drupal 8 Prospectus
+    * [Draft](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU) (in progress) 
     
 _Interest Groups_
 
