@@ -36,52 +36,16 @@ _Interest Groups_
 _Islandora Camp updates_
 
 * iCampFL
+* iCampBC2
    
 ## New Business
 
-* Drupal 8
 
 ## Roundtable
 
 ## Closing Remarks
 
-* Next meeting: 
-  * Chair: Melissa
-  * Notes: Rosie
-
-# Minutes
-
-## Old Business
-
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-November-27-2015-2pm-AST)
-
-* Roadmap Committee [Terms of Reference](https://docs.google.com/document/d/1cu6gpwd9q7CHOgP5L2NfSGNQ1oy7noig9OkMdDLmRk8)
-  * Minor suggestions from the Board of Directors
-    
-_Interest Groups_
-
-* **Preservation Interest Group** (Donald)  
-     
-* **Fedora 4 Interest Group** (Nick)
-       
-* **Documentation Interest Group** (Melissa)
-
-* **Dev Ops Interest Group** (Mark Jordan)  
-
-* **Metadata Interest Group** (Jennifer)  
-
-* **UI Interest Group** (Rosie)
-
-* **IR Interest Group** (Donald)
-
-_Islandora Camp updates_
-
-* iCampFL
-    
-## New Business
-
-## Roundtable
-
- Next meeting: January 8th
+* Next meeting: January 8th
 Chair: David
 Notes: Donald
+
