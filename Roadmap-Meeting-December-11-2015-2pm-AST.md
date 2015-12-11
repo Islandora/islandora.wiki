@@ -101,10 +101,10 @@ Notes: Donald
   * Metrics subgroup had some progress examining the COUNTER requirements
   * There is an Islandora IR discussion group (https://groups.google.com/forum/#!forum/islandora-ir)
   * Migration working group will share their work (encouraging cross-posting to the main discussion group)
-  * Suggested working with Documentation IG with documenting Scholar. Dan was suggested as co-component manager for the Scholar module. 
+  * Suggested working with Documentation IG with documenting Scholar. Bryan was suggested as co-component manager for the Scholar module. 
   * Will work on using Github issue tracking more effectively.
   * Mike Nason shared a UNB module for providing vocabularies for their XML forms. https://github.com/unb-libraries/unbscholar_islandora_form_operations
-  * Brian (?) Proposed sharing Islandora Scholar templates for displaying different content. May be of interest to the broader community. https://github.com/FLVC/islandora_scholar_templates
+  * Bryan proposed sharing Islandora Scholar templates for displaying different content. May be of interest to the broader community. https://github.com/FLVC/islandora_scholar_templates
 
 ## Islandora Camps
 
