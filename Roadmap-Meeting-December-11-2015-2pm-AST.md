@@ -40,7 +40,7 @@ _Islandora Camp updates_
    
 ## New Business
 
-
+* CLAW GitHub organization ownership permission for CLAW Project Director
 ## Roundtable
 
 ## Closing Remarks
