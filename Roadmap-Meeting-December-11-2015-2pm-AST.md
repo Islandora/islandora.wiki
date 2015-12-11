@@ -119,7 +119,7 @@ Notes: Donald
 
 ## Round Table
 
-* Mark Jordan: Mark Jordan will be migrating to Islandora from BePress and will share his experience. Now estimating completion in April? 
+* Mark Jordan: Mark Jordan and team are still migrating to Islandora from CONTENTdm. Now estimating completion in April. Next up will be migrating their IR from Drupal to Islandora. They will make sure to share their experience on that project with the IR Interest Group's Migrations working group.
 * Donald Moses: Booklives.ca was created by a staff member at UPEI with an interest in marginalia/inscriptions in books. Presented at a conference in BC. Migrating Scholar to D7. And Mark is leaving.
 * Carell: Finished migrating Luna data into Islandora (50k records, 200 audio/video files). Took about a year - happy to be done!
 * Jennifer: Moved to HEAD! Learning new features. Had had problems with Solr Views timing out, but Diego made a solution! Check out his work: https://groups.google.com/forum/#!topic/islandora/LVz0-JF9fxU
