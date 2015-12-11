@@ -110,10 +110,8 @@ Notes: Donald
 
 * Islandora camp Florida will be May 4-6 to not clash with Code4Lib. Call for proposals will open soon, go till February
 * iCamp BC 2 : narrowing down dates, announcement to come
-
-Kansas city camp likely Fall 2016. University of Missouri? in discussions. 
-
-There will be workshops at OR instead of a full-day mini-camp.
+* In discussions with University of Missouri. Kansas city camp likely Fall 2016.  
+* No mini-camp at OR, but there will be workshops.
 
 ## New Business
 
