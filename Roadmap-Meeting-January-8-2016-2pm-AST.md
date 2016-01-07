@@ -11,6 +11,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-December-11-2015-2pm-AST)
+* Code of Conduct/Reporting Guidelines
 
 ## Interest Group Updates
 
