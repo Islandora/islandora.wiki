@@ -37,3 +37,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Common Media                           |              | :+1:         |
 |                      | University of North Carolina Charlotte |              | :+1:         |
 |                      | Louisiana State University             |              | :+1:         |
+|                      | University of New Brunswick            |              | :+1:         |
