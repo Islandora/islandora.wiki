@@ -622,7 +622,7 @@ Because Islandora XML Forms are rendered using Drupal's Form API, they are able 
 #### Altering an initial ingest form with ingest steps
 
 ```php
-function my_module_form_xml_form_builder_edit_datastream_form_alter(&$form, &$form_state, $form_id) {
+function my_module_form_xml_form_builder_datastream_form_alter(&$form, &$form_state, $form_id) {
   /**
    * Form alterations go here.
    */
@@ -651,7 +651,7 @@ A module that implements `hook_form_xml_form_builder_edit_datastream_form_alter(
 
 Form State Element|Description
 ------------------|-----------
-`$form_state['islandora']['step_storage']['xml_form_builder_metadata_step']['association']['id']`|The key of a form association hook implementation, such as `'my_module_unique_assoication_name'` in the example above.
+`$form_state['islandora']['step_storage']['xml_form_builder_metadata_step']['association']['id']`|The key of a form association hook implementation in the database, such as `1` in the example above.
 `$form_state['islandora']['step_storage']['xml_form_builder_metadata_step']['association']['VALUE']`|One of the values from an association hook implementation, such as `form_name`, `content_model` or `dsid`.
 `$form_state['islandora']['shared_storage']['parent']`|The PID of the parent collection.
 
@@ -659,7 +659,7 @@ Form State Element|Description
 
 Form State Element|Description
 ------------------|-----------
-`$form_state['association']['id']`|The key of a form association hook implementation, such as `'my_module_unique_assoication_name'` in the example above.
+`$form_state['association']['id']`|The key of a form association hook implementation in the database, such as `1` in the example above.
 `$form_state['association']['VALUE']`|One of the VALUEs from an association hook implementation, such as `form_name`, `content_model` or `dsid`.
 `$form_state['association']['datastream']`|The IslandoraFedoraDatastream object currently being manipulated.
 
@@ -667,11 +667,11 @@ Using these and other `$form_state` values, you can narrow down your form altera
 
 ```php
 /**
- * Makes form alterations to any datastream 'edit' form using the 'my_module_unique_assoication_name' association.
+ * Makes form alterations to any datastream 'edit' form using the association with the ID '1' in the database.
  */
 function my_module_form_xml_form_builder_edit_datastream_form_alter(&$form, &$form_state, $form_id) {
   if (isset($form_state['association']['id'])) {
-    if ($form_state['association']['id'] == 'my_module_unique_assoication_name') {
+    if ($form_state['association']['id'] == 1) {
       /**
        * Form alterations go here.
        */
@@ -687,7 +687,7 @@ function my_module_form_xml_form_builder_edit_datastream_form_alter(&$form, &$fo
 Because of the broad level of crossover between XML forms and Drupal forms, nearly any alteration supported by the Drupal Form API is also supported by XML forms. Some examples:
 
 ```php
-function my_module_form_xml_form_builder_edit_datastream_form_alter(&$form, &$form_state, $form_id) {
+function my_module_form_xml_form_builder_datastream_form_alter(&$form, &$form_state, $form_id) {
   /**
    * Removing an element from the form.
    */
