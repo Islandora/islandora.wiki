@@ -23,7 +23,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Dev Ops** (Mark Jordan)
 
 * **Metadata IG** (Jennifer)
-   * Has not met yet this year.
 
 * **UI Interest Group** (Rosie)
 
@@ -37,7 +36,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * iCampMO
 
+* OR2016
+    * Potential presentations?
+
 ## New Business
+
+* UoM CLAW work
 
 ## Round Table
 
