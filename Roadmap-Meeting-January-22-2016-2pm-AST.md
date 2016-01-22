@@ -11,22 +11,22 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-January-8-2016-2pm-AST)
-** Approved
+    * Approved
 
 ## New Business
 * from Mark Jordan
-** http://islandora.org/soar – emailed and did not hear back – 2 weeks since the warning – Nick will remove the redirection
+    * http://islandora.org/soar – emailed and did not hear back – 2 weeks since the warning – Nick will remove the redirection
 * New member 
-** Mark cooper stepped down and we welcomed Brian
+    * Mark cooper stepped down and we welcomed Brian
 
 
 ## Interest Group Updates
 
 * **Preservation IG** (Donald/Nick)
-** One informal meeting 
-** Notes at https://github.com/islandora-interest-groups/Islandora-Preservation-Interest-Group/blob/master/meetings/07.md
-** Next call on Feb 5, 2016
-** New member 
+    * One informal meeting 
+    * Notes at https://github.com/islandora-interest-groups/Islandora-Preservation-Interest-Group/blob/master/meetings/07.md
+    * Next call on Feb 5, 2016
+    * New member 
 
 
 * **Fedora 4 IG** (Nick)
