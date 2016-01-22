@@ -96,6 +96,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Meeting time: Revisit?
     * Melissa to send out a doodle pool with some new options for Friday, frequency will remain the same
+
+
 ## Round Table
     * David 
         * Fedora camp at Caltech in April – now open for registration http://events.r20.constantcontact.com/register/event?oeidk=a07ec2u5a0m972b3620&llr=5iy95gcab 
