@@ -38,3 +38,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of North Carolina Charlotte |              | :+1:         |
 |                      | Louisiana State University             |              | :+1:         |
 |                      | University of New Brunswick            |              | :+1:         |
+|                      | University of Saskatchewan             |              | :+1:         |
