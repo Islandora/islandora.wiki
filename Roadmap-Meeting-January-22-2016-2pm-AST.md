@@ -43,6 +43,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * UoM CLAW work
 * Jan 2016 Newsletter goes out next week. Anything to add?
+* Meeting time: Revisit?
 
 ## Round Table
 
