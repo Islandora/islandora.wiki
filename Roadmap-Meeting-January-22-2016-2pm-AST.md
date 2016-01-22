@@ -3,18 +3,26 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
-* Apologies:
+* Attending: Rosie, Mark Jordan, Brian Harrington, Jean Phillips, Will Panting, David Wilcox, Melissa, Nick, Jennifer, Carell, Gabriela 
+* Apologies: Donald Moses, Caleb Derven, Mark Baggett
 
 # Agenda
 
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-January-8-2016-2pm-AST)
+** Approved
+
+## New Business
+* from Mark Jordan
+** http://islandora.org/soar – emailed and did not hear back – 2 weeks since the warning – Nick will remove the redirection
+* New member 
+** Mark cooper stepped down and we welcomed Brian
+
 
 ## Interest Group Updates
 
-* **Preservation IG** (Donald)
+* **Preservation IG** (Donald/Nick)
 
 * **Fedora 4 IG** (Nick)
 
