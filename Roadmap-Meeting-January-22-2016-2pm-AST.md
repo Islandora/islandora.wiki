@@ -99,25 +99,25 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 ## Round Table
-    * David 
+* David 
         * Fedora camp at Caltech in April – now open for registration http://events.r20.constantcontact.com/register/event?oeidk=a07ec2u5a0m972b3620&llr=5iy95gcab 
         * 3 days event 
-    * Jennifer 
+* Jennifer 
         * Built a template on Amazon web service for people who do not have access to test sites
         * Mark suggested a blog post about it
-    * Mark J
+* Mark J
         * In the middle of migration
         * Now started a BC Islandora user group 
-    * Rosie
+* Rosie
         * Getting close to finish migration of Island Scholar IR
         * Mark Question: How many items you have in Scholar / Answer: A lot, but not huge – 200.000 objects
-    * Carell
+* Carell
         * Question: migrating too from other systems to Islandora / over 18TB now – how much storage are people using for their instances? Nick 8TB; Mark
         * It tends to be slow
         * Jennifer – slowness during indexing – they now use multithread
         * https://github.com/Islandora-Labs/islandora_deployments
         * Mark J – tuning Java can help – pointed to discussion on mailing list by Brad Spry
-    * Nick
+* Nick
         * https://twitter.com/YUDLdog
         * https://twitter.com/YUDLcat
             * Both from Toronto Telegram – newspaper - 1.4 million 
