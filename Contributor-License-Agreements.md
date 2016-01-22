@@ -28,6 +28,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Adam Soroka          | University of Virginia                 | :+1:         | :-1:         |
 | Nigel Banks          |                                        | :+1:         | :-1:         |
 | Logan Cox            | University of Oklahoma                 | :+1:         | :-1:         |
+| Andy Wagner          | University of Toronto                  | :+1:         | :-1:         |
 |                      | LYRASIS                                |              | :+1:         |
 |                      | discoverygarden inc.                   |              | :+1:         |
 |                      | UPEI                                   |              | :+1:         |
