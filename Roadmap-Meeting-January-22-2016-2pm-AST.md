@@ -30,8 +30,18 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 * **Fedora 4 IG** (Nick)
+    * Not meeting monthly anymore
+    * Two calls – notes at https://github.com/Islandora-CLAW/CLAW/wiki/2016
+    * New members in the group
+    * Nigel’s work on ansible – we are doing a review of it
+    * Next call next Wednesday
 
 * **Documentation IG** (Melissa)
+    * Notes at https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/blob/master/meetings/2016/Meeting-Notes-2016-01-19.md 
+    * Got a lot of admin work done
+    * New meeting time – doodle pool will be sent out
+    * Completed the report
+    * Looked at documentation tip sheet draft
 
 * **Dev Ops** (Mark Jordan)
 
