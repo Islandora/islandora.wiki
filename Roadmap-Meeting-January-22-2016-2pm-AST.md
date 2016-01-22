@@ -23,6 +23,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Interest Group Updates
 
 * **Preservation IG** (Donald/Nick)
+** One informal meeting 
+** Notes at https://github.com/islandora-interest-groups/Islandora-Preservation-Interest-Group/blob/master/meetings/07.md
+** Next call on Feb 5, 2016
+** New member 
+
 
 * **Fedora 4 IG** (Nick)
 
