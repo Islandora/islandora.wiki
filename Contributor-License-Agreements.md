@@ -17,7 +17,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Jared Whiklo         | University of Manitoba                 | :+1:         | :+1:         |
 | Paul Church          | Ryerson University                     | :+1:         | :-1:         |
 | Aaron Coburn         | Amherst College                        | :+1:         | :-1:         |
-| Diego Pino           | REUNA Chile                            | :+1:         | :-1:         |
+| Diego Pino           | METRO                                  | :+1:         | :+1:         |
 | Althaf Mohamed       | Honeywell                              | :+1:         | :-1:         |
 | Bryan Brown          | Florida State University               | :+1:         | :-1:         |
 | Phil Redmon          | University of Missouri                 | :+1:         | :-1:         |
@@ -41,3 +41,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of New Brunswick            |              | :+1:         |
 |                      | University of Saskatchewan             |              | :+1:         |
 |                      | University of Wyoming                  |              | :+1:         |
+|                      | METRO                                  |              | :+1:         |
