@@ -47,7 +47,7 @@
    * If there is an urgent need for the pull request to be addressed quickly, indicate the need in the pull request or a comment.
    * Complexity should also be taken into account when evaluating how quickly to merge a pull request. Changes that affect core modules or make extensive changes should receive more review and testing.
 * All interested parties should be satisfied before something is merged; no hard numbers. If you know who is likely to be interested, tag them. Tag the creator of the JIRA ticket if possible. Make a reasonable effort.
-* If a pull request goes more than a week without response when one is needed, tag @Islandora/7-x-1-x-committers with a reminder.
+* If a pull request goes more than a week without response when one is needed, tag `@Islandora/7-x-1-x-committers` with a reminder.
 
 ### Merging Workflow:
 
