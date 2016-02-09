@@ -7,7 +7,8 @@
 * **Release Manager:** Individual who oversees the development, testing, documentation, and deployment of a release.
 * **Interest Groups:** Islandora Interest Groups are those Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem.
 * **Community:** All of the above.
-* **Internal: **Refers to work done within a single organization.
+* **Internal:**Refers to work done within a single organization.
+
 ## Roles and Responsibilities:
 * Component Managers (group)
    * Component Manager (also known as “Maintainer”)
@@ -27,7 +28,9 @@
 * Committers (group)
      * Only ones with merge permissions
 * Roadmap/Board: Defined by the Islandora Foundation.
+
 ## Workflow Merging:
+
 ### General Guidelines:
 * Identify if a JIRA ticket is needed:
    * Minor grammar / php warning: no ticket required
