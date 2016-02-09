@@ -41,6 +41,6 @@ When ready to have a branch merged into 7.x and/or release branch, the JIRA tick
 
 ## Pull requests
 
-When creating a pull request, if the pull request is not trivial, please make sure to provide an appropriate amount of information with the pull request. Once the request is made, Travis-CI will be initiated. Travis-CI will run PHP Codesniffer, Drupal Coding Standards, PHP Copy/Paste Detector, and any module specific tests. When those tests pass, a community reviewer will review the pull request. If a week goes by without a maintainer noticing a pull request, please mention @manez or @ruebot in a comment on the pull request and they will shepherd the process.
+When creating a pull request, if the pull request is not trivial, please make sure to provide an appropriate amount of information with the pull request. Once the request is made, Travis-CI will be initiated. Travis-CI will run PHP Codesniffer, Drupal Coding Standards, PHP Copy/Paste Detector, and any module specific tests. When those tests pass, a community reviewer will review the pull request. Generally, the community follows [this process](https://github.com/Islandora/islandora/wiki/Islandora-Committers-Workflow) for creating and merging pull requests.
 
 Community members who have push/merge permissions on a repository should **never** push directly to a repo, nor merge their own pull requests. 
