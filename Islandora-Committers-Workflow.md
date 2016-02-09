@@ -1,13 +1,13 @@
 ## Terms
-**User:** Anyone who uses Islandora whether or not they participate in the community directly.
-**Contributor:** Anyone who contributes in any form to Islandora (code, documentation, posts on the lists, etc).
-**Committer:** Individuals with merging privileges, and binding votes on procedural, code modification, and release issues, etc. (further outlined [here](https://github.com/Islandora/islandora/wiki/Islandora-Committers)).
-**Component Manager:** defined below.
-**Maintainer:** Same as Component Manager.
-**Release Manager:** Individual who oversees the development, testing, documentation, and deployment of a release.
-**Interest Groups:** Islandora Interest Groups are those Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem.
-**Community:** All of the above.
-**Internal: **Refers to work done within a single organization.
+* **User:** Anyone who uses Islandora whether or not they participate in the community directly.
+* **Contributor:** Anyone who contributes in any form to Islandora (code, documentation, posts on the lists, etc).
+* **Committer:** Individuals with merging privileges, and binding votes on procedural, code modification, and release issues, etc. (further outlined [here](https://github.com/Islandora/islandora/wiki/Islandora-Committers)).
+* **Component Manager:** defined below.
+* **Maintainer:** Same as Component Manager.
+* **Release Manager:** Individual who oversees the development, testing, documentation, and deployment of a release.
+* **Interest Groups:** Islandora Interest Groups are those Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem.
+* **Community:** All of the above.
+* **Internal: **Refers to work done within a single organization.
 ## Roles and Responsibilities:
 * Component Managers (group)
    * Component Manager (also known as “Maintainer”)
