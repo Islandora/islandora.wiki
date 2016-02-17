@@ -24,6 +24,8 @@ Previous meetings approved
 * [Committers Workflow](https://github.com/Islandora/islandora/wiki/Islandora-Committers-Workflow)
    * Completed over Committers calls.
 
+* [CLAW Lessons](http://islandora.ca/content/islandora-claw-lessons-sign-form)
+
 ## Interest Group Updates
 
 * **Preservation IG** (Donald/Nick) 
