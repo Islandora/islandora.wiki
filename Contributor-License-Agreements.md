@@ -44,3 +44,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of Wyoming                  |              | :+1:         |
 |                      | METRO.org                              |              | :+1:         |
 |                      | Barnard College                        |              | :+1:         |
+|                      | University of Tennessee                |              | :+1:         |
