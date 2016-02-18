@@ -25,6 +25,7 @@ Previous meetings approved
    * Completed over Committers calls.
 
 * [CLAW Lessons](http://islandora.ca/content/islandora-claw-lessons-sign-form)
+  * Need a way to host - now too big for Google Hangouts
 
 ## Interest Group Updates
 
