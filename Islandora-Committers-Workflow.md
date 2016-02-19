@@ -7,7 +7,7 @@
 * **Release Manager:** Individual who oversees the development, testing, documentation, and deployment of a release.
 * **Interest Groups:** Islandora Interest Groups are those Islandora Community Members that come together around a particular topic relevant to the Islandora ecosystem.
 * **Community:** All of the above.
-* **Internal:**Refers to work done within a single organization.
+* **Internal:** Refers to work done within a single organization.
 
 ## Roles and Responsibilities:
 * Component Managers (group)
