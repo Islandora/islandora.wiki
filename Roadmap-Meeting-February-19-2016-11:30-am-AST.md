@@ -27,6 +27,9 @@ Previous meetings approved
 * [CLAW Lessons](http://islandora.ca/content/islandora-claw-lessons-sign-form)
   * Need a way to host - now too big for Google Hangouts
 
+* Islandora 7.x-1.7 Release
+  * Code freeze yesterday
+
 ## Interest Group Updates
 
 * **Preservation IG** (Donald/Nick) 
