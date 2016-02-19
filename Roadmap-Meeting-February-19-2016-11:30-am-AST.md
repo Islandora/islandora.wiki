@@ -22,10 +22,10 @@ Previous meetings approved
 ## New Business
 
 * [Committers Workflow](https://github.com/Islandora/islandora/wiki/Islandora-Committers-Workflow)
-   * Completed over Committers calls. This is done after having started in September. This is a clear process outlined about the committers workflow that doesn't include internal merges. This process is for anything in the Islandora organization and anything new coming in through new software procedure. To help clarify the difference between repositories, the Roadmap will consider the creation of a repository that would adhere to the committers guidelines. It would be helpful to have a site map to help people find information.  
+   * Completed over Committers calls. This is done after having started in September. This is a clear process outlined about the committers workflow that doesn't include internal merges. This process is for anything in the Islandora organization and anything new coming in through new software procedure. Mark Jordan raised a question about what GitHub organization this applies to. To help clarify the difference between repositories, the Roadmap (with consultation from the Committers group) will consider the creation of another GitHub organization (split off from labs) that would adhere to the committers guidelines. It would be helpful to have a site map to help people find information.  
 
 * [CLAW Lessons](http://islandora.ca/content/islandora-claw-lessons-sign-form)
-  * Need a way to host - now too big for Google Hangouts. Diego has volunteered to do online training. Over 20 people have signed up. Scholar's portal from Ontario Council of University Libraries has an AdobeConnect. 
+  * Need a way to host - now too big for Google Hangouts. Diego has volunteered to do online training. Over 20 people have signed up. Scholar's Portal/Ontario Council of University Libraries has AdobeConnect. 
 
 * Islandora 7.x-1.7 Release
   * Code freeze yesterday. We are looking for people to be part of the [release team](https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkIUgY/). If you see any empty spots, please sign up. Being an auditor is low impact.
