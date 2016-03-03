@@ -20,6 +20,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandora 7.x-1.7 Release
 
+* New LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ)
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa)
