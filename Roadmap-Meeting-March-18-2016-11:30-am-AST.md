@@ -25,6 +25,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Dev Ops** (Mark Jordan)
 
 * **Metadata IG** (Jennifer)
+The Metadata IG meet earlier this week. The meeting notes can be found at: https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/Agenda10.md. We welcomed Amanda Lehman as the new co-convener of the group. The group's new format of integrating a discussion was successful. Amanda led a discussion on the Duraspace book club. Next month Jennifer will lead a discussion on migration tools and tools for reviewing metadata followed by Martha Tenney on how their institution is customizing the manuscript solution pack. In the round table, we learned also how Barnard is developing an Islandora Solr Content Type used to display repository content based on a content type and sparql queries.
 
 * **IR interest group** (Donald)
  
