@@ -55,6 +55,9 @@
   1. Person taking on ticket, assigns it to themselves, and click ‘Start Work’
 1. Pull request issued based on template
   1. JIRA - click ‘Ready for Review’
+  1. If bug, mark as ‘Fixed’
+  1. If code task, feature, improvement, mark closed as ‘Done’
+  1. Add link to pull request
 1. Review & QA (open to all)
 1. Consensus (disagreement -> binding vote)
   1. If unsure, summarize what you understand to be the consensus and ask for objections.
@@ -66,10 +69,9 @@
 
 1. JIRA issue (by whoever merged the pull request)
   1. Make sure fix version is appropriate
-  1. If bug, mark closed as ‘Fixed’
   1. If bug, make sure Affects Version is applied
-  1. If code task, feature, improvement, mark closed as ‘Done’
   1. Make sure appropriate components are added
+  1. Close the ticket
 
 #### Disagreement: 
   * Any changes that are made to the code base, which members of the community (be they Committers or not) feel is not in the interest of the wider community, can be raised as an issue on one of the many channels of communication (Google groups, IRC, Interest Group Meetings, Committers Meetings, Roadmap etc). If the change is found not to be in the interests of the community it can be either reverted or iterated upon. The JIRA ticket should be reopened.
