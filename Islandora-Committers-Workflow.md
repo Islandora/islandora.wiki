@@ -56,7 +56,7 @@
 1. Pull request issued based on template
   1. JIRA - click ‘Ready for Review’
   1. If bug, mark as ‘Fixed’
-  1. If code task, feature, improvement, mark closed as ‘Done’
+  1. If code task, feature, improvement, mark as ‘Done’
   1. Add link to pull request
 1. Review & QA (open to all)
 1. Consensus (disagreement -> binding vote)
