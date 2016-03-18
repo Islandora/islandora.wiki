@@ -13,7 +13,19 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-March-4-2016-11:30-am-AST) - Approved!
 * Islandora 7.x-1.7 Release - Release is moving along well. Auditors and Testers are going. RC went out last week. 
-* New LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) - Needs Nick's input. Background: Publishing available predicates is a good idea, and having an Ontology document is the best way to get to shared definitions of predicates. Nick identified all of the predicates he could and is auditing it again right now. Put them all into ontology following this pattern: https://github.com/fcrepo4/ontology comes with an .xsl that transforms ontology into a human readable document. Because Nick cribbed heavily from the Fedora ontology, he followed Apache 2 license (license of original ontology). There's a few tricks that could be made to make this automated, but right now it is updated by Paul and Donald (some concern about keeping this in sync). 
+* New LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) 
+
+### Background
+
+Publishing available predicates is a good idea, and having an Ontology document is the best way to get to shared definitions of predicates. Nick identified all of the predicates he could and is auditing changes again now. Nick put them all into ontology following https://github.com/fcrepo4/ontology - this comes comes with an .xsl that transforms ontology into a human readable document. Because Nick cribbed heavily from the Fedora ontology, he followed Apache 2 license (license of original ontology). 
+
+### Challenges/Strategies
+
+Keeping this in sync with the codebase. There's a few tricks that could be made to make this automated, but right now it is updated by Paul and Donald. Currently if people want to suggest changes, they could submit a JIRA ticket against the ontology (which has been set up as a component). 
+
+### Outcome
+
+Update Readme to indicate procedure for adding terms. Nick will be maintainer. Code should be viewed as canonical. 
 
 ## New Business
 
