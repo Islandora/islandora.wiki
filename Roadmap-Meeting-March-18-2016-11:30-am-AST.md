@@ -19,16 +19,19 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 Publishing available predicates is a good idea, and having an Ontology document is the best way to get to shared definitions of predicates. Nick identified all of the predicates he could and is auditing changes again now. Nick put them all into ontology following https://github.com/fcrepo4/ontology - this comes comes with an .xsl that transforms ontology into a human readable document. Because Nick cribbed heavily from the Fedora ontology, he followed Apache 2 license (license of original ontology). 
 
-### Challenges/Strategies
+### Challenges
 
 Keeping this in sync with the codebase. There's a few tricks that could be made to make this automated, but right now it is updated by Paul and Donald. Currently if people want to suggest changes, they could submit a JIRA ticket against the ontology (which has been set up as a component). 
 
+Understanding how changes and definitions come from the code and into the ontology - involved discussion about this. 
+
 ### Outcome
 
-Update Readme to indicate procedure for adding terms. Nick will be maintainer. Code should be viewed as canonical. Work toward automation, and additional issues/development tasks could be submitted as tickets. 
+Update readme to indicate procedure for adding terms. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote. 
 
 ## New Business
 
+Not everything fits perfectly into the LSAP template for a readme- for example, Drupal Filter, CiteProc, Islandora IA Bookreader and a couple of additional components. 
 
 ## Interest Group Updates
 
