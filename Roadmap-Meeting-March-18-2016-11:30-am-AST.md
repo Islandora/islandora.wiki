@@ -44,9 +44,9 @@ Not everything fits perfectly into the LSAP template for a readme- for example, 
 * **Metadata IG** (Jennifer)
 The Metadata IG meet earlier this week. The meeting notes can be found at: https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/Agenda10.md. We welcomed Amanda Lehman as the new co-convener of the group. The group's new format of integrating a discussion was successful. Amanda led a discussion on the Duraspace book club. Next month Jennifer will lead a discussion on migration tools and tools for reviewing metadata followed by Martha Tenney on how their institution is customizing the manuscript solution pack. In the round table, we learned also how Barnard is developing an Islandora Solr Content Type used to display repository content based on a content type and sparql queries.
 
-* **IR interest group** (Donald) - Notes are here: https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-02-25.md 
+* **IR interest group** (Donald) - Notes are here: https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-02-25.md Discussion for group re: participating in Scholar release and CLAW. Discussions ongoing. 
  
-## CLAW
+## CLAW - blog post posted yesterday. Sprint starts next week. CLAW lessons ongoing. Third one happened Tuesday. Well attended. Blog post is here: http://islandora.ca/content/state-claw 
 
 
 ## Islandora Camps
