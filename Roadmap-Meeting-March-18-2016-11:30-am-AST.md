@@ -54,7 +54,7 @@ The Metadata IG meet earlier this week. The meeting notes can be found at: https
  
 * iCampBC2 - People registering within the first hour (reg at 5) Hard cap so folks need to register soon. Early bird ends 2015. 
 
-* Islandoracon
+* Islandoracon - draft expressions of interest was sent around. Needs to go out - Melissa will send out. Group agrees looks good. 
  
 ## Round Table
 
