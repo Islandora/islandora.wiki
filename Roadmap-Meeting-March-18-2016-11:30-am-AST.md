@@ -58,6 +58,11 @@ The Metadata IG meet earlier this week. The meeting notes can be found at: https
  
 ## Round Table
 
+* UPEI continuing to migrate to new scholar
+* Jean reports that Florida State voted for an OA policy, so January-launched repo about to get even more traffic! 
+* Slowing down dev on Oral History as a result of losing staff at UTSC - need to have a discussion with Mark J about summer development
+
+
 ## Next meeting: April 1st (for real!)
 * Chair: Noah
 * Notes: Eric 
