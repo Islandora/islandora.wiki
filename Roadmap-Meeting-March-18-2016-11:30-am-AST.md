@@ -37,9 +37,9 @@ Not everything fits perfectly into the LSAP template for a readme- for example, 
 
 ## Interest Group Updates
 
-* **Documentation IG** (Melissa)
+* **Documentation IG** (Melissa) - Documentation group has not met since last Roadmap, but group is working on release docs. 
  
-* **Dev Ops** (Mark Jordan)
+* **Dev Ops** (Mark Jordan) - Mark not at last call. Gavin Morris Chaired. Still open pull requests on Ubuntu guide and lots of discussion. 
 
 * **Metadata IG** (Jennifer)
 The Metadata IG meet earlier this week. The meeting notes can be found at: https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/Agenda10.md. We welcomed Amanda Lehman as the new co-convener of the group. The group's new format of integrating a discussion was successful. Amanda led a discussion on the Duraspace book club. Next month Jennifer will lead a discussion on migration tools and tools for reviewing metadata followed by Martha Tenney on how their institution is customizing the manuscript solution pack. In the round table, we learned also how Barnard is developing an Islandora Solr Content Type used to display repository content based on a content type and sparql queries.
