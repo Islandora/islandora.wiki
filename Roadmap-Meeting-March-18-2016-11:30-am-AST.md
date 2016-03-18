@@ -21,13 +21,13 @@ Publishing available predicates is a good idea, and having an Ontology document 
 
 ### Challenges
 
-Keeping this in sync with the codebase. There's a few tricks that could be made to make this automated, but right now it is updated by Paul and Donald. Currently if people want to suggest changes, they could submit a JIRA ticket against the ontology (which has been set up as a component). 
+Keeping this in sync with the codebase - aligning islandora.ca published document with what exists in the codebase. There's a few tricks that could be made to make this automated, but right now it is updated by Paul and Donald. Currently if people want to suggest changes, they could submit a JIRA ticket against the ontology (which has been set up as a component). 
 
 Understanding how changes and definitions come from the code and into the ontology - involved discussion about this. 
 
 ### Outcome
 
-Update readme to indicate procedure for adding terms. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote. 
+Update readme to indicate procedure for adding terms/syncing codebase and ontolgoy. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote. 
 
 ## New Business
 
