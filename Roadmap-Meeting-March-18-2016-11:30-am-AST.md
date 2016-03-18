@@ -46,7 +46,7 @@ The Metadata IG meet earlier this week. The meeting notes can be found at: https
 
 * **IR interest group** (Donald) - Notes are here: https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-02-25.md Discussion for group re: participating in Scholar release and CLAW. Discussions ongoing. 
  
-## CLAW - blog post posted yesterday. Sprint starts next week. CLAW lessons ongoing. Third one happened Tuesday. Well attended. Blog post is here: http://islandora.ca/content/state-claw 
+## CLAW - blog post posted yesterday. Sprint starts next week. CLAW lessons ongoing. Third one happened Tuesday. Well attended. Blog post is here: http://islandora.ca/content/state-claw Breakout group for Fedora 4 happened at Code4Lib and birds of a feather group (3-4 hours) talked about CLAW as well. A lot of interest in the community for it, but resources still being sorted out. 
 
 
 ## Islandora Camps
