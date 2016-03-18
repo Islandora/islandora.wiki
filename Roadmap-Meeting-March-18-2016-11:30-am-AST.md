@@ -25,7 +25,7 @@ Keeping this in sync with the codebase. There's a few tricks that could be made 
 
 ### Outcome
 
-Update Readme to indicate procedure for adding terms. Nick will be maintainer. Code should be viewed as canonical. 
+Update Readme to indicate procedure for adding terms. Nick will be maintainer. Code should be viewed as canonical. Work toward automation, and additional issues/development tasks could be submitted as tickets. 
 
 ## New Business
 
