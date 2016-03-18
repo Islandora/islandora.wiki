@@ -17,7 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ### Background
 
-Publishing available predicates is a good idea, and having an Ontology document is the best way to get to shared definitions of predicates. Nick identified all of the predicates he could and is auditing changes again now. Nick put them all into ontology following https://github.com/fcrepo4/ontology - this comes comes with an .xsl that transforms ontology into a human readable document. Because Nick cribbed heavily from the Fedora ontology, he followed Apache 2 license (license of original ontology). 
+Publishing available predicates is a good idea, and having an Ontology document is the best way to get to shared definitions of predicates. Nick identified all of the predicates he could and is [auditing changes](https://jira.duraspace.org/browse/ISLANDORA-1620) again now. Nick put them all into ontology following https://github.com/fcrepo4/ontology - this comes comes with an .xsl that transforms ontology into a human readable document. Because Nick cribbed heavily from the Fedora ontology, he followed Apache 2 license (license of original ontology). 
 
 ### Challenges
 
@@ -27,7 +27,7 @@ Understanding how changes and definitions come from the code and into the ontolo
 
 ### Outcome
 
-Update readme to indicate procedure for adding terms/syncing codebase and ontolgoy. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote.
+Update readme to indicate procedure for adding terms/syncing codebase and ontolgoy. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote. Will will create a JIRA ticket articulating his concerns.
 
 Not everything fits perfectly into the LSAP template for a readme- for example, Drupal Filter, CiteProc, Islandora IA Bookreader and a couple of additional components <--put on next week's agenda 
 
@@ -61,6 +61,8 @@ The Metadata IG meet earlier this week. The meeting notes can be found at: https
 * UPEI continuing to migrate to new scholar
 * Jean reports that Florida State voted for an OA policy, so January-launched repo about to get even more traffic! 
 * Slowing down dev on Oral History as a result of losing staff at UTSC - need to have a discussion with Mark J about summer development
+* Nick expressed his concerns about continued difficult (in his opinion) interactions select a select group of dgi employees, and how that will affect his community contributions moving forward.
+* Mark J. provided an update on the SFU migration
 
 
 ## Next meeting: April 1st (for real!)
