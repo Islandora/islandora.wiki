@@ -34,7 +34,6 @@ Not everything fits perfectly into the LSAP template for a readme- for example, 
 ## New Business
 
 
-
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa) - Documentation group has not met since last Roadmap, but group is working on release docs. 
@@ -51,9 +50,9 @@ The Metadata IG meet earlier this week. The meeting notes can be found at: https
 
 ## Islandora Camps
 
-* iCampFL
+* iCampFL - looks good. Close to breaking even. 
  
-* iCampBC2
+* iCampBC2 - People registering within the first hour (reg at 5) Hard cap so folks need to register soon. Early bird ends 2015. 
 
 * Islandoracon
  
