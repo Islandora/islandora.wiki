@@ -27,11 +27,13 @@ Understanding how changes and definitions come from the code and into the ontolo
 
 ### Outcome
 
-Update readme to indicate procedure for adding terms/syncing codebase and ontolgoy. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote. 
+Update readme to indicate procedure for adding terms/syncing codebase and ontolgoy. Nick will be maintainer. Work toward automation, and additional issues/development tasks could be submitted as tickets. Any submitted tickets will be reviewed this in the next meeting before vote.
+
+Not everything fits perfectly into the LSAP template for a readme- for example, Drupal Filter, CiteProc, Islandora IA Bookreader and a couple of additional components <--put on next week's agenda 
 
 ## New Business
 
-Not everything fits perfectly into the LSAP template for a readme- for example, Drupal Filter, CiteProc, Islandora IA Bookreader and a couple of additional components<--put on next week's agenda
+
 
 ## Interest Group Updates
 
