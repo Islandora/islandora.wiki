@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending: Carrel, Melissa, Nick, Rosie, William, Mark J, Kirsta, Donald
   
-* Apologies: 
+* Apologies: Eric and Mark B
 
 # Agenda
 
