@@ -31,7 +31,7 @@ Update readme to indicate procedure for adding terms/syncing codebase and ontolg
 
 ## New Business
 
-Not everything fits perfectly into the LSAP template for a readme- for example, Drupal Filter, CiteProc, Islandora IA Bookreader and a couple of additional components. 
+Not everything fits perfectly into the LSAP template for a readme- for example, Drupal Filter, CiteProc, Islandora IA Bookreader and a couple of additional components<--put on next week's agenda
 
 ## Interest Group Updates
 
