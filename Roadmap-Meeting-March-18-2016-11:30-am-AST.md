@@ -1,9 +1,9 @@
 * Chair: Mark J
-* Notetaker: Noah
+* Notetaker: Kirsta
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Carrel, Melissa, Nick, Rosie, William, Mark J, Kirsta
   
 * Apologies: 
 
@@ -11,9 +11,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-March-4-2016-11:30-am-AST)
-* Islandora 7.x-1.7 Release
-* New LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) - Needs Nick's input
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-March-4-2016-11:30-am-AST) - Approved!
+* Islandora 7.x-1.7 Release - Release is moving along well. Auditors and Testers are going. RC went out last week. 
+* New LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) - Needs Nick's input. Background: Publishing available predicates is a good idea, and having an Ontology document is the best way to get to shared definitions of predicates. Nick identified all of the predicates he could and is auditing it again right now. Put them all into ontology following this pattern: https://github.com/fcrepo4/ontology comes with an .xsl that transforms ontology into a human readable document. Because Nick cribbed heavily from the Fedora ontology, he followed Apache 2 license (license of original ontology). There's a few tricks that could be made to make this automated, but right now it is updated by Paul and Donald (some concern about keeping this in sync). 
 
 ## New Business
 
