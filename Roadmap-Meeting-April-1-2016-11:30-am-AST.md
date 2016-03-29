@@ -46,7 +46,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 
-## Next meeting: April 15st 
+## Next meeting: April 15
 * Chair: Eric
 * Notes: Jean
 
