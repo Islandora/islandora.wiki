@@ -1,11 +1,11 @@
-* Chair: Noah
-* Notetaker: Eric
+* Chair: Jennifer (standing in for Noah)
+* Notetaker: Rosie (standing in for Eric)
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Kirsta Stapelfeldt, Mark Jordan, Jennifer Eustis, Mark Baggett, carell jackimiek, Rosie Le Faive, Melissa Anez, Nick Ruest, Brian Harrington, William Panting, David Wilcox
+* Attending: Kirsta Stapelfeldt, Mark Jordan, Jennifer Eustis, Mark Baggett, Carell Jackimiek, Rosie Le Faive, Melissa Anez, Nick Ruest, Brian Harrington, William Panting, David Wilcox
   
-* Apologies: 
+* Apologies: Noah Smith, Jean Phillips, Donald Moses
 
 # Agenda
 
@@ -53,18 +53,28 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 Rosie - nothing new to report.
+
 Mark Jordan - migration going full-steam ahead; wrote a module to correct MODS or other datastreams that were uploaded wrong: https://github.com/mjordan/islandora_datastream_crud
+
 Mark Baggett - nothing new to report
+
 Kirsta - nothing new to report
+
 David - next F4.5.1 is in release candidate phase, will be released around April 22. Fedora camp is full, running at Cal Tech in a couple weeks. 
+
 Melissa - nothing new to report. Three pending new members (no names yet!) We are closing in on our Tech Lead goal (~$30k short). 
+
 Carrell: - Is there a product description for CLAW? Sample documents:
 * Islandora / Fedora 4 Prospectus (very high-level): https://docs.google.com/document/d/1Qge1EKDkISNugfZQCaNzK6rJptgmWV37OO_s65Wgw3c/edit
 * Islandora CLAW Project Plan: https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit
 * Islandora & Fedora4: Project Plan and Use Cases (community-driven): https://docs.google.com/document/d/17Rl7qC5CRHfiMLQnRiMqdp5kR7kcL9ok-Bb9MJkwUgE/edit
+
 Brian: nothing new to report
+
 Nick: CLAW proceeding, Nigel will be doing some work involving Docker/Ansible. Attended LCDX in Stanford (Heil Hydra) and there was discussion of PCDM data modelling.
+
 Will: nothing new to report
+
 Jennifer: nothing new to report
 
 ## Next meeting: April 15
