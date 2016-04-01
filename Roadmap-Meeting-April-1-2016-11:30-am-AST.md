@@ -17,6 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 * New LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) 
 
+* Code of Conduct
 
 ## New Business
 
