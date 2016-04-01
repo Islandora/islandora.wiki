@@ -254,7 +254,7 @@ Name|Description|Parameters|Return Value
 A loaded object can be purged from the repository using:
 
 ```php
-// $pid is a string representing an object, such as 'islandora:1'.
+// $pid is a string representing an object PID, such as 'islandora:1'.
 $repository->purgeObject($pid);
 ```
 
