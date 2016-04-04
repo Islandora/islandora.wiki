@@ -4,7 +4,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |----------------------|----------------------------------------|--------------|--------------|
 | Nick Ruest           | York University                        | :+1:         | :-1:         |
 | Peter Murray         | Cherry Hill                            | :+1:         | :-1:         |
-| Mark Jordan          | Simon Fraser University                | :+1:         | :-1:         |
+| Mark Jordan          | Simon Fraser University                | :+1:         | :+1:         |
 | Donald Moses         | UPEI                                   | :+1:         | :+1:         |
 | Jordan Dukart        | discoverygarden inc.                   | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                   | :+1:         | :+1:         |
@@ -33,7 +33,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Frits van Latum      | TU Delft Library                       | :+1:         | :-1:         |
 | Sara Allain          | Artefactual                            | :+1:         | :-1:         |
 | Mitch Mackenzie      |                                        | :+1:         | :-1:         |
-| Janice Banser        | Simon Fraser University                | :+1:         | :-1:         |
+| Janice Banser        | Simon Fraser University                | :+1:         | :+1:         |
 |                      | LYRASIS                                |              | :+1:         |
 |                      | discoverygarden inc.                   |              | :+1:         |
 |                      | UPEI                                   |              | :+1:         |
@@ -49,3 +49,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | METRO.org                              |              | :+1:         |
 |                      | Barnard College                        |              | :+1:         |
 |                      | University of Tennessee                |              | :+1:         |
+|                      | Simon Fraser University                |              | :+1:         |
