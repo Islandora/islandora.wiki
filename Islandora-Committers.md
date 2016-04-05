@@ -42,7 +42,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Mitch MacKenzie  | Independent Contractor             |
 | Donald Moses     | University of Prince Edward Island |
 | William Panting  | discoverygarden inc.               |
-| Matthew Perry    | discoverygarden inc.               |
+| Matthew Perry    |                                    |
 | Diego Pino       | REUNA                              |
 | Paul Pound       | University of Prince Edward Island |
 | Nick Ruest       | York University                    |
