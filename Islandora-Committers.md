@@ -39,7 +39,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Mark Jordan      | Simon Fraser University            |
 | Danny Lamb       | discoverygarden inc.               |
 | Rosie Le Faive   | University of Prince Edward Island |
-| Mitch MacKenzie  | discoverygarden inc.               |
+| Mitch MacKenzie  | Independent Contractor             |
 | Donald Moses     | University of Prince Edward Island |
 | William Panting  | discoverygarden inc.               |
 | Matthew Perry    | discoverygarden inc.               |
