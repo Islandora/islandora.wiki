@@ -26,6 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business
 
+* [Islandora Awesome](https://github.com/manez/islandora_awesome/blob/master/README.md)
 
 ## Interest Group Updates
 
