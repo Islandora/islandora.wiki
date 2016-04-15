@@ -35,6 +35,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Mitch Mackenzie      |                                        | :+1:         | :-1:         |
 | Janice Banser        | Simon Fraser University                | :+1:         | :+1:         |
 | Marcus Barnes        | Simon Fraser University                | :+1:         | :+1:         |
+| Kim Pham             | University of Toronto Scarborough      | :+1:         | :-1:         |
 |                      | LYRASIS                                |              | :+1:         |
 |                      | discoverygarden inc.                   |              | :+1:         |
 |                      | UPEI                                   |              | :+1:         |
