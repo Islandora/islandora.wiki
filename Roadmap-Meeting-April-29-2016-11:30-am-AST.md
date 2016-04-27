@@ -15,6 +15,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandora 7.x-1.7 Release 
 
+* [Islandora Awesome](https://github.com/manez/islandora_awesome) - license question/contributing.md
+
 ## New Business
 
 * Security in Islandora (based on [recent issues](http://islandora.ca/content/security-fix-islandora-7x-12-and-above))
