@@ -1,9 +1,9 @@
 * Chair: Eric
-* Notetaker: Jean
+* Notetaker: Jean [I am working on the notes, have them in a google Doc and will transfer over.]
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Melissa, Mark Jordan, Eric, Jennifer, Don and Jean Phillips
   
 * Apologies: 
 
@@ -17,7 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
  
 * -New- LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) 
-	* Results:
+	* Results: The Islandora Ontologies document has been approved by the Board and can be found in github here
 
 * Code of Conduct
 	* Results:
