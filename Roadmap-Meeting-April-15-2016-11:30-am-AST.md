@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Melissa, Mark Jordan, Eric, Jennifer, Donald, Brian, Rosie and Jean
+* Attending: Melissa, Mark Jordan, Eric, Jennifer, Donald, Brian, Noah, Rosie and Jean
   
 * Apologies: Nick
 
@@ -33,18 +33,18 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Interest Group Updates
 * **Documentation IG** (Melissa) 
-** Did not meet.  Nothing to report.
+* Did not meet.  Nothing to report.
 * **Dev Ops** (Mark Jordan) 
-** Did not meet.  Nothing to report.
+* Did not meet.  Nothing to report.
 * **Metadata IG** (Jennifer) 
-** April 11 Meeting notes are available.  Discussed who reviews their metadata and how changes are made.  Some review metadata on a regular basis using Open Refine.  Most people didn’t do anything like that.  ?? has Python that harvests metadata, divides into hierarchical structures to review in Oxygen, Chron job loads changed MODS records back into Islandora.   Would be willing to share. Interested in the status of the Metadata Analyzer from the University of Saskatchewan.  FYI, Mitch Mackenzie has written a find and replace module which makes changes in place.  Next meeting Martha Tenney, from Barnard College, will join them to talk about customizing the Manuscript Solution Pack.  
+* April 11 Meeting notes are available.  Discussed who reviews their metadata and how changes are made.  Some review metadata on a regular basis using Open Refine.  Most people didn’t do anything like that.  ?? has Python that harvests metadata, divides into hierarchical structures to review in Oxygen, Chron job loads changed MODS records back into Islandora.   Would be willing to share. Interested in the status of the Metadata Analyzer from the University of Saskatchewan.  FYI, Mitch Mackenzie has written a find and replace module which makes changes in place.  Next meeting Martha Tenney, from Barnard College, will join them to talk about customizing the Manuscript Solution Pack.  
 
 
 * **IR interest group** (Donald) 
-** Did not meet.  Posted a note looking for feedback on IR Implementations.  Gotten a few responses from Google Group.
+* Did not meet.  Posted a note looking for feedback on IR Implementations.  Gotten a few responses from Google Group.
 
 * **CLAW**  
-** No report.  Nick is currently away and Diego is at CalTech for Fedora 4 camp.
+* No report.  Nick is currently away and Diego is at CalTech for Fedora 4 camp.
 Good news that the weekly sprint meeting has 2 new sprinters.
 
 ## Islandora Camps
@@ -57,15 +57,15 @@ Good news that the weekly sprint meeting has 2 new sprinters.
  
 ## Round Table
 Round Robin
-Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
-Eric - Gone to PDF only.  Cut page count down by factor of ⅓ .  using adobe acrobat to optimize PDFs.  will be moving to adobe server.  Becoming more access oriented
-Melissa -  3 new members pending.  Jordan Fields from Marmot Library Network will join next call. 
-Don - Island Scholar Development server.  Https//data.researchspaces.ca  Using Islandora entities for profiles.  Changed the template a bit.  Supposed to launch in june.  
-Jennifer - working with manuscript content model. Created a training doc. for it.  Will put instructions on slideshare.  Link to all presentations and how tos.
-Carol - Digitizing newspapers.  Also working with Polish and OCR, looking at moving data from Fedora 3 to Fedora 4
-Jean - Working on the FSU wish list to decide what to work on next.  Possibilities: data repository, finding aids, oral history
-Rosie - Periodicals mentioning ?? getting ready for presentation
-Noah - finished build out for 3 institution consortial implementations.  Next will be migrations, including from ContentDM.
+*Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
+*Eric - Gone to PDF only.  Cut page count down by factor of ⅓ .  using adobe acrobat to optimize PDFs.  will be moving to adobe server.  Becoming more access oriented
+*Melissa -  3 new members pending.  Jordan Fields from Marmot Library Network will join next call. 
+*Donald - Island Scholar Development server.  Https//data.researchspaces.ca  Using Islandora entities for profiles.  Changed the template a bit.  Supposed to launch in june.  
+*Jennifer - working with manuscript content model. Created a training doc. for it.  Will put instructions on slideshare.  Link to all presentations and how tos.
+*Carol - Digitizing newspapers.  Also working with Polish and OCR, looking at moving data from Fedora 3 to Fedora 4
+*Jean - Working on the FSU wish list to decide what to work on next.  Possibilities: data repository, finding aids, oral history
+*Rosie - Periodicals mentioning ?? getting ready for presentation
+*Noah - finished build out for 3 institution consortial implementations.  Next will be migrations, including from ContentDM.
 
 
 ## Next meeting: April 29
