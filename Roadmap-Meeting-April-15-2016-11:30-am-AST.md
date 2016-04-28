@@ -15,10 +15,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandora 7.x-1.7 Release
 
-** Results: the release is on time for April 30th.
+* Results: the release is on time for April 30th.
 
-
- 
 * -New- LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) 
 	* Results: The Islandora Ontologies document has been approved by the Board and can be found in [github](Https://github.com/Islandora/islandora_ontology).  The License is the an Apache license, same as used for Fedora.
 
@@ -26,7 +24,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 	* Results: approved by the Board.  Has been published and shared with the community.
 
 * [CLAW Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit) (reviews?)
-** Results: Please remind folk to review the draft plan and make comments.
+* Results: Please remind folk to review the draft plan and make comments.
 
 ## New Business
 
