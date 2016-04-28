@@ -60,7 +60,7 @@ Good news that the weekly sprint meeting has 2 new sprinters.
  
 * iCampBC2 - there is a hard limit on attendants, will probably fill up.  BC Electronic Network is sponsoring the camp.
 
-* Islandoracon   [call for expression of interest in hosting](http://islandora.ca/content/seeking-expressions-interest-host-2017-islandoracon) doesn’t close until the end of May.  There have been some inquiries.  Will share the results after the deadline passes.  
+* Islandoracon - [call for expression of interest in hosting](http://islandora.ca/content/seeking-expressions-interest-host-2017-islandoracon) doesn’t close until the end of May.  There have been some inquiries.  Will share the results after the deadline passes.  
  
 ## Round Table
 * Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
