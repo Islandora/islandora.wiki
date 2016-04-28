@@ -57,15 +57,15 @@ Good news that the weekly sprint meeting has 2 new sprinters.
  
 ## Round Table
 Round Robin
-*Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
-*Eric - The Repository is becoming more access oriented, as such they have one to PDF only.  This move cuts the page count down by 2/3 .  Using Adobe Acrobat to optimize PDFs.  wWill be moving to Adobe Server.  
-*Melissa -  3 new members pending.  Jordan Fields from Marmot Library Network will join next call. 
-*Donald - Working on the next release of Island Scholar on the [Island Scholar Development server](Https//data.researchspaces.ca)  Using Islandora entities for profiles.  Changed the template a bit.  Supposed to launch in June.  
-*Jennifer - working with manuscript content model. Created a training doc. for it.  Will put instructions on slideshare.  Link to all presentations and how tos.
-*Carol - Digitizing newspapers.  Also working with Polish and OCR, looking at moving data from Fedora 3 to Fedora 4
-*Jean - Working on the FSU wish list to decide what to work on next.  Possibilities: data repository, finding aids, oral history
-*Rosie - Periodicals mentioning ?? getting ready for presentation
-*Noah - finished build out for 3 institution consortial implementations.  Next will be migrations, including from ContentDM.
+* Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
+* Eric - The Repository is becoming more access oriented, as such they have one to PDF only.  This move cuts the page count down by 2/3 .  Using Adobe Acrobat to optimize PDFs.  wWill be moving to Adobe Server.  
+* Melissa -  3 new members pending.  Jordan Fields from Marmot Library Network will join next call. 
+* Donald - Working on the next release of Island Scholar on the [Island Scholar Development server](Https//data.researchspaces.ca)  Using Islandora entities for profiles.  Changed the template a bit.  Supposed to launch in June.  
+* Jennifer - working with manuscript content model. Created a training doc. for it.  Will put instructions on slideshare.  Link to all presentations and how tos.
+* Carol - Digitizing newspapers.  Also working with Polish and OCR, looking at moving data from Fedora 3 to Fedora 4
+* Jean - Working on the FSU wish list to decide what to work on next.  Possibilities: data repository, finding aids, oral history
+* Rosie - Periodicals mentioning ?? getting ready for presentation
+* Noah - finished build out for 3 institution consortial implementations.  Next will be migrations, including from ContentDM.
 
 
 ## Next meeting: April 29
