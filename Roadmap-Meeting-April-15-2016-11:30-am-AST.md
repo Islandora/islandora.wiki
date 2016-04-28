@@ -29,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business
 
 * [Islandora Awesome](https://github.com/manez/islandora_awesome/blob/master/README.md)
-** Results: Melissa will set up an Awesome Islandora site to share community modules and tools. The “Awesome” sites are a genre of curated lists.  At Simon Fraser they participate in Awesome PHP (https://github.com/ziadoz/awesome.php).  The [current list](http://Islandora.ca/resources/modules) for Islandora community modules that don’t go into the main release  will be replaced with the Awesome list.  Melissa will manage the list but the move to Awesome means we can all collaborate on making it inclusive and up to date.  All of us should keep our eyes open for things to be added.  Melissa volunteered to prepopulate the list with the contents of the older list.
+* Results: Melissa will set up an Awesome Islandora site to share community modules and tools. The “Awesome” sites are a genre of curated lists.  At Simon Fraser they participate in Awesome PHP (https://github.com/ziadoz/awesome.php).  The [current list](http://Islandora.ca/resources/modules) for Islandora community modules that don’t go into the main release  will be replaced with the Awesome list.  Melissa will manage the list but the move to Awesome means we can all collaborate on making it inclusive and up to date.  All of us should keep our eyes open for things to be added.  Melissa volunteered to prepopulate the list with the contents of the older list.
 
 ## Interest Group Updates
 * **Documentation IG** (Melissa) 
@@ -58,9 +58,9 @@ Good news that the weekly sprint meeting has 2 new sprinters.
 ## Round Table
 Round Robin
 *Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
-*Eric - Gone to PDF only.  Cut page count down by factor of ⅓ .  using adobe acrobat to optimize PDFs.  will be moving to adobe server.  Becoming more access oriented
+*Eric - The Repository is becoming more access oriented, as such they have one to PDF only.  This move cuts the page count down by 2/3 .  Using Adobe Acrobat to optimize PDFs.  wWill be moving to Adobe Server.  
 *Melissa -  3 new members pending.  Jordan Fields from Marmot Library Network will join next call. 
-*Donald - Island Scholar Development server.  Https//data.researchspaces.ca  Using Islandora entities for profiles.  Changed the template a bit.  Supposed to launch in june.  
+*Donald - Working on the next release of Island Scholar on the [Island Scholar Development server](Https//data.researchspaces.ca)  Using Islandora entities for profiles.  Changed the template a bit.  Supposed to launch in June.  
 *Jennifer - working with manuscript content model. Created a training doc. for it.  Will put instructions on slideshare.  Link to all presentations and how tos.
 *Carol - Digitizing newspapers.  Also working with Polish and OCR, looking at moving data from Fedora 3 to Fedora 4
 *Jean - Working on the FSU wish list to decide what to work on next.  Possibilities: data repository, finding aids, oral history
