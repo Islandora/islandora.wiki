@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-April-1-2016-11:30-am-AST)
 
 * Islandora 7.x-1.7 Release
+
 ** Results: the release is on time for April 30th.
 
 
