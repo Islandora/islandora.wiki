@@ -32,18 +32,25 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Results: Melissa will set up an Awesome Islandora site to share community modules and tools. The “Awesome” sites are a genre of curated lists.  At Simon Fraser they participate in Awesome PHP (https://github.com/ziadoz/awesome.php).  The [current list](http://Islandora.ca/resources/modules) for Islandora community modules that don’t go into the main release  will be replaced with the Awesome list.  Melissa will manage the list but the move to Awesome means we can all collaborate on making it inclusive and up to date.  All of us should keep our eyes open for things to be added.  Melissa volunteered to prepopulate the list with the contents of the older list.
 
 ## Interest Group Updates
+
 * **Documentation IG** (Melissa) 
+
 * Did not meet.  Nothing to report.
+
 * **Dev Ops** (Mark Jordan) 
+
 * Did not meet.  Nothing to report.
+
 * **Metadata IG** (Jennifer) 
+
 * April 11 Meeting notes are available.  Discussed who reviews their metadata and how changes are made.  Some review metadata on a regular basis using Open Refine.  Most people didn’t do anything like that.  ?? has Python that harvests metadata, divides into hierarchical structures to review in Oxygen, Chron job loads changed MODS records back into Islandora.   Would be willing to share. Interested in the status of the Metadata Analyzer from the University of Saskatchewan.  FYI, Mitch Mackenzie has written a find and replace module which makes changes in place.  Next meeting Martha Tenney, from Barnard College, will join them to talk about customizing the Manuscript Solution Pack.  
 
-
 * **IR interest group** (Donald) 
+
 * Did not meet.  Posted a note looking for feedback on IR Implementations.  Gotten a few responses from Google Group.
 
 * **CLAW**  
+
 * No report.  Nick is currently away and Diego is at CalTech for Fedora 4 camp.
 Good news that the weekly sprint meeting has 2 new sprinters.
 
@@ -56,7 +63,6 @@ Good news that the weekly sprint meeting has 2 new sprinters.
 * Islandoracon   [call for expression of interest in hosting](http://islandora.ca/content/seeking-expressions-interest-host-2017-islandoracon) doesn’t close until the end of May.  There have been some inquiries.  Will share the results after the deadline passes.  
  
 ## Round Table
-Round Robin
 * Mark Jordan - conversion moving ahead quickly.  Most newspapers out of ContentDM.  Goal to have everything out of ContentDM by end of April.
 * Eric - The Repository is becoming more access oriented, as such they have one to PDF only.  This move cuts the page count down by 2/3 .  Using Adobe Acrobat to optimize PDFs.  Will be moving to Adobe Server.  
 * Melissa -  3 new members pending.  Jordan Fields from Marmot Library Network will join next call. 
