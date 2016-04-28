@@ -13,11 +13,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-April-1-2016-11:30-am-AST)
 
-* Islandora 7.x-1.7 Release 
+* Islandora 7.x-1.7 Release
+*Results: the release is on time for April 30th.
+
 
  
 * -New- LSAP proposal: [Islandora Ontologies](https://groups.google.com/d/msg/islandora/edCdn1gtahE/ZkZU60opHQAJ) 
-	* Results: The Islandora Ontologies document has been approved by the Board and can be found in github here
+	* Results: The Islandora Ontologies document has been approved by the Board and can be found in [github](Https://github.com/Islandora/islandora_ontology) 
 
 * Code of Conduct
 	* Results:
