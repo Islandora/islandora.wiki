@@ -1,5 +1,5 @@
 * Chair: Eric
-* Notetaker: Jean [I am working on the notes, have them in a google Doc and will transfer over.]
+* Notetaker: Jean [Draft, be gentle its my first time]
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
