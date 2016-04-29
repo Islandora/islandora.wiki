@@ -32,6 +32,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **IR interest group** (Donald)   
  
 ## CLAW  
+   * Project update
    * Nigel's work complete
    * Next Project?
 
