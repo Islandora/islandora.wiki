@@ -29,7 +29,19 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **IR interest group** (Donald)   
  
-## CLAW  
+## CLAW
+
+* iCamp Florida
+  * [State of the CLAW address; The Long Version](https://docs.google.com/presentation/d/1NX3mJlJChqaS45Sepyakwp8mCNr_JTRBzRW-0Um_X04/edit)
+* April sprint update
+* CLAW Lessons update
+* May sprint
+  * Project restructuring
+  * PHP Microservices; Crayfish
+* Cross community discussion
+  * Modelling; EDM, PCDM, DPLA alignment (May 11)
+  * Format Policy Registry (May 18)
+* Project Plan
 
 ## Islandora Camps
 
