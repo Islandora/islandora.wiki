@@ -3,9 +3,10 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Carrell, Eric Koester, Mark Jordan, Noah Smith, Nick Ruest, Jordan Fields, Melissa Anez, Mark Baggett, Rosie Lefaive, Will Panting, Donald Moses, Brian Harrington, Jean Phillips
+
   
-* Apologies: 
+* Apologies: David Wilcox, Jennifer Eustis
 
 # Agenda
 
@@ -15,22 +16,37 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandora 7.x-1.7 Release 
 
+New release will be delayed due to security blocker.  New release date TBD.
+Melissa will ask Dan to send an update to the list.
+
 * [Islandora Awesome](https://github.com/manez/islandora_awesome) - license question/contributing.md
+
+Melissa updated contributing.md.  It now officially states that no CLA is required.
 
 ## New Business
 
 * Security in Islandora (based on [recent issues](http://islandora.ca/content/security-fix-islandora-7x-12-and-above))
 
+A working group will be created to work on a policy for security fixes.  We especially need to establish a policy on how many versions back we are going to support.
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa) 
 
+Did not meet.  Nothing to report.
+
 * **Dev Ops** (Mark Jordan) 
+
+Nothing to report.
 
 * **Metadata IG** (Jennifer) 
 
+No report.
+
 * **IR interest group** (Donald)   
  
+Reviewed survey results.  Mitch McKenzie is looking at creating a Scholar profile, which will bundle Scholar with its prerequisites and a set of complementary modules.  There was also discussion of CLAW and Scholar, and new testers were found for the upcoming release.
+
 ## CLAW  
 Nigel's contract work is done
   - All transferred over
@@ -71,15 +87,36 @@ Microservices work continues to grow and evovle
 ## Islandora Camps
 
 * iCampFL
+
+Reached the financial breakeven point in registrations.
  
 * iCampBC2 
 
+Registration continues.  There is a hard limit of 42 participants.
+
 * iCampMO
 
+In Kansas City, October 12-14.  Registration will open after iCampFL
+
 * Islandoracon 
+
+The committee has received several expressions of interest.
  
 ## Round Table
 
+*  Carrell  -- Beginning look at migration from Fedora 3 to Fedora 4
+*  Eric -- Still plugging away on implementation.  Should launch next month.
+*  Mark Jordan -- Going live on Monday.
+*  Noah -- Developed new provisioning scripts for CentOS.  Should be bringing lessons learned to the DevOps group.
+*  Nick -- Will be posting a new developer position soon.
+*  Jordan -- 11 institutions have data ingested so far.  They are using Islandora as a backend, and Pika as the front end.
+*  Melissa -- Covered everything already.
+*  Mark Baggett -- Has a metadata position open.
+*  Rosie -- Not much new to report.  Hoping to start some migration projects soon.
+*  Will -- Nothing to share.
+*  Donald -- PEI's new IslandScholar repository is up at http://data.researchspaces.ca/
+*  Brian -- Not much new, but bringing up two new repositories soon.
+*  Jean -- Looking at possibly moving to BlazeGraph as a triple store.  FSU has a new OA policy, which has lead to lots of submissions.
 
 ## Next meeting: May 13
 * Chair: Brian
