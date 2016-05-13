@@ -41,7 +41,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Cutting a release of 7.x-2.x, so we can move on from it
   * PHP Microservices; Crayfish
 * Cross community discussion
-  * [Modelling; EDM, PCDM, DPLA alignment(https://github.com/Islandora-CLAW/CLAW/wiki/May-11%2C-2016) (May 11)
+  * [Modelling; EDM, PCDM, DPLA alignment](https://github.com/Islandora-CLAW/CLAW/wiki/May-11%2C-2016) (May 11)
   * [API-X](https://wiki.duraspace.org/display/FF/2016-05-12+Fedora+API+Extensions+Meeting) (May 13)
   * [Performance/Scaling](https://wiki.duraspace.org/display/FF/2016-05-16+Performance+-+Scale+Meeting)
   * [Format Policy Registry](https://github.com/Islandora-CLAW/CLAW/wiki/May-18%2C-2016) (May 18)
