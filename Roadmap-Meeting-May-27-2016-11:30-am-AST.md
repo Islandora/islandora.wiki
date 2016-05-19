@@ -45,6 +45,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [Performance/Scaling](https://wiki.duraspace.org/display/FF/2016-05-16+Performance+-+Scale+Meeting)
   * [Format Policy Registry](https://github.com/Islandora-CLAW/CLAW/wiki/May-18%2C-2016) (May 18)
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
+  * Fedora Tech meetings
+    * [May 19](https://wiki.duraspace.org/display/FF/2016-05-19+-+Fedora+Tech+Meeting)
+    * [May 26](https://wiki.duraspace.org/display/FF/2016-05-26+-+Fedora+Tech+Meeting)
 * [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
 
 ## Islandora Camps
