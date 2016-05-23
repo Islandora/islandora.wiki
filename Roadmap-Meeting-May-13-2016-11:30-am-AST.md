@@ -22,7 +22,7 @@ Some delays; expected to be released in the week. Comment: Can there be more com
 
 * LSAP [Islandora Awesome](https://groups.google.com/d/msg/islandora/1NhGZFocBbQ/B0viZoNNNQAJ)
 
-Voting: 11 +1, 1 +0. Email pending for absentee votes.
+Voting: 15 +1, 1 +0 including absentee votes via email.
 
 ## Interest Group Updates
 
