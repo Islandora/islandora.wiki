@@ -28,6 +28,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 - [[Committers call agendas & notes]]
 - [[LoC transforms]]
 - [[SPARQL-and-ITQL]]
+- [[Working with Drupal Rules]]
 
 ***
 
