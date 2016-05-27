@@ -36,7 +36,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Ready for discussion/approval
 * May sprint updates
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2007)
-  * [Very basic intro doc for Islandora CLAW](https://github.com/Islandora-CLAW/CLAW/issues/261)
+  * [Intro doc for Islandora CLAW](https://github.com/Islandora-CLAW/CLAW/blob/master/docs/user-documentation/intro-to-claw.md)
+    * [GitHub issue](https://github.com/Islandora-CLAW/CLAW/issues/261)
 * CLAW Lessons update
 * CLAW Calls
   * [May 18](https://github.com/Islandora-CLAW/CLAW/wiki/May-18%2C-2016)
