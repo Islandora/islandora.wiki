@@ -46,7 +46,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [API-X](https://wiki.duraspace.org/display/FF/2016-05-26+Fedora+API+Extensions+Meeting) (May 26)
   * [Performance/Scaling](https://wiki.duraspace.org/display/FF/2016-05-16+Performance+-+Scale+Meeting) (May 16)
     * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
-    * [May 2016 Report](https://wiki.duraspace.org/display/FF/Performance+and+Scalability+Report+-+May+2016)
+    * [May 2016 Report](https://wiki.duraspace.org/display/FF/2016-05+Performance+and+Scalability+Report)
   * [Format Policy Registry](https://github.com/Islandora-CLAW/CLAW/wiki/May-18%2C-2016) (May 18)
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
   * Fedora Tech meetings
