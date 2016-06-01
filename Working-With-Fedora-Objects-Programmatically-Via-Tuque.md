@@ -339,7 +339,7 @@ $object->ingestDatastream($datastream);
 // If the object IS only constructed, ingesting it here also ingests the datastream.
 $repository->ingestObject($object);
 ```
-NOTE: when updating an existing datastream, each change results in another version.  The example code above will result in 3 versions being added because the label, mimeType, and content were changed.  After initial creation of a datastream, you may intend to only update the content and leave the label and mimeType unchanged.
+NOTE: when updating an existing datastream, changing each property results in another version.  The example code above results in 3 versions being added (for an existing datastream) because the label, mimeType, and content were changed.  When creating new datastreams, this code only creates one version.  After initial creation of a datastream, you may intend to only update the content and leave the label and mimeType unchanged.
 
 ***
 
