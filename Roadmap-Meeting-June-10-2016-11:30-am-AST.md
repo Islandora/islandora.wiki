@@ -32,7 +32,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [June 1](https://github.com/Islandora-CLAW/CLAW/wiki/June-1%2C-2016)
   * [June 8](https://github.com/Islandora-CLAW/CLAW/wiki/June-8%2C-2016)
 * Cross community discussion
-  * [API-X](https://wiki.duraspace.org/display/FF/2016-05-26+Fedora+API+Extensions+Meeting) (May 26)
+  * [API-X](https://wiki.duraspace.org/display/FF/2016-06-09+Fedora+API+Extensions+Meeting) (June 9)
+    * [Engage CLAW](https://github.com/fcrepo4-labs/fcrepo-api-x/issues/18)
   * [Performance/Scaling](https://wiki.duraspace.org/display/FF/2016-06-24+Performance+-+Scale+Meeting) (June 24)
     * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
