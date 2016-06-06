@@ -1,0 +1,54 @@
+* Chair: Mark Baggett
+* Notetaker: Rosie Lefaive
+
+Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
+
+* Attending: 
+  
+* Apologies: 
+
+# Agenda
+
+## Old Business
+
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-27-2016-11:30-am-AST) 
+* Islandora 7.x-1.7 Release
+* [Islandora & Drupal 8 Prospectus](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU/edit#)
+
+## Interest Group Updates
+
+* **Documentation IG** (Melissa)
+* **Dev Ops** (Mark Jordan)
+* **Metadata IG** (Jennifer)
+* **IR interest group**
+
+## CLAW
+
+* May sprint
+  * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2007)  
+  * [Intro doc for Islandora CLAW](https://github.com/Islandora-CLAW/CLAW/blob/master/docs/user-documentation/intro-to-claw.md)
+  * [Guest Blog: So you want to get started working on CLAW?](http://islandora.ca/content/guest-blog-so-you-want-get-started-working-claw)
+* CLAW Calls: Anyone is welcome to the Wednesday monthly call.
+  * [June 1](https://github.com/Islandora-CLAW/CLAW/wiki/June-1%2C-2016)
+  * [June 8](https://github.com/Islandora-CLAW/CLAW/wiki/June-8%2C-2016)
+* Cross community discussion
+  * [API-X](https://wiki.duraspace.org/display/FF/2016-05-26+Fedora+API+Extensions+Meeting) (May 26)
+  * [Performance/Scaling](https://wiki.duraspace.org/display/FF/2016-06-24+Performance+-+Scale+Meeting) (June 24)
+    * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
+  * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
+  * Fedora Tech meetings: Every Thursday, 11am EST. Modeshape5 is a big part of the discussions. 
+    * [June 2](https://wiki.duraspace.org/display/FF/2016-06-02+-+Fedora+Tech+Meeting)
+    * [June 9](https://wiki.duraspace.org/display/FF/2016-06-09+-+Fedora+Tech+Meeting)
+* [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
+
+## Islandora Camps
+ 
+* iCampBC2
+* iCampMO
+* Islandoracon
+ 
+## Round Table
+
+## Next meeting: June 24
+* Chair: 
+* Notes: 
