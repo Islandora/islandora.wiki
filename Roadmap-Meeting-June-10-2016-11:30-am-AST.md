@@ -28,6 +28,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2007)  
   * [Intro doc for Islandora CLAW](https://github.com/Islandora-CLAW/CLAW/blob/master/docs/user-documentation/intro-to-claw.md)
   * [Guest Blog: So you want to get started working on CLAW?](http://islandora.ca/content/guest-blog-so-you-want-get-started-working-claw)
+* June sprint (June 20-July 1)
+  * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2008)
 * CLAW Calls: Anyone is welcome to the Wednesday monthly call.
   * [June 1](https://github.com/Islandora-CLAW/CLAW/wiki/June-1%2C-2016)
   * [June 8](https://github.com/Islandora-CLAW/CLAW/wiki/June-8%2C-2016)
