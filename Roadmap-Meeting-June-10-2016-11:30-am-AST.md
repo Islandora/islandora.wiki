@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Melissa Anez, Carell Jackimiek, David Wilcox, Gabriela M, Jean Phillips, Jordan Fields, Henry Adams, Mark Baggett, Noah Smith, Rosie Le Faive, Nick Ruest, 
   
 * Apologies: 
 
@@ -11,21 +11,21 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-27-2016-11:30-am-AST) 
-* Islandora 7.x-1.7 Release
-* [Islandora & Drupal 8 Prospectus](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU/edit#)
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-27-2016-11:30-am-AST) - approved
+* Islandora 7.x-1.7 Release - should be released very shortly. Lack of communication has been an issue during this release. A debrief after this release would be useful to plan for next release.
+* [Islandora & Drupal 8 Prospectus](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU/edit#) - vote taken, to be circulated among absentees. (9 +1's, 1 0)
 
 ## New Business
 
-* 7.x-2.x Committers name; Depends on Drupal 8 Prospectus vote
+* 7.x-2.x Committers name; Depends on Drupal 8 Prospectus vote - yes, lazy consensus approved for renaming "7.x-2.x Committers" to "CLAW Committers"
 "Since the committers name is based on drupal versioning, 7.x-2.x will still apply?" -- Diego
 
 ## Interest Group Updates
 
-* **Documentation IG** (Melissa)
-* **Dev Ops** (Mark Jordan)
-* **Metadata IG** (Jennifer)
-* **IR interest group**
+* **Documentation IG** (Melissa) 
+* **Dev Ops** (Mark Jordan) - Needs another convener. Mark Jordan and Gavin Morris. Notes at https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group/blob/master/meetings/10.md
+* **Metadata IG** (Jennifer) 
+* **IR interest group** - Starting a new Rotating Chair model, to encourage group participation.  https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-05-26.md
 
 ## CLAW
 
@@ -56,14 +56,25 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
  
-* iCampBC2
+* iCampBC2 - five spots left!
 * OR2016
    * [Islandora Sessions](http://islandora.ca/content/islandora-sessions-or2016)
-* iCampMO
-* Islandoracon
+* iCampMO - registration is open.
+* Islandoracon - Unanimously agreed on a place to host it! Will be announced at OR2016 
  
 ## Round Table
 
+* Mark Baggett: Hiring new metadata and cataloging librarians to replace Christina Harlow. 
+* Carell Jackimiek: 
+* David W: -
+* Gabriela: -
+* Jean: FLVC is having an IR camp for FL libraries. FSU is considering creating a proposal for a DPLA service hub in FL. Mark offered to share UT's experience as a service hub. Jordan is also working on an application. 
+* Jordan: Working on DPLA interface.
+* Melissa: Security in Islandora: Don Richards, UTK will be convening a meeting of the new IG on June 23. New committer to Islandora: Bryan Brown. New Islandora Foundation member: Agile Humanities. 
+* Nick: Hiring a new person to work on CLAW
+* Rosie: Launching two new islandora sites, LMMI and new IslandScholar (IR).
+* Will: -
+
 ## Next meeting: June 24
-* Chair: 
-* Notes: 
+* Chair: Donald
+* Notes: Melissa
