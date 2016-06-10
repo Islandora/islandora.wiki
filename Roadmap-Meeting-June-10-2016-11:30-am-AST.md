@@ -43,6 +43,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * [June 2](https://wiki.duraspace.org/display/FF/2016-06-02+-+Fedora+Tech+Meeting)
     * [June 9](https://wiki.duraspace.org/display/FF/2016-06-09+-+Fedora+Tech+Meeting)
 * [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
+* OR2016
+  * [Modeling your Repository Objects with the Portland Common Data Model (PCDM)](https://www.conftool.com/or2016/index.php?page=browseSessions&form_session=96#paperID12)
+  * [RDF/LDP Resource/Graph creation and validation using dynamic OWL 2 reasoning in Fedora Commons 4 repositories or “how to kill your in­code data modeling”](https://www.conftool.com/or2016/index.php?page=browseSessions&form_session=120#paperID190)
+  * [State of The CLAW Address](https://www.conftool.com/or2016/index.php?page=browseSessions&form_session=137#paperID35)
+  * [Vagrant up!](https://www.conftool.com/or2016/index.php?page=browseSessions&form_session=145)
 
 ## Islandora Camps
  
