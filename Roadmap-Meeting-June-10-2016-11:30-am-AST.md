@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending: Melissa Anez, Carell Jackimiek, David Wilcox, Gabriela M, Jean Phillips, Jordan Fields, Henry Adams, Mark Baggett, Noah Smith, Rosie Le Faive, Nick Ruest, 
   
-* Apologies: 
+* Apologies: Jennifer 
 
 # Agenda
 
@@ -22,10 +22,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Interest Group Updates
 
-* **Documentation IG** (Melissa) 
-* **Dev Ops** (Mark Jordan) - Needs another convener. Mark Jordan and Gavin Morris. Notes at https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group/blob/master/meetings/10.md
-* **Metadata IG** (Jennifer) 
-* **IR interest group** - Starting a new Rotating Chair model, to encourage group participation.  https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-05-26.md
+* **Documentation IG** (Melissa): No report at this time.
+* **Dev Ops** (Mark Jordan): Needs another convener. Mark Jordan and Gavin Morris. Notes at https://github.com/islandora-interest-groups/Islandora-DevOps-Interest-Group/blob/master/meetings/10.md
+* **Metadata IG** (Jennifer): No report at this time. 
+* **IR interest group** (Mark): Starting a new Rotating Chair model, to encourage group participation.  https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-05-26.md
 
 ## CLAW
 
@@ -56,11 +56,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
  
-* iCampBC2 - five spots left!
+* iCampBC2: Only five spots left!
 * OR2016
    * [Islandora Sessions](http://islandora.ca/content/islandora-sessions-or2016)
-* iCampMO - registration is open.
-* Islandoracon - Unanimously agreed on a place to host it! Will be announced at OR2016 
+* iCampMO: Registration is open.
+* Islandoracon: Unanimously agreed on a place to host it! Will be announced at OR2016 
  
 ## Round Table
 
