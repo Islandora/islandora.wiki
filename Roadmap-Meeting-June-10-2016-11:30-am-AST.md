@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business
 
 * 7.x-2.x Committers name; Depends on Drupal 8 Prospectus vote
+"Since the committers name is based on drupal versioning, 7.x-2.x will still apply?" -- Diego
 
 ## Interest Group Updates
 
