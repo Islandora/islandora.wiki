@@ -15,6 +15,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora 7.x-1.7 Release
 * [Islandora & Drupal 8 Prospectus](https://docs.google.com/document/d/1kHxqt4mpQ_VkfBxty9V__aURnpNTQb1SjahLFyYwNVU/edit#)
 
+## New Business
+
+* 7.x-2.x Committers name; Depends on Drupal 8 Prospectus vote
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa)
