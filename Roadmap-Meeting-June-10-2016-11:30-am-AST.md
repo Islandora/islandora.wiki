@@ -52,6 +52,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora Camps
  
 * iCampBC2
+* OR2016
+   * [Islandora Sessions](http://islandora.ca/content/islandora-sessions-or2016)
 * iCampMO
 * Islandoracon
  
