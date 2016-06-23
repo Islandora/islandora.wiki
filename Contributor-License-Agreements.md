@@ -54,3 +54,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of Tennessee                |              | :+1:         |
 |                      | Simon Fraser University                |              | :+1:         |
 |                      | Maastricht University                  |              | :+1:         |
+|                      | University of Oklahoma                 |              | :+1:         |
