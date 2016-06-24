@@ -17,6 +17,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandora Release - Debrief of release managers, discussion of process.
 
+* Islandora AGM - Coming up July 21st. Items for agenda?
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa): 
