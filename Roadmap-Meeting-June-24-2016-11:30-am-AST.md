@@ -76,12 +76,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Kirsta: Also hiring. Three open positions, 2 devs and a systems person. Most of the UTSC unit was at OR2016 and are very excited about CLAW and Fedora 4. Close to submitting a cCLA so they can contribute oral histories Solution Pack to Labs.
 * Carell: Nothing to report.
 * David: Great Fedora 4 workshop at OR2016. Full day, about 40 people. Organizing user group meetings later this year alongside other events. Fedora Camp at Columbia around the end of November. Nick Ruest, Ben Armintor, Adam Weed, Diego Pino, David Wilcox, Andrew Woods for instructors. 3 day camp + 1 day local user group meeting.
-Eric: Has been on the road showing off Islandora and has gotten good feedback.
-Jordan: Ongoing migrations, lots of training, getting individual libraries online.
-Melissa: Mostly reported above. New cCLA from University of Oklahoma. 
-Nick: Has been traveling too much to have anything to report. 
-Rosie: Preparing for iCampBC next month. Big news from UPEI: [kindredpsaces.ca](http://kindredspaces.ca/), a collection of LMM books and periodicals. Books not completely digitized, but covers are. Major effort from UPEI and the LM Institute.
-Will: R&D project on the go for a Fedora 3 replacement and ways to scale Fedora 3. Taking parallel streams on this and Fedora 4, based on client demands.
+* Eric: Has been on the road showing off Islandora and has gotten good feedback.
+* Jordan: Ongoing migrations, lots of training, getting individual libraries online.
+* Melissa: Mostly reported above. New cCLA from University of Oklahoma. 
+* Nick: Has been traveling too much to have anything to report. 
+* Rosie: Preparing for iCampBC next month. Big news from UPEI: [kindredpsaces.ca](http://kindredspaces.ca/), a collection of LMM books and periodicals. Books not completely digitized, but covers are. Major effort from UPEI and the LM Institute.
+* Will: R&D project on the go for a Fedora 3 replacement and ways to scale Fedora 3. Taking parallel streams on this and Fedora 4, based on client demands.
 
 ## Next meeting: July 8
 * Chair: Melissa
