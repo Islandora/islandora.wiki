@@ -34,8 +34,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * July sprint
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2009)
 * CLAW Calls: Anyone is welcome to the Wednesday monthly call.
-  * [June 15](https://github.com/Islandora-CLAW/CLAW/wiki/June-29%2C-2016)
-  * [June 22](https://github.com/Islandora-CLAW/CLAW/wiki/July-06%2C-2016)
+  * [June 29](https://github.com/Islandora-CLAW/CLAW/wiki/June-29%2C-2016)
+  * [July 6](https://github.com/Islandora-CLAW/CLAW/wiki/July-06%2C-2016)
 * Cross community discussion
   * API-X
     * [June 23](https://wiki.duraspace.org/display/FF/2016-06-23+Fedora+API+Extensions+Meeting) 
