@@ -50,6 +50,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [Hylandora](https://github.com/hylandora)
     * Docker sustainability
 * [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
+* [Drupalize.me](https://drupalize.me/)
 
 ## Islandora Camps
  
