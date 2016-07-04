@@ -15,8 +15,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business
 
+* Proposal for notes; stop taking them inline
 * Islandora Release - Debrief of release managers, discussion of process.
-
 * Islandora AGM - Coming up July 21st. Items for agenda?
 
 ## Interest Group Updates
@@ -44,7 +44,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
     * [Test 5](https://github.com/fcrepo4-labs/fcrepo4-jmeter/pull/8)
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
-  * Fedora Tech meetings: Every Thursday, 11am EST. Modeshape5 is a big part of the discussions. 
+  * Fedora Tech meetings: Every Thursday, 11am EST. 
     * [June 30](https://wiki.duraspace.org/display/FF/2016-06-30+-+Fedora+Tech+Meeting)
     * [July 7](https://wiki.duraspace.org/display/FF/2016-07-07+-+Fedora+Tech+Meeting)
   * [Hylandora](https://github.com/hylandora)
