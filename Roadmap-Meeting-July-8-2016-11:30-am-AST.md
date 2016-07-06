@@ -15,8 +15,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business
 
-* Proposal for notes; stop taking them inline
+* Proposal for notes; stop taking them in-line
 * Islandora Release - Debrief of release managers, discussion of process.
+  - [Auditor documentation](https://docs.google.com/document/d/1v01K-f3PFaNS_6DySKr8xw6gVWhmK-DuFv7Aa1sHlqw/edit)
 * Islandora AGM - Coming up July 21st. Items for agenda?
 * islandora.ca clean-up:
     * [Bibliography](http://islandora.ca/resources/bibliography)
