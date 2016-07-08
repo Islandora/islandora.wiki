@@ -121,7 +121,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Donald: We need to bring in as many new people as possible, bring them up to speed with documentation, spread out the load amongst community members
     * Mark Jordan: The more new people we bring in, the more important communication and documentation becomes
       * An Assistant Release Manager should help organize all the communication, documentation, etc.
-    * Nick: Committers should be mentors as well
+    * Nick: Committers should be mentors as well - it is listed in the committers' responsibilities.
       * Fedora typically has co-release managers to held spread the load
     * Melissa: Formal proposal: new roles for Release teams: Testing Manager, Documentation Manager, Auditing Manager, to steward and act as mentor for each of those roles.
       * Mark Jordan: Do we also need a Communications Manager? Could be the responsibility of the Release Manager
