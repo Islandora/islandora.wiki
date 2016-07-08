@@ -102,6 +102,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Devoted time at Islandora Camps to go through the release process so we can learn and make things better
     * Last release (7.x-1.6) everything was announced on the mailing list,
       * Communication problems between members of discoverygarden and other community members
+      * Some dgi employees were component managers but did not join the mailing list, making communication difficult
+      * Example: https://github.com/Islandora/islandora_xml_forms/pull/207
+        * This was a blocker issue for the release
+        * Diego Pino reported it, and documented it.
+        * Will and Jordan created a pull request and quickly merged it
+        * The creator of the blocker issue was unable to review or test it, Diego Pino
+        * The component manager was not even given time to review or test it, Diego Pino
+        * discoverygarden employees completely stopped talking to the release manager (Nick) for the final two weeks of the release
       * Nick will not participate in any 7.x-1.x development due to the communications breakdown
     * Rift in the community is bad for the project
     * We should adopt core values similar to DPLA: https://dp.la/info/2016/07/05/dpla-tech-team-core-values/
