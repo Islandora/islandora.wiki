@@ -36,6 +36,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * June sprint - Led by Jared Whiklo
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2008)  
 * July sprint
+  * [Sign-up](https://docs.google.com/spreadsheets/d/1hVeyoiSNNBk8RvtUAZxYQ57QURx89JFFzNey0yOUzcg/edit#gid=545802863)
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestones/Community%20Sprint%20-%2009)
 * CLAW Calls: Anyone is welcome to the Wednesday monthly call.
   * [June 29](https://github.com/Islandora-CLAW/CLAW/wiki/June-29%2C-2016)
