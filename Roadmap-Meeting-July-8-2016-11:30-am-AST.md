@@ -48,6 +48,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [Performance/Scaling](https://wiki.duraspace.org/display/FF/2016-06-24+Performance+-+Scale+Meeting) (June 24)
     * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
     * [Test 5](https://github.com/fcrepo4-labs/fcrepo4-jmeter/pull/8)
+    * Next meeting, July 18, 11AM EST
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
   * Fedora Tech meetings: Every Thursday, 11am EST. 
     * [June 30](https://wiki.duraspace.org/display/FF/2016-06-30+-+Fedora+Tech+Meeting)
