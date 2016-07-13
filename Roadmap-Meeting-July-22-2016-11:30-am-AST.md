@@ -25,6 +25,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Jennifer):
 * **IR interest group** (Mark): 
 * **Security Interest Group** (Rosie): 
+    * (Proposal)[https://goo.gl/TzII90]
    
 ## CLAW
 
