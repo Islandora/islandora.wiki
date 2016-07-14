@@ -39,6 +39,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Suthira Owlarn       |                                        | :+1:         | :-1:         |
 | Francis Kayiwa       |                                        | :+1:         | :-1:         |
 | Ed Fugikawa          | University of Wyoming                  | :+1:         | :+1:         |
+| Kirsta Stapelfeldt   | University of Toronto Scarborough      | :+1:         | :+1:         |
 |                      | LYRASIS                                |              | :+1:         |
 |                      | discoverygarden inc.                   |              | :+1:         |
 |                      | UPEI                                   |              | :+1:         |
