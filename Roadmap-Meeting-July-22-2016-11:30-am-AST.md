@@ -17,6 +17,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * New module for LSAP: [Islandora Default Thumbs](https://github.com/discoverygarden/islandora_default_thumbs)
    * [offer post](https://groups.google.com/d/msg/islandora/_flPS9t3UpU/ihr9L1L4BgAJ)
+* Islandora Foundation: Tech Lead
+* Roadmap Committee: Terms of Reference
 
 ## Interest Group Updates
 
