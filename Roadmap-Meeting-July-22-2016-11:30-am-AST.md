@@ -1,11 +1,11 @@
-* Chair: David Wilcox
+* Chair: Mark Jordan
 * Notetaker: Nick Ruest
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending:  
   
-* Apologies:  
+* Apologies: David Wilcox, Jennifer Eustis, Rosemary Le Faive
 
 # Agenda
 
