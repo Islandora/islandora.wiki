@@ -49,6 +49,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Fedora Tech meetings: Every Thursday, 11am EST. 
     * [June 14](https://wiki.duraspace.org/display/FF/2016-07-14+-+Fedora+Tech+Meeting)
     * [July 21](https://wiki.duraspace.org/display/FF/2016-07-21+-+Fedora+Tech+Meeting)
+  * Import/Export
+    * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export)
+    * [July 22 meeting](https://wiki.duraspace.org/display/FF/2016-07-22+-+Import+-+Export+Planning+Meeting)
   * [Hylandora](https://github.com/hylandora)
     * Docker sustainability
 * [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
