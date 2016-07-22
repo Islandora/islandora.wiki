@@ -141,6 +141,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Nick provided an overview of the two recent CLAW Calls which included a lot of cross community discussion on integrating aspects of Archivematica; Format Policy Registry and Storage Service integration
 
 ### Cross community discussion
+
 #### API-X
   * [July 7](https://wiki.duraspace.org/display/FF/2016-07-07+Fedora+API+Extensions+Meeting)
   * [July 21](https://wiki.duraspace.org/display/FF/2016-07-21+Fedora+API+Extensions+Meeting)
@@ -167,6 +168,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Nick provided an overview of the Import/Export initiative, and urged folks to get involved and contribute if they seem themselves as stakeholders
   * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export)
   * [July 22 meeting](https://wiki.duraspace.org/display/FF/2016-07-22+-+Import+-+Export+Planning+Meeting)
+
 #### [Hylandora](https://github.com/hylandora)
   * Nick provided an update on the recent Docker work between Hydra and CLAW community members
   * Docker sustainability
