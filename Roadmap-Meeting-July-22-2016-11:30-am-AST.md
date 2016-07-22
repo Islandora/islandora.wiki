@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending:  
   
-* Apologies: David Wilcox, Jennifer Eustis, Rosemary Le Faive
+* Apologies: Melissa Anez, David Wilcox, Jennifer Eustis, Rosemary Le Faive
 
 # Agenda
 
