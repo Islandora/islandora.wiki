@@ -3,12 +3,12 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Committer/Contributor | Institution                            | iCLA on file | cCLA on file |
 |----------------------|----------------------------------------|--------------|--------------|
 | Nick Ruest           | York University                        | :+1:         | :-1:         |
-| Peter Murray         | Cherry Hill                            | :+1:         | :-1:         |
+| Peter Murray         | Index Data                             | :+1:         | :-1:         |
 | Mark Jordan          | Simon Fraser University                | :+1:         | :+1:         |
 | Donald Moses         | UPEI                                   | :+1:         | :+1:         |
 | Jordan Dukart        | discoverygarden inc.                   | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                   | :+1:         | :+1:         |
-| Ashok Modi           | Cherry Hill                            | :+1:         | :-1:         |
+| Ashok Modi           |                                        | :+1:         | :-1:         |
 | Nelson Hart          | discoverygarden inc.                   | :+1:         | :+1:         |
 | nina de jesus        | York University                        | :+1:         | :-1:         |
 | Kevin Bowrin         | Carleton University                    | :+1:         | :-1:         |
@@ -22,9 +22,9 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Bryan Brown          | Florida State University               | :+1:         | :-1:         |
 | Phil Redmon          | University of Missouri                 | :+1:         | :-1:         |
 | Rashmi Amlani        | Quotient-Inc                           | :+1:         | :-1:         |
-| Danny Lamb           | discoverygarden inc.                   | :+1:         | :+1:         |
+| Danny Lamb           | Islandora Foundation                   | :+1:         | :+1:         |
 | Josh d'Entremont     | Acadia University                      | :+1:         | :-1:         |
-| John Yobb            | USask                                  | :+1:         | :-1:         |
+| John Yobb            | University of Saskatchewan             | :+1:         | :-1:         |
 | Adam Soroka          | University of Virginia                 | :+1:         | :-1:         |
 | Nigel Banks          |                                        | :+1:         | :-1:         |
 | Logan Cox            | University of Oklahoma                 | :+1:         | :-1:         |
