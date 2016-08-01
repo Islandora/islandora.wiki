@@ -38,7 +38,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Jordan Dukart    | discoverygarden inc.               |
 | Nelson Hart      | discoverygarden inc.               |
 | Mark Jordan      | Simon Fraser University            |
-| Danny Lamb       | discoverygarden inc.               |
+| Danny Lamb       | Islandora Foundation               |
 | Rosie Le Faive   | University of Prince Edward Island |
 | Mitch MacKenzie  | Independent Contractor             |
 | Donald Moses     | University of Prince Edward Island |
