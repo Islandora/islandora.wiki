@@ -22,9 +22,9 @@ Propose, review, and approve policies and guidelines for community conduct as ne
 
 ## Membership
 1. Membership of the Roadmap Committee is composed of:
-   * Representatives nominated by Partner and Collaborator members in the Islandora Foundation
+   * Representatives nominated by Partner and Collaborator members in the Islandora Foundation.
    * Legacy members who held seats on the Roadmap Committee before the incorporation of the Islandora Foundation. These members are considered to hold their seats personally and will not be replaced upon leaving the committee.
-   * A representative from the Islandora Foundation
+   * At least one representative from the Islandora Foundation.
 2. Representative terms are for one year, concurrent with the nominating institution's membership in the Islandora Foundation. There are no limits on how many consecutive terms a representative may serve.
 
 ## Committee Member’s Responsibilities
