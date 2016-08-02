@@ -50,6 +50,8 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >>
 >> [Common predicate URIs](#common-predicate-uris)
 >>
+>> [Predicate type constants](#predicate-type-constants)
+>>
 >> [Example of retrieving a filtered relationship](#example-of-retrieving-a-filtered-relationship)
 >>
 >> [Example of setting an isMemberOfCollection relationship](#example-of-setting-an-ismemberofcollection-relationship)
@@ -413,6 +415,21 @@ Fedora External Relations|`info:fedora/fedora-system:def/relations-external#`|`F
 Fedora Models|`info:fedora/fedora-system:def/model#`|`FEDORA_MODEL_URI`
 Islandora RELS-EXT Ontology|`http://islandora.ca/ontology/relsext#`|`ISLANDORA_RELS_EXT_URI`
 Islandora RELS-INT Ontology|`http://islandora.ca/ontology/relsint#`|`ISLANDORA_RELS_INT_URI`
+
+***
+
+#### Predicate type constants
+
+When getting or setting object relationships, a URI is assumed to be used by default. Constants exist for each type that the predicate could be, and should be used when specifying different predicate types.
+
+Type|Constant
+----|--------
+URI|`RELS_TYPE_URI`
+Plain literal|`RELS_TYPE_PLAIN_LITERAL`
+String literal|`RELS_TYPE_STRING`
+Integer|`RELS_TYPE_INT`
+ISO 8601-formatted datetime|`RELS_TYPE_DATETIME`
+Full URI|`RELS_TYPE_FULL_URI`
 
 ***
 
