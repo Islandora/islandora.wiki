@@ -14,9 +14,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-July-22-2016-11:30-am-AST) 
 * New module for LSAP: [Islandora Default Thumbs](https://github.com/discoverygarden/islandora_default_thumbs)
    * [offer post](https://groups.google.com/d/msg/islandora/_flPS9t3UpU/ihr9L1L4BgAJ)
+
 ## New Business
 
-
+* Welcome to Danny
 
 ## Interest Group Updates
 
@@ -31,7 +32,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
  
-* iCampBC2: 
 * iCampMO:  
 * Islandoracon: 
  
