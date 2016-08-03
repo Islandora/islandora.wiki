@@ -25,7 +25,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Dev Ops** (Mark Jordan): 
 * **Metadata IG** (Jennifer):
 * **IR interest group** (Mark): 
-* **Security Interest Group** (Will): 
+* **Security Interest Group** (Will):  
+    * [Proposal](https://goo.gl/TzII90)
 
    
 ## CLAW
