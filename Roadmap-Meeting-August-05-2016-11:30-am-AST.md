@@ -32,7 +32,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * July sprint
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/issues?q=milestone%3A%22Community+Sprint+-+09%22+is%3Aclosed)
-* CLAW Calls: Anyone is welcome to the Wednesday monthly call.
+* CLAW Calls:
   * [June 27](https://github.com/Islandora-CLAW/CLAW/wiki/July-27%2C-2016)
   * [August 3](https://github.com/Islandora-CLAW/CLAW/wiki/August-3%2C-2016)
 * Cross community discussion
