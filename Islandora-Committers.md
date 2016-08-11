@@ -46,6 +46,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Matthew Perry    |                                    |
 | Diego Pino       | REUNA                              |
 | Paul Pound       | University of Prince Edward Island |
+| Don Richards     | University of Tennessee Knoxville  |
 | Nick Ruest       | York University                    |
 | Alan Stanley     | Agile Humanities                   |
 | Adam Vessey      | discoverygarden inc.               |
