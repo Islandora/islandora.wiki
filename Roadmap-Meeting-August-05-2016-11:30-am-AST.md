@@ -85,15 +85,57 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **Documentation IG** (Melissa): 
   * Collaborative writing meeting to work on the release documentation guidelines - polished the doc outlining the roles for documenters, testers. document will be added to the islandora git
+
 * **Dev Ops** (Mark Jordan): 
   * no substantive updates, meeting next week
+
 * **Metadata IG** (Jennifer):
   * last meeting canceled
+
 * **IR interest group** (Mark): 
   * met last week, hosting a 2 day islandora IR camp
+
 * **Security Interest Group** (Will):  
     * [Proposal](https://goo.gl/TzII90)
   * talked to the interest group about it
   * Questions: how people join; voting procedure; qualify the skills needed to be part of the group
    * vote called - passed unanimous - Melisa will follow up with the absentees
+
+## CLAW
+
+Updates provided by Nick as project director (unless otherwise noted)
+* July sprint
+  * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/issues?q=milestone%3A%22Community+Sprint+-+09%22+is%3Aclosed)
+    * in August more focused sprint led by Danny
+
+    * Danny 
+		
+		- no support for earlier versions of Fedora
+		- look into modeling content a bit differently
+		- shift priority and focus to Drupal 8
+		- MVP - stands to prevent scope creep
+		- small work packages, easier to manage and work on
+
+* CLAW Calls:
+  * [June 27](https://github.com/Islandora-CLAW/CLAW/wiki/July-27%2C-2016)
+  * [August 3](https://github.com/Islandora-CLAW/CLAW/wiki/August-3%2C-2016)
+* Cross community discussion
+  * API-X
+    * [August 4](https://wiki.duraspace.org/display/FF/2016-08-04+Fedora+API+Extensions+Meeting)
+  * Performance/Scaling
+    * [July 18](https://wiki.duraspace.org/display/FF/2016-07-18+Performance+-+Scale+Meeting)
+    * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
+    * Next meeting, August 15, 11AM EST
+  * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
+  * Fedora Tech meetings: Every Thursday, 11am EST. 
+    * [July 28](https://wiki.duraspace.org/display/FF/2016-07-28+-+Fedora+Tech+Meeting)
+    * [August 4](https://wiki.duraspace.org/display/FF/2016-08-04+-+Fedora+Tech+Meeting)
+  * Import/Export
+    * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export)
+    * [July 29](https://wiki.duraspace.org/display/FF/2016-07-29+-+Import+-+Export+Planning+Meeting)
+    * [August 5](https://wiki.duraspace.org/display/FF/2016-08-05+-+Import+-+Export+Planning+Meeting)
+* [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
+* [Drupalize.me](https://drupalize.me/)
+  - [Collaborating](https://docs.google.com/spreadsheets/d/1sQBx9E9XQt-a-hXdUXJg2ULeoB1F7B9q8xeTFWa-9j0/edit#gid=0)
+
 
