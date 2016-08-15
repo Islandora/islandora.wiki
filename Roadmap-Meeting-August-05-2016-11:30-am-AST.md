@@ -3,9 +3,9 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Gavin Moriss, Jean Philips, Jennifer Eustis, Kirsta Stapelfeldt, David Wilcox, Rosie Le Faive, Donald Moses, Mark Jordan, Mark Baggett, William Panting, Daniel Lamb, Brian Harrington, Melissa Anez, Carell Jackimiek, Nick Ruest, Gabriela Mircea
   
-* Apologies: 
+* Apologies: Noah Smith, Jordan Fields
 
 # Agenda
 
@@ -68,3 +68,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 <hr />
 
 # Minutes
+
+## Old Business
+* Previous meeting notes - no comments - approved
+* New module for LSAP: Islandora Default Thumbs - passed
+
+
