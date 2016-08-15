@@ -44,7 +44,10 @@ To suggest an agenda item, please contact community@islandora.ca
 
 ***
 
-### Release Team Meetings
+### Releases
+
 * [7.x-1.4 Meetings](https://github.com/Islandora/islandora/wiki/7x14-Meetings)
+* [Release Roles](https://github.com/Islandora/islandora/wiki/Release-Team-Roles)
+* [How To Audit, Document, or Test an Islandora Release](https://github.com/Islandora/islandora/wiki/How-To-Audit,-Document,-or-Test-an-Islandora-Release) 
 
 To see all of the current pages on this wiki its best to click the pages link above, as this may not be current.
