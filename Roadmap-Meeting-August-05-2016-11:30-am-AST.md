@@ -92,21 +92,23 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Jennifer):
   * last meeting canceled
 
-* **IR interest group** (Mark): 
-  * met last week, hosting a 2 day islandora IR camp
+* **IR interest group** (Mark B): 
+  * met last week, talked about the open tickets and hosting a 2 day islandora IR camp
 
 * **Security Interest Group** (Will):  
     * [Proposal](https://goo.gl/TzII90)
-  * talked to the interest group about it
-  * Questions: how people join; voting procedure; qualify the skills needed to be part of the group
-   * vote called - passed unanimous - Melisa will follow up with the absentees
+  * at the last meeting we talked about the feedback from the roadmap committee 
+  * Questions: how people join; qualify the skills needed to be part of the group; members do not have to be committers but we do need committers in the team;  for now working on 1.x with possibly extending it to claw; voting criteria - not directly codified - homework for the group; 
+  * vote called - passed unanimous - Melisa will follow up with the absentees
 
 ## CLAW
 
 Updates provided by Nick as project director (unless otherwise noted)
 * July sprint
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/issues?q=milestone%3A%22Community+Sprint+-+09%22+is%3Aclosed)
-    * in August more focused sprint led by Danny
+    * proposal for security audits for claw
+    * UTSC working on documenation
+    * in August will have more focused sprints led by Danny
 
     * Danny 
 		
