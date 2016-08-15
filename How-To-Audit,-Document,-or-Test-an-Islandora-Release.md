@@ -3,6 +3,8 @@ In order to contribute code - even a single word in a README file - to Islandora
 ## Timeline
 Islandora Code Freeze -> Auditing -> Release Candidate and VM -> Testing -> Bug Fixes -> More Testing -> Release!
 
+Documentation: Throughout the release cycle.
+
 ## Auditing
 
 ### Licenses:
