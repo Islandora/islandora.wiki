@@ -110,24 +110,25 @@ Updates provided by Nick as project director (unless otherwise noted)
     * UTSC working on documenation
     * in August will have more focused sprints led by Danny
 
-    * Danny 
-		
-		- no support for earlier versions of Fedora
-		- look into modeling content a bit differently
-		- shift priority and focus to Drupal 8
-		- MVP - standards to prevent scope creep
-		- small work packages, easier to manage and work on
-
 * CLAW Calls:
   * [June 27](https://github.com/Islandora-CLAW/CLAW/wiki/July-27%2C-2016)
   * [August 3](https://github.com/Islandora-CLAW/CLAW/wiki/August-3%2C-2016)
+     * Danny introduction, Q&A, priorities, MVP
+     * testing and QA
+     * Danny: 
+		- only support for Fedora 4, no support for earlier versions of Fedora
+		- look into modeling content a bit differently
+		- shift priority and focus to Drupal 8
+		- MVP 
+                - standards to prevent scope creep
+		- small work packages, easier to manage and work on
+
 * Cross community discussion
   * API-X
     * [August 4](https://wiki.duraspace.org/display/FF/2016-08-04+Fedora+API+Extensions+Meeting)
-        - focused on URIs in API-X
+        - focused on URIs in API-X - document done
 	- 2 more documents are up for review
-	-  API-x overview document  https://docs.google.com/document/d/1XzkD6OZOrEblBjsWXuWuzwPSgvgfv7igQlBSbGAo-Ls/edit
-	- bring this into the confluence wiki page
+	- moved to approve API-x overview document  https://docs.google.com/document/d/1XzkD6OZOrEblBjsWXuWuzwPSgvgfv7igQlBSbGAo-Ls/edit
 
   * Performance/Scaling
     * [July 18](https://wiki.duraspace.org/display/FF/2016-07-18+Performance+-+Scale+Meeting)
@@ -136,13 +137,15 @@ Updates provided by Nick as project director (unless otherwise noted)
     * Next meeting, August 15, 11AM EST
 
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
-      - still going on , looking for use cases
+      - still going on, looking for use cases
       - CLAW will support PCDM 2.0
 
   * Fedora Tech meetings: Every Thursday, 11am EST. 
     * [July 28](https://wiki.duraspace.org/display/FF/2016-07-28+-+Fedora+Tech+Meeting)
-       - mostly around updates around performance/scaling
-       - Fedora 4.6.0
+       - mostly around updates around update on performance/scaling
+       - consensus on whether or not we should support gzip compression of responses via Jersey filters
+       - Fixity specification update
+       - updates on Fedora 4.6.0 - probably Aug 26
 
     * [August 4](https://wiki.duraspace.org/display/FF/2016-08-04+-+Fedora+Tech+Meeting)
         - Jena 3.x support
@@ -160,12 +163,13 @@ Updates provided by Nick as project director (unless otherwise noted)
 
 * [Drupalize.me](https://drupalize.me/)
   - [Collaborating](https://docs.google.com/spreadsheets/d/1sQBx9E9XQt-a-hXdUXJg2ULeoB1F7B9q8xeTFWa-9j0/edit#gid=0)
+      - working trough the videos
 
 ## Islandora Camps
  
 * iCampMO:  
    - 10 people so far
-   - instructors selected: Melissa, Rosie
+   - instructors selected: Melissa and Sandie, Rosie and Jereck
 
 * Islandoracon: 
    - we have a planning group
@@ -174,7 +178,7 @@ Updates provided by Nick as project director (unless otherwise noted)
  
 ## Round Table
 * Melissa 
-  - new member from Nederland 
+  - new member from Netherlands 
   - California Institute of Technology has rejoined 
 * Donald M
   - new school http://www.upei.ca/communications/events/2016/06/official-opening-school-sustainable-design-engineering looking forward to collaborate with them
