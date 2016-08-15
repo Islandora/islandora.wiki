@@ -19,6 +19,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * New LSAP offer: [Oral Histories Solution Pack](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fdigitalutsc%2Fislandora_solution_pack_oralhistories&sa=D&sntz=1&usg=AFQjCNEjInRnIqbXw3041PBBDrVq8Y_kcA)
     * [listserv post](https://groups.google.com/d/msg/islandora/erzU08nDjA0/xXEYlEMnAAAJ)
+
+* Updated [cCLA](http://islandora.ca/sites/default/files/IslandoraFoundationcCLA_1.pdf)
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa): 
