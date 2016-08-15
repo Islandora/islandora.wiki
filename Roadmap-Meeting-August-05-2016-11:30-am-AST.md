@@ -113,7 +113,7 @@ Updates provided by Nick as project director (unless otherwise noted)
 		- no support for earlier versions of Fedora
 		- look into modeling content a bit differently
 		- shift priority and focus to Drupal 8
-		- MVP - stands to prevent scope creep
+		- MVP - standards to prevent scope creep
 		- small work packages, easier to manage and work on
 
 * CLAW Calls:
@@ -122,20 +122,56 @@ Updates provided by Nick as project director (unless otherwise noted)
 * Cross community discussion
   * API-X
     * [August 4](https://wiki.duraspace.org/display/FF/2016-08-04+Fedora+API+Extensions+Meeting)
+        - focused on URIs in API-X
+	- 2 more documents are up for review
+	-  API-x overview document  https://docs.google.com/document/d/1XzkD6OZOrEblBjsWXuWuzwPSgvgfv7igQlBSbGAo-Ls/edit
+	- bring this into the confluence wiki page
+
   * Performance/Scaling
     * [July 18](https://wiki.duraspace.org/display/FF/2016-07-18+Performance+-+Scale+Meeting)
+       - no updates, test still going asking for volunteers
     * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
     * Next meeting, August 15, 11AM EST
+
   * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
+      - still going on , looking for use cases
+      - CLAW will support PCDM 2.0
+
   * Fedora Tech meetings: Every Thursday, 11am EST. 
     * [July 28](https://wiki.duraspace.org/display/FF/2016-07-28+-+Fedora+Tech+Meeting)
+       - mostly around updates around performance/scaling
+       - Fedora 4.6.0
+
     * [August 4](https://wiki.duraspace.org/display/FF/2016-08-04+-+Fedora+Tech+Meeting)
+        - Jena 3.x support
+        - proposal for Fedora transform
+
   * Import/Export
     * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export)
     * [July 29](https://wiki.duraspace.org/display/FF/2016-07-29+-+Import+-+Export+Planning+Meeting)
     * [August 5](https://wiki.duraspace.org/display/FF/2016-08-05+-+Import+-+Export+Planning+Meeting)
+       - finalize the use cases
+       - sprint Aug 8 to Aug 19 - goal to get the Import/Export done
+
 * [Project Plan](https://docs.google.com/document/d/1mHHVV2_nlmc7L6tNyX4T1wFO0MN49OJsqMGRzdEyt9k/edit#)
+   * looking for feedback from the committee, check out the project plan
+
 * [Drupalize.me](https://drupalize.me/)
   - [Collaborating](https://docs.google.com/spreadsheets/d/1sQBx9E9XQt-a-hXdUXJg2ULeoB1F7B9q8xeTFWa-9j0/edit#gid=0)
 
+## Islandora Camps
+ 
+* iCampMO:  
+   - 10 people so far
+   - instructors selected: Melissa, Rosie
 
+* Islandoracon: 
+   - we have a planning group
+   - meeting on August 17
+
+ 
+## Round Table
+
+## Next meeting: August 19 
+* Chair: Gabriela Mircea
+* Notes: Kirsta Stapelfeldt 
