@@ -171,6 +171,23 @@ Updates provided by Nick as project director (unless otherwise noted)
 
  
 ## Round Table
+* Melissa 
+- new member from Nederland 
+- California Institute of Technology has rejoined 
+* Donald M
+- new school http://www.upei.ca/communications/events/2016/06/official-opening-school-sustainable-design-engineering looking forward to collaborate with them
+* Danny Lamb 
+-  busy first week
+* Carell
+- ingests this week
+* Kirsta
+- someone on contract worked with us; scripted the Chinese menus to a fedora 3 instance using compound batch
+* Jean
+- 2 new positions, one repository manager and a technology position
+* David
+- registration open for the next fedora camp http://events.r20.constantcontact.com/register/event?oeidk=a07ecup3dqg1c82f3d5&llr=5iy95gcab
+* Jennifer
+- have approval to have programmer 1/2 time 
 
 ## Next meeting: August 19 
 * Chair: Gabriela Mircea
