@@ -22,6 +22,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Updated [cCLA](http://islandora.ca/sites/default/files/IslandoraFoundationcCLA_1.pdf)
 
+* 7.x-1.8 Release Team - [Call for Volunteers](http://islandora.ca/content/islandora-7x-18-release-team-youre)
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa): 
