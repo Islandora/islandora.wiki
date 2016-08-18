@@ -34,6 +34,28 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## CLAW
 
+
+* August sprint
+  * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestone/12)
+* CLAW Calls:
+  * [August 10](https://github.com/Islandora-CLAW/CLAW/wiki/August-10%2C-2016)
+  * [August 17](https://github.com/Islandora-CLAW/CLAW/wiki/August-17%2C-2016)
+* Cross community discussion
+  * API-X
+    * [August 18](https://wiki.duraspace.org/display/FF/2016-08-18+Fedora+API+Extension+Meeting)
+  * Performance/Scaling
+    * [August 15](https://wiki.duraspace.org/display/FF/2016-08-15+Performance+-+Scale+Meeting)
+    * [JMeter tests](https://github.com/fcrepo4-labs/fcrepo4-jmeter#running-specific-performance-tests)
+    * [Real World Performance Status](https://groups.google.com/d/msg/fedora-tech/TKBVCMIj3A8/89g17rCRAwAJ)
+  * [PCDM 2.0](https://github.com/duraspace/pcdm/issues/53)
+    * https://groups.google.com/d/msg/pcdm/Ep1Cty2JDx4/Hdw8I5pbDwAJ
+  * Fedora Tech meetings: Every Thursday, 11am EST. 
+    * [August 11](https://wiki.duraspace.org/display/FF/2016-08-11+-+Fedora+Tech+Meeting)
+    * [August 18](https://wiki.duraspace.org/display/FF/2016-08-18+-+Fedora+Tech+Meeting)
+  * Import/Export
+    * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export)
+    * [July 29](https://wiki.duraspace.org/display/FF/2016-07-29+-+Import+-+Export+Planning+Meeting)
+    * [August 5](https://wiki.duraspace.org/display/FF/2016-08-05+-+Import+-+Export+Planning+Meeting)
 * How to better prompt discussion?
 
 ## Islandora Camps
