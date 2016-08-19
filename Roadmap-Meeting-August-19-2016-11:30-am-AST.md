@@ -193,7 +193,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 		* Going to do early bird, speaker, and student rates
 		* Put some additional funding into scholarships
 		* The theme is "Beyond the Island" 
-		* [Planning document](https://docs.google.com/document/d/1ktGFRxEM-c01-1_auce9yi6oEWlajQ3ybl2GQSorHmo/edit)
+		
 * Roundtable
 	* Rosie: Made a [screencapture](https://drive.google.com/file/d/0B9Dof-0-RaaFS1JucWo4VFRJT2M/view)
 	    * Nick suggests sharing this to the lists
