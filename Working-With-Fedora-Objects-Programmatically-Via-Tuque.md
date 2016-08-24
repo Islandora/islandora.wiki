@@ -240,13 +240,13 @@ Name|Type|Description|
 
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
-`constructDatastream($id, $control_group)`|Constructs an empty datastream. Note that this does not ingest a datastream into the object, but merely instantiates one as an `AbstractDatastream` object. Ingesting is done via `ingestDatastream()`, described below.|`$id` - the PID of the object; `$control_group` - the Fedora control group the datastream will belong to, whether Inline (X)ML, (M)anaged Content, (R)edirect, or (E)xternal Referenced. Defaults to 'M'.|An empty `AbstractDatastream` object from the given information.
+`constructDatastream($id, $control_group)`|Constructs an empty datastream. Note that this does not ingest a datastream into the object, but merely instantiates one as an `AbstractDatastream` object. Ingesting is done via `ingestDatastream()`, described below.|<ul><li>`$id` - the PID of the object</li><li>`$control_group` - the Fedora control group the datastream will belong to, whether Inline (X)ML, (M)anaged Content, (R)edirect, or (E)xternal Referenced. Defaults to 'M'.</li></ul>|An empty `AbstractDatastream` object from the given information.
 `count()`|The number of datastreams this object contains.|None|The number of datastreams, as an `int`.
 `delete()`|Sets the object's state to 'D' (deleted).|None|None
-`getDatastream($dsid)`|Gets a datastream from the object based on its DSID. `$object->getDatastream($dsid)` works effectively the same as `$object[$dsid]`.|`$dsid` - the datastream identifier for the datastream to be loaded.|An `AbstractDatastream` objeect representing the datastream that was gotten, or `FALSE` on failure.
+`getDatastream($dsid)`|Gets a datastream from the object based on its DSID. `$object->getDatastream($dsid)` works effectively the same as `$object[$dsid]`.|<ul><li>`$dsid` - the datastream identifier for the datastream to be loaded.</li></ul>|An `AbstractDatastream` objeect representing the datastream that was gotten, or `FALSE` on failure.
 `getParents()`|Gets the IDs of the object's parents using its `isMemberOfCollection` and `isMemberOf` relationships.|None|An array of PIDs of parent objects.
 `ingestDatastream(&$abstract_datastream)`|Takes a constructed datastream, with the properties you've given it, and ingests it into the object. This should be the last thing you do when creating a new datastream.|Technically takes `$abstract_datastream` as a parameter, but this should be passed to it by reference after constructing a datastream with `constructDatastream()`.|A `FedoraDatastream` object representing the object that was just ingested.
-`purgeDatastream($dsid)`|Purges the datastream identified by the given DSID.|`$dsid` - The datastream identifier of the object.|`TRUE` on success, `FALSE` on failure.
+`purgeDatastream($dsid)`|Purges the datastream identified by the given DSID.|<ul><li>`$dsid` - The datastream identifier of the object.</li></ul>|`TRUE` on success, `FALSE` on failure.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
 
 ***
@@ -303,11 +303,11 @@ Name|Type|Description
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
 `count()`|The number of revisions in the datastream's history.|None|An `int` representing the number of revisions in the datastream history.
-`getContent($path)`|Writes the the binary content of the datastream to the given file.|`$path` - the path to a file that the contents will be written to.|A `boolean` asserting the success or failure of writing the contents.
+`getContent($path)`|Writes the the binary content of the datastream to the given file.|<ul><li>`$path` - the path to a file that the contents will be written to.</li></ul>|A `boolean` asserting the success or failure of writing the contents.
 `refresh()`|Clears the object cache so that fresh information can be requested from Fedora.|None|None
-`setContentFromFile($path, $copy)`|Sets the content of a datastream from the contents of a local file.|`$path` - the path to the file to be used; `$copy` - a `boolean` representing whether the object should be copied and managed by Tuque.|None
-`setContentFromString($string)`|Sets the content of a datastream from a `string`.|`$string` - the string to set the content from.|None
-`setContentFromUrl($url)`|Attempts to set the content of a datastream from content downloaded using a standatd HTTP request (NOT HTTPS).|`$url` - the URL to grab the data from.|None
+`setContentFromFile($path, $copy)`|Sets the content of a datastream from the contents of a local file.|<ul><li>`$path` - the path to the file to be used</li><li>`$copy` - a `boolean` representing whether the object should be copied and managed by Tuque.</li></ul>|None
+`setContentFromString($string)`|Sets the content of a datastream from a `string`.|<ul><li>`$string` - the string to set the content from.</li></ul>|None
+`setContentFromUrl($url)`|Attempts to set the content of a datastream from content downloaded using a standatd HTTP request (NOT HTTPS).|<ul><li>`$url` - the URL to grab the data from.</li></ul>|None
 
 ***
 
@@ -396,12 +396,12 @@ Name|Type|Description
 
 Name|Description|Parameters|Return Value
 ----|-----------|----------|------------
-`add($predicate_uri, $predicate, $object, $type)`|Adds a relationship to the object.|`$predicate_uri` - the namespace of the relationship predicate (if this is to be added via XML, use the `registerNamespace()` function described below first); `$predicate` - the predicate tag to be added; `$object` - the object portion of the relationship; `$type` - the type of the attribute to add (defaults to `RELS_TYPE_URI`).|None
-`changeObjectID($id)`|Changes the ID referenced in the `rdf:about` attribute.|`$id` - the new ID to use.|None
-`commitRelationships($set_auto_commit)`|Forces the committal of any relationships cached while the `autoCommit` property was set to `FALSE` (or for whatever other reason).|`$set_auto_commit` - determines the state of `autoCommit` after this method is run (defaults to `TRUE`).|None
-`get($predicate_uri, $predicate, $object, $type)`|Queries an object's relationships based on the parameters given. See below for an example of filtering relationships using parameters.|`$predicate_uri` - the URI to use as the namespace predicate, or `NULL` for any predicate (defaults to `NULL`); `$predicate` - the predicate tag to filter by, or 'NULL' for any tag (defaults to `NULL`); `$object` - the object to filter the gotten relationships by, or `NULL` to get all with the given predicate filter; `$type` - what type `RELS_TYPE_XXX` attribute the retrieved should be (defaults to `RELS_TYPE_URI`).|The relationships as an `array`. See the note below for an example.
-`registerNamespace($alias, $uri)`|Registers a namespace to be used by predicate URIs.|`$alias` - the namespace alias; `$uri` - the URI to associate with that alias.|None
-`remove($predicate_uri, $predicate, $object, $type)`|Removes a relationship from the object.|`$predicate_uri` - the namespace of the relationship predicate to be removed, or `NULL` to ignore (defaults to `NULL`); `$predicate` - the predicate tag to filter removed results by. or `NULL` to remove all (defaults to `NULL`); `$object` - an optional relationship object to filter by, or `NULL` to remove all with the given predicate filter; `$type` - what type `RELS_TYPE_XXX` attribute the removed should be (defaults to `RELS_TYPE_URI`).|TRUE if a relationship was removed; FALSE otherwise.
+`add($predicate_uri, $predicate, $object, $type)`|Adds a relationship to the object.|<ul><li>`$predicate_uri` - the namespace of the relationship predicate (if this is to be added via XML, use the `registerNamespace()` function described below first)</li><li>`$predicate` - the predicate tag to be added</li><li>`$object` - the object portion of the relationship</li><li>`$type` - the type of the attribute to add (defaults to `RELS_TYPE_URI`).</li></ul>|None
+`changeObjectID($id)`|Changes the ID referenced in the `rdf:about` attribute.|<ul><li>`$id` - the new ID to use.</li></ul>|None
+`commitRelationships($set_auto_commit)`|Forces the committal of any relationships cached while the `autoCommit` property was set to `FALSE` (or for whatever other reason).|<ul><li>`$set_auto_commit` - determines the state of `autoCommit` after this method is run (defaults to `TRUE`).</li></ul>|None
+`get($predicate_uri, $predicate, $object, $type)`|Queries an object's relationships based on the parameters given. See below for an example of filtering relationships using parameters.|<ul><li>`$predicate_uri` - the URI to use as the namespace predicate, or `NULL` for any predicate (defaults to `NULL`)</li><li>`$predicate` - the predicate tag to filter by, or 'NULL' for any tag (defaults to `NULL`)</li><li>`$object` - the object to filter the gotten relationships by, or `NULL` to get all with the given predicate filter</li><li>`$type` - what type `RELS_TYPE_XXX` attribute the retrieved should be (defaults to `RELS_TYPE_URI`).</li></ul>|The relationships as an `array`. See the note below for an example.
+`registerNamespace($alias, $uri)`|Registers a namespace to be used by predicate URIs.|<ul><li>`$alias` - the namespace alias</li><li>`$uri` - the URI to associate with that alias.</li></ul>|None
+`remove($predicate_uri, $predicate, $object, $type)`|Removes a relationship from the object.|<ul><li>`$predicate_uri` - the namespace of the relationship predicate to be removed, or `NULL` to ignore (defaults to `NULL`)</li><li>`$predicate` - the predicate tag to filter removed results by, or `NULL` to remove all (defaults to `NULL`)</li><li>`$object` - an optional relationship object to filter by, or `NULL` to remove all with the given predicate filter</li><li>`$type` - what type `RELS_TYPE_XXX` attribute the removed should be (defaults to `RELS_TYPE_URI`).</li></ul>|TRUE if a relationship was removed; FALSE otherwise.
 
 ***
 
@@ -615,9 +615,9 @@ Islandora RELS-EXT Ontology|`http://islandora.ca/ontology/relsext#`|islandora:
 
 |Method|Description|Parameters|Return Value|
 |------|-----------|----------|------------|
-|`itqlQuery($query, $limit)`|Executes an iTQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
-|`sparqlQuery($query, $limit)`|Executes a SPARQL query to the resource index.|`$query` - a `string` containing the query parameters; `$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).|An array containing query results.|
-|`countQuery($query, $type)`|Executes a 'count' query of the given `$type` and returns a result count.|`$query` - a `string` containing the query parameters; `$type` - a `string` representing the type of query contained in `$query` ('itql' 'sparql', defaulting to 'itql')|An integer representing the number of tuples found by the query.|
+|`itqlQuery($query, $limit)`|Executes an iTQL query to the resource index.|<ul><li>`$query` - a `string` containing the query parameters</li><li>`$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).</li></ul>|An array containing query results.|
+|`sparqlQuery($query, $limit)`|Executes a SPARQL query to the resource index.|<ul><li>`$query` - a `string` containing the query parameters</li><li>`$limit` - an `int` representing the number of hits to return (defaults to -1 for unlimited).</li></ul>|An array containing query results.|
+|`countQuery($query, $type)`|Executes a 'count' query of the given `$type` and returns a result count.|<ul><li>`$query` - a `string` containing the query parameters</li><li>`$type` - a `string` representing the type of query contained in `$query` ('itql' 'sparql', defaulting to 'itql')</li></ul>|An integer representing the number of tuples found by the query.|
 
 #### Example of a simple SPARQL query
 
