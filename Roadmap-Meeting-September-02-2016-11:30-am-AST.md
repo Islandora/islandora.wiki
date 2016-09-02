@@ -26,6 +26,26 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Security Interest Group** (Will):  
    
 ## CLAW
+* August sprint
+  * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestone/12)
+* MVP
+* CLAW Calls:
+  * [August 24](https://github.com/Islandora-CLAW/CLAW/wiki/August-24%2C-2016)
+  * [August 31](https://github.com/Islandora-CLAW/CLAW/wiki/August-31%2C-2016)
+* Cross community discussion
+  * Fedora Tech meetings: Every Thursday, 11am EST. 
+    * [August 25](https://wiki.duraspace.org/display/FF/2016-08-25+-+Fedora+Tech+Meeting)
+    * [September 1](https://wiki.duraspace.org/display/FF/2016-09-01+-+Fedora+Tech+Meeting)
+  * API-X
+    * [August 29](https://wiki.duraspace.org/display/FF/2016-08-29+Fedora+API+Extension+Meeting)
+  * Performance/Scaling
+    * [September 26](https://wiki.duraspace.org/display/FF/2016-09-26+Performance+-+Scale+Meeting)
+  * PCDM
+    * [September 1](https://github.com/duraspace/pcdm/wiki/September-1,-2016)
+  * Import/Export
+    * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export)
+    * [Sprint meetings](https://wiki.duraspace.org/display/FF/Import+-+Export+Sprint+Meetings)
+    * [fcrepo-import-export](https://github.com/fcrepo4-labs/fcrepo-import-export)
 
 ## Islandora Camps
  
