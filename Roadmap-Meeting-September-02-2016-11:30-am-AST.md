@@ -37,7 +37,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * [August 25](https://wiki.duraspace.org/display/FF/2016-08-25+-+Fedora+Tech+Meeting)
     * [September 1](https://wiki.duraspace.org/display/FF/2016-09-01+-+Fedora+Tech+Meeting)
   * API-X
-    * [August 29](https://wiki.duraspace.org/display/FF/2016-08-29+Fedora+API+Extension+Meeting)
+    * [September 1](https://wiki.duraspace.org/display/FF/2016-09-01+Fedora+API+Extensions+Meeting)
   * Performance/Scaling
     * [September 26](https://wiki.duraspace.org/display/FF/2016-09-26+Performance+-+Scale+Meeting)
   * PCDM
