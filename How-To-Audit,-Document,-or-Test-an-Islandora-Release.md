@@ -1,9 +1,32 @@
 In order to contribute code - even a single word in a README file - to Islandora, you must have a signed [Islandora CLA](http://islandora.ca/resources/contributors). You can audit and test without signing a CLA, but it is still recommended. 
 
 ## Timeline
+### TL;DR
 Islandora Code Freeze -> Auditing -> Release Candidate and VM -> Testing -> Bug Fixes -> More Testing -> Release!
 
 Documentation: Throughout the release cycle.
+
+### Full:
+#### 3 months before release
+* Release announcement
+* Call for release team volunteers
+ 
+#### 2 months before release
+* Release team sign-up closes
+* Code freeze (only bug fixes allowed on the release branch from now on)
+* Auditing
+ 
+#### 4-6 weeks before release
+* Release candidate created; virtual machine available for download
+* Testing
+* Bug fixes on release branch
+* Documentation: make updates for the new release to ISLANDORA/Start
+ 
+#### Day of release
+* All **Blocker** issues on release branch resolved
+* Code released
+* Release notes published
+* Documentation: make copy of ISLANDORA/Start and change name to ISLANDORA/7.x-1.release
 
 ## Auditing
 
