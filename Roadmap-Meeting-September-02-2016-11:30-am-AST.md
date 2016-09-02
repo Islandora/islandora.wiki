@@ -94,16 +94,16 @@ No new business.
   * [August 31](https://github.com/Islandora-CLAW/CLAW/wiki/August-31%2C-2016): This call focused on PCDM, sprint updates, and bringing up Zookeeper. Brian Brown brought to CLAW the beginning of discussing what the minimum viable functionality of the scholar piece as a major component of Islandora as part of the IR (interest group).
 * Cross community discussion
   * Fedora Tech meetings: Every Thursday, 11am EST. 
-    * [August 25](https://wiki.duraspace.org/display/FF/2016-08-25+-+Fedora+Tech+Meeting): This meeting included a discussion on concurrency on U-tags and Aaron Coburn's proposal.
-    * [September 1](https://wiki.duraspace.org/display/FF/2016-09-01+-+Fedora+Tech+Meeting): Aaron Coburn brought in another proposal for the group to see on [Graphs](http://graphql.org/). 
+    * [August 25](https://wiki.duraspace.org/display/FF/2016-08-25+-+Fedora+Tech+Meeting): This meeting included a discussion on concurrency on eTags and Aaron Coburn's proposal on Linked Data Notifications.
+    * [September 1](https://wiki.duraspace.org/display/FF/2016-09-01+-+Fedora+Tech+Meeting): Aaron Coburn brought in another proposal for the group to see on [GraphsQL](http://graphql.org/). 
   * API-X
     * [September 1](https://wiki.duraspace.org/display/FF/2016-09-01+Fedora+API+Extensions+Meeting): The design documentation is being moved to its new GitHub repo. There should a proof of concept demo in a month or so and the committers will be keeping a close eye on the progress of this.
   * Performance/Scaling
     * The next meeting will be held on [September 26](https://wiki.duraspace.org/display/FF/2016-09-26+Performance+-+Scale+Meeting).
   * PCDM
-    * [September 1](https://github.com/duraspace/pcdm/wiki/September-1,-2016): In the last 5-6 months, there have been a number of great discussions on how to move forward with PCDM, which were recorded in Issue #53. Because of the complexity of this issue, its separate elements has been separated into smaller components. This community will have monthly calls on the 1st Thursday of every month and anyone is welcome to join. Other discussions included levels of interoperability between Islandora CLAW, Hydra and non PCDM applications. 
+    * [September 1](https://github.com/duraspace/pcdm/wiki/September-1,-2016): In the last 5-6 months, there have been a number of great discussions on how to move forward with PCDM 2.0, which were recorded in Issue #53. Because of the complexity of this issue, its separate elements has been separated into smaller components. This community will have monthly calls on the 1st Thursday of every month and anyone is welcome to join. Other discussions included levels of interoperability between Islandora CLAW, Hydra, and non Islandora/Hydra applications. 
   * Import/Export
-    * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export): Phase 1 started today. 
+    * [Design](https://wiki.duraspace.org/display/FF/Design+-+Import+-+Export): Phase 1 started Monday. 
     * [Sprint meetings](https://wiki.duraspace.org/display/FF/Import+-+Export+Sprint+Meetings): This link provides access to the sprint meetings, daily standups, and progress reports.
     * [fcrepo-import-export](https://github.com/fcrepo4-labs/fcrepo-import-export): This was created to follow updates on the repo. 
 
