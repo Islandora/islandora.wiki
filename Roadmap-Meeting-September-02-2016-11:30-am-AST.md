@@ -16,6 +16,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-19-2016-11:30-am-AST) 
 * LSAP offer: [Oral Histories Solution Pack](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fdigitalutsc%2Fislandora_solution_pack_oralhistories&sa=D&sntz=1&usg=AFQjCNEjInRnIqbXw3041PBBDrVq8Y_kcA)
     * Results:
+* 7.x-1.8 Release
+    * Still need some [volunteers](https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkIUgY/)
 
 ## New Business
 
