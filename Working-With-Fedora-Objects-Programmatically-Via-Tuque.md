@@ -15,22 +15,26 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >> [Connecting to Fedora](#connecting-to-fedora)
 >>
 >> [Accessing the repository](#accessing-the-repository)
+>>
+>> [Properties](#properties)
+>>
+>> [Methods](#methods)
 >
 > [Working with existing objects](#working-with-existing-objects)
 >
 >> [Loading an object](#loading-an-object)
 >>
->> [Properties](#properties)
+>> [Properties](#properties-1)
 >>
->> [Methods](#methods)
+>> [Methods](#methods-1)
 >>
 >> [Purging an object](#purging-an-object)
 >
 > [Working with datastreams](#working-with-datastreams)
 >
->> [Properties](#properties-1)
+>> [Properties](#properties-2)
 >>
->> [Methods](#methods-1)
+>> [Methods](#methods-2)
 >>
 >> [Iterating over all of an object's datastreams](#iterating-over-all-of-an-objects-datastreams)
 >>
@@ -44,9 +48,9 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >
 > [Accessing an object's relationships](#accessing-an-objects-relationships)
 >
->> [Properties](#properties-2)
+>> [Properties](#properties-3)
 >>
->> [Methods](#methods-2)
+>> [Methods](#methods-3)
 >>
 >> [Common predicate URIs](#common-predicate-uris)
 >>
@@ -66,7 +70,7 @@ This guide will highlight methods of working with Fedora and Fedora objects usin
 >
 > [Using the Resource Index](#using-the-resource-index)
 >
->> [Methods](#methods-3)
+>> [Methods](#methods-4)
 >>
 >> [Example of a simple SPARQL query](#example-of-a-simple-sparql-query)
 >>
@@ -147,6 +151,25 @@ From here, all Fedora repository functionality supported by Tuque is available t
 As of Islandora 7.x, there is a wrapper object, `IslandoraFedoraObject`, that handles some errors and fires some hooks in includes/tuque.inc. More error handling is available if one uses the wrapper functions in islandora.module.
 
 ***
+
+The Fedora Repository object has the following properties and defines the following methods:
+
+#### Properties
+
+Name|Type|Description
+----|----|-----------
+`ri`|`RepositoryQuery`|An object that provides a connection to the Fedora resource index; detailed below in the [RI documentation](#using-the-resource-index).
+`api`|`FedoraApi`|An object that provides an interface with the Fedora API-A and API-M; detailed below in the [Fedora API documentation](#using-the-fedora-a-and-m-apis).
+
+#### Methods
+
+Name|Description|Parameters|Return Value
+----|-----------|----------|------------
+`constructObject($id, $create_uuid)`|Constructs an abstract object (it is not ingested into Fedora)|<ul><li>`$id` - a `string` PID to give the object. If `NULL` is passed in, the next available identifier for the default namespace will be used. If a namespace is passed in, the next available identifier for that namespace will be used</li><li>`$create_uuid` - a `bool` representing whether, if an identifier needs to be created, a Fedora V4 UUID will be generated</li></ul>|A form of `NewFedoraObject`
+`ingestObject($object)`|Ingests a given object into Fedora|<ul><li>`$object` - the `NewFedoraObject` to ingest</li></ul>|A form of `FedoraObject`
+`getObject($id)`|Loads an object from Fedora as a form of `FedoraObject`|<ul><li>`$id` - the `string` PID of the object to load</li></ul>|A `FedoraObject` representing the given PID. Throws a `RepositoryException` if not found
+`purgeObject($id)`|Purges an object from Fedora and removes it from the cache|<ul><li>`$id` - the `string` PID of the object to purge</li></ul>|A `bool` representing whether the object existed and was deleted
+`getNextIdentifier($namespace, $create_uuid, $number_of_identifiers)`|Gets one or more unique PIDs from Fedora|<ul><li>`$namespace` - a `string` namespace to use when getting identifiers</li><li>`$create_uuid` - a `bool` representing whether to create Fedora V4 UUIDs</li><li>`$number_of_identifiers` - an `int` representing the number of identifiers this method should return; defaults to 1</li></ul>|A `string` PID, or an `array` of `string` PIDs
 
 # Working with existing objects
 
