@@ -34,6 +34,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 * iCampMO: 
 * Islandoracon:  
+* iCampEU 2017
  
 ## Round Table
 
