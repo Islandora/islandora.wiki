@@ -33,7 +33,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestone/13)
 * CLAW Calls:
   * [September 7](https://github.com/Islandora-CLAW/CLAW/wiki/September-7%2C-2016)
-  * [September 14]https://github.com/Islandora-CLAW/CLAW/wiki/September-14%2C-2016)
+  * [September 14](https://github.com/Islandora-CLAW/CLAW/wiki/September-14%2C-2016)
 * Cross community discussion
   * Fedora Tech meetings: Every Thursday, 11am EST. 
     * [September 8](https://wiki.duraspace.org/display/FF/2016-09-08+-+Fedora+Tech+Meeting) 
