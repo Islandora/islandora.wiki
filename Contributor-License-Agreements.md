@@ -60,3 +60,4 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Maastricht University                  |              | :+1:         |
 |                      | University of Oklahoma                 |              | :+1:         |
 |                      | University of Toronto Scarborough      |              | :+1:         |
+|                      | Michigan State University              |              | :+1:         |
