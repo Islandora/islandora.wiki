@@ -74,7 +74,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 Rosie, Danny Brian, Nick, David, Jordan, Melissa, Carell, Kirsta, Diego, WIll, Gavin, Mark J.
 
-* 7.x-1.8 release: Danny reports lots of progress, testing is moving forward. Deadline is Monday. No blockers yet. We have buffer time in case we get lots of red on the spreadsheet. Kudos to Don Richards (documentation) and Janice Banser (auditing). Delegation of these responsibilities is working well.
+## Regrets
+
+Kim, Mark B., Gabriela, Jean, Jen
+
+## Business arising from previous minutes
+
+None.
+
+## 7.x-1.8 release
+
+Danny reports lots of progress, testing is moving forward. Deadline is Monday. No blockers yet. We have buffer time in case we get lots of red on the spreadsheet. Kudos to Don Richards (documentation) and Janice Banser (auditing). Delegation of these responsibilities is working well.
 
 Excellent job Danny!
 
@@ -121,26 +131,28 @@ Excellent job Danny!
     * BagIt profiles are being implemented for MetaArchive and AP Trust
     * Phase 2 is [coming up]https://groups.google.com/d/msg/fedora-community/FEUmoVKX5BQ/38iHg4MwAQAJ)
 
-* Islandora Camps (Melissa)
-  * iCamp MO (Oct. 12-14): registration is current at 33, which is great.
-  * Islandoracon: Not much new to report. CFP is open, closes mid December. Proposing post-conference events are encouraged.
-  * iCampEU 2017: Group discussed location of this camp. Announcement coming soon.
+## Islandora Camps (Melissa)
 
-* Round table
-  * Melissa: NTR
-  * Danny: NTR
-  * Brian: NTR
-  * David: NTR
-  * Diego: NTR
-  * Donald: NTR
-  * Gavin: NTR
-  * Jordan: NTR
-  * Kirsta: NTR
-  * Mark J.: NTR
-  * Nick: NTR
-  * Rosie: Upgrading some sites to Drupal/Islandora 7.
+* iCamp MO (Oct. 12-14): registration is current at 33, which is great.
+* Islandoracon: Not much new to report. CFP is open, closes mid December. Proposing post-conference events are encouraged.
+* iCampEU 2017: Group discussed location of this camp. Announcement coming soon.
 
+## Round table
 
-* Next meeting is Oct. 14
-  * Chair: Mark Jordan
-  * Note taker: Gavin Morris
+* Melissa: NTR
+* Danny: NTR
+* Brian: NTR
+* David: NTR
+* Diego: NTR
+* Donald: NTR
+* Gavin: NTR
+* Jordan: NTR
+* Kirsta: NTR
+* Mark J.: NTR
+* Nick: NTR
+* Rosie: Upgrading some sites to Drupal/Islandora 7.
+
+## Next meeting: Oct. 14
+
+* Chair: Mark Jordan
+* Note taker: Gavin Morris
