@@ -97,7 +97,7 @@ Excellent job Danny!
 * IR IG (Donald): Donald was at last part of the meeting; notes are at https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2016-09-22.md. Highlights include use cases for CLAW; "generic" Scholar module.
 * Security IG (WIll): Haven't met since last Roadmap meeting.
 
-## CLAW update (Danny)
+## CLAW update (Danny and Nick)
 
 * September sprint wraps up today
   * "soft launch" of the MVP document - it's now public!
