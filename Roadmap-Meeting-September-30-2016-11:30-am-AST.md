@@ -62,7 +62,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Round Table
 
-## Next meeting: Sept 30
+## Next meeting: Oct. 14
 * Chair: Mark Jordan
 * Notes: Gavin Morris
 
