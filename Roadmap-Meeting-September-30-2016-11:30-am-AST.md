@@ -32,8 +32,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * September sprint:
   * [Sprint Milestone](https://github.com/Islandora-CLAW/CLAW/milestone/13)
-  * [MVP](https://docs.google.com/document/d/19Jn9o-QFM-maBNjLu-heRh95Gnw65kL4fzq_iO-
-BajI/edit#heading=h.80qsvbc0e2vu)
+  * [MVP](https://docs.google.com/document/d/19Jn9o-QFM-maBNjLu-heRh95Gnw65kL4fzq_iO-BajI/edit?usp=sharing)
   * Sprints moving forward
 * CLAW Calls:
   * [September 21](https://github.com/Islandora-CLAW/CLAW/wiki/September-21%2C-2016)
