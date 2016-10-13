@@ -14,20 +14,28 @@ Do you have a personal fork of the repo you want to change?
 
 ### Base your commits off of the most recent code.
 Start by checking out the master branch, 7.x
+
 `$ git checkout 7.x`
+
 Then update your git so that it has the latest 7.x commits. (note: you probably got a message "Your branch is up-to-date with 'origin/7.x'" when you did the above line. Do not trust it, unless you have done a git pull or git fetch very recently.)
+
 `$ git pull origin 7.x`
 
 ### Create an issue branch.
 Now that you're up to date, let's do all this issue work on an issue branch. This branch will start from wherever you are right now. Therefore, if you're already on an issue branch, DO NOT directly cut a new issue branch. Always start from HEAD (7.x or 7.x-1.releaseversion ) 
+
 `$ git checkout -b 7.x-ISLANDORA-9999` using your issue number there.
 
 ### Code, commit, and push to your fork.
 Now make your changes to code, and test them. When you're happy:
 Do this from the module folder, NOT from a sub-folder. pwd should return [...]/sites/all/modules/islandora_scholar. 
+
 `$ git diff` // see what you've changed. Keep it clean! 
+
 `$ git add .` // add all the files you've changed in the current folder and below.
+
 `$ git commit -m "ISLANDORA-9999 Add option to set derivative size." `
+
 `$ git push myname 7.x-ISLANDORA-9999` // this is important! Do not push directly to the Islandora github; push to your own.
 
 ### Create a pull request
@@ -35,8 +43,8 @@ In your browser, go to github. If you are on the repo you just changed, you'll s
 
 If it's been a while and that notification isn't there, click "pull requests" and "new pull request". You may also need to click "compare across forks". 
 
-Base fork: islandora
-Head fork: your repo.
+* Base fork: islandora
+* Head fork: your repo.
 
 If you don't see a checkmark and "Able to merge" then you should go back and make sure you based your branch off of the correct branch (origin/7.x)
 
@@ -50,7 +58,8 @@ Now for the release branch! If you're in the release cycle AND your PR is solvin
 Go back to your code. 
 
 `$ git checkout origin 7.x-1.8` 
-`Branch 7.x-1.8 set up to track remote branch 7.x-1.8 from origin.`
+
+You should see `Branch 7.x-1.8 set up to track remote branch 7.x-1.8 from origin.` 
 
 Create your release issue branch.
 `$ git checkout -b 7.x-1.8-ISLANDORA-9999`
