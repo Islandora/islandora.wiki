@@ -30,6 +30,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## CLAW
 
+* Preparing for next development iteration (focusing on Drupal UI)
+* Fedora 4
+* API-X
+
+
 ## Islandora Camps
  
 * iCampMO: 
