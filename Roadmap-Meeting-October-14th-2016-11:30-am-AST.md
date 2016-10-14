@@ -60,16 +60,16 @@ Rosie Le Faive, Jordan Fields, Melissa Anez, Kim Pham, Nick Ruest
 ## Business arising from previous minutes
 None.
 
-## 7.x-1.8 release
+## 7.x-1.8 release (Danny Lamb)
 * Documentation cleanup being handled by Donald Richards
 * At the moment only 3-4 of blockers left in JIRA
  * 2 are Documentation related
  * 1 is a bug found by Mark Jordan
- * Yet there 2 weeks left with 3 tickets (so in good shape for progress)
+ * 2 weeks left with 3 tickets (in good shape for progress)
 
 ## Interest Group updates
 
-* Documentation (Melissa): No updates (at Islandora Camp currently)
+* Documentation (Melissa): No updates (_at Islandora Camp currently_)
 * DevOps (Gavin): Last meeting on Wednesday, Oct 12 was cancelled. Meeting again in November.
 * Metadata IG: No updates
 * IR IG (Donald): Have not met since last Roadmap Committee Call
@@ -96,7 +96,6 @@ None.
     * [October 6](https://wiki.duraspace.org/display/FF/2016-10-06+-+Fedora+Tech+Meeting)
     * [October 13](https://wiki.duraspace.org/display/FF/2016-10-13+-+Fedora+Tech+Meeting)  
 
-
 * API-X
  * There will be a demo within next few weeks
  * Still need help in these areas:
@@ -107,7 +106,7 @@ None.
 * [October 13](https://wiki.duraspace.org/display/FF/2016-10-13+Fedora+API+Extensions+Meeting)
 
 * PCDM
-   * Nov 3rd call is upcoming: https://github.com/duraspace/pcdm/wiki/November-3%2C-2016
+   * [November 3](https://github.com/duraspace/pcdm/wiki/November-3%2C-2016) call (_is upcoming_) 
 
 # Islandora Camps
 * iCampMO: Melissa A. currently at this camp
@@ -115,9 +114,9 @@ None.
 # Round Table
 * Donald Moses:
   * Still migrating content from legacy Drupal 6 to 7s. Interesting process
-  * Method to migrate: Pulled all Fedora content as is. Using workflows, moving custom datastreams' names and IDS and other workflow bits.
-  * Re-OCRing objects (but not with ABBYY OCR / Tesseract). Scripts executed. Page models are conforming.
-  * Some content has TEI which will be stored but not to be indexed. Using workflow engine based on "Daverna".
+  * Method to migrate: Pulled all Fedora content as is. Using workflows,moving custom datastream names, IDS and other workflow "bits".
+  * Re-OCRing objects (but not with ABBYY OCR / Tesseract?). Scripts executed. Page models are conforming.
+  * Some content has TEI which will be stored but not to be indexed. Using workflow engine based on "Daverna"[sic].
 * Brian Harrington:
   * Have new developer starting shortly. Will be able to make more contributions soon on Islandora.
 * David Wilcox:
