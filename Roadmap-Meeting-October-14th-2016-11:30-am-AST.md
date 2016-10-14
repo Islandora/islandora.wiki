@@ -116,7 +116,7 @@ None.
   * Still migrating content from legacy Drupal 6 to 7s. Interesting process
   * Method to migrate: Pulled all Fedora content as is. Using workflows,moving custom datastream names, IDS and other workflow "bits".
   * Re-OCRing objects (but not with ABBYY OCR / Tesseract?). Scripts executed. Page models are conforming.
-  * Some content has TEI which will be stored but not to be indexed. Using workflow engine based on "Daverna"[sic].
+  * Some content has TEI which will be stored but not to be indexed. Using workflow engine based on [Taverna](http://www.taverna.org.uk/).
 * Brian Harrington:
   * Have new developer starting shortly. Will be able to make more contributions soon on Islandora.
 * David Wilcox:
