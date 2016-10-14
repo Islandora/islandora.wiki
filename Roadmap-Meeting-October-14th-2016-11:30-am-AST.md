@@ -64,7 +64,7 @@ None.
 * Documentation cleanup being handled by Donald Richards
 * At the moment only 3-4 of blockers left in JIRA
  * 2 are Documentation related
- * 1 is a bug found by Mark Jordan
+ * 1 is a bug assigned to Mark Jordan
  * 2 weeks left with 3 tickets (in good shape for progress)
 
 ## Interest Group updates
@@ -135,16 +135,16 @@ None.
   * We've hired a new sys administrator with experience in building backends for major dating sites.  
   * Additionally have two new devs (including Marcus Barnes)
   * Thanks Mark Jordan for great advice and help, we now have compound ingest working on pipeline now!
-  * Next steps are to use CRED to replace MODS streams afterwards. Hoping to get Oral Histories ready for next release of 7.x. Want to create another utility module for annotation in Fedora 3 repos and would like to connect with others who are interested.
+  * Next steps are to use Datastream CRUD to replace MODS streams afterwards. Hoping to get Oral Histories ready for next release of 7.x. Want to create another utility module for annotation in Fedora 3 repos and would like to connect with others who are interested.
 * Will Panting: NTR
 * Danny Lamb: (reported on CLAW above)
 * Mark Jordan:
-  * Testing the largest number of objects possible with checksum cron job / batch script.
+  * Testing the largest number of objects possible with the 'drush script' option linux cron job. Small writeup at https://github.com/mjordan/miscellaneous_islandora_docs/blob/master/calculating_checksum_checker_jobs.md.
   * So far checking 5K objects takes about 5 mins etc.
   * The goal is to check the whole cycle about 300K objects.
-  * Site builder Janice is using a carousel (a view)to cycle through every object
+  * Site builder Janice Banser (@librarychik) is using a https://www.drupal.org/project/owlcarousel] and a view to cycle through every object
   * It is node that can turn on for any collection that wants it without having to do custom view stuff
-  * [Project URL](http://digital.lib.sfu.ca/clan-collection) 70s terminology as SFU teams are called "clans."
+  * [Sample URL](http://digital.lib.sfu.ca/clan-collection) 70s terminology as SFU teams are called "clans."
   * Will figure out how to roll out programmatically shortly
 
 #	Next meeting: October 28
