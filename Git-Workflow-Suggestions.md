@@ -57,9 +57,9 @@ Now for the release branch! If you're in the release cycle AND your PR is solvin
 
 Go back to your code. 
 
-`$ git checkout origin 7.x-1.8` 
+`$ git checkout 7.x-1.8` 
 
-You should see `Branch 7.x-1.8 set up to track remote branch 7.x-1.8 from origin.` 
+You should see `Branch 7.x-1.8 set up to track remote branch 7.x-1.8 from origin.` If, instead, you see `error: pathspec '7.x-1.8' did not match any file(s) known to git.` then do  `$ git fetch origin` and try again.
 
 Create your release issue branch.
 `$ git checkout -b 7.x-1.8-ISLANDORA-9999`
