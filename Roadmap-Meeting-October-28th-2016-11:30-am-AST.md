@@ -55,7 +55,7 @@ http://islandora.ca/camps/con2017/workshopsurvey
 * iCampEU 2017: Delft clear favourite, reached out to three, Cypress interested in 2018, same for Limerick. With Delft find dates not to conflict with OR and Islandora CON. 2017 European Camp dates will be June 15th-20th.
  
 ## Round Table
-Brian Har* rington - John Green full time developer has started, this might be Brian's last call and John Green will take over seat at roadmap committee
+* Brian Harrington - John Green full time developer has started, this might be Brian's last call and John Green will take over seat at roadmap committee
 * Don - looking into ontologies CLAW context. open access week, relaunch yesterday of IR, open data night
 * Rosie - mid migration
 * David - fedora camp nyc end of next month still some seats left. agenda finalized
