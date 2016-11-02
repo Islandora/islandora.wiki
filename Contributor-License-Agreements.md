@@ -25,7 +25,8 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Worthington Libraries                  |              | :+1:         |
 | Sara Allain          | Artefactual                            | :+1:         | :-1:         |
 | Rashmi Amlani        | Quotient-Inc                           | :+1:         | :-1:         |
-| Melissa Anez         | Islandora Foundation                   | :+1:         | :-1:         |
+| Melissa Anez         | Islandora Foundation                   | :+1:         | :+1:         |
+| Jeffery Antoniuk     | CWRC                                   | :+1:         | :-1:         |
 | Nigel Banks          |                                        | :+1:         | :-1:         |
 | Janice Banser        | Simon Fraser University                | :+1:         | :+1:         |
 | Marcus Barnes        | University of Toronto Scarborough      | :+1:         | :+1:         |
