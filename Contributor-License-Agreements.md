@@ -39,6 +39,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Josh d'Entremont     | Acadia University                      | :+1:         | :-1:         |
 | Jordan Dukart        | discoverygarden inc.                   | :+1:         | :+1:         |
 | Ed Fugikawa          | University of Wyoming                  | :+1:         | :+1:         |
+| Jonathan Green       | LYRASIS                                | :+1:         | :+1:         |
 | Nelson Hart          | discoverygarden inc.                   | :+1:         | :+1:         |
 | Jonathan Hunt        |                                        | :+1:         | :-1:         |
 | Mark Jordan          | Simon Fraser University                | :+1:         | :+1:         |
