@@ -3,6 +3,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Committer/Contributor| Institution                            | iCLA on file | cCLA on file |
 |----------------------|----------------------------------------|--------------|--------------|
 |                      | Barnard College                        |              | :+1:         |
+|                      | Canadian Writing Research Collaboratory|              | :+1:         |
 |                      | Common Media                           |              | :+1:         |
 |                      | discoverygarden inc.                   |              | :+1:         |
 |                      | Louisiana State University             |              | :+1:         |
@@ -26,7 +27,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Sara Allain          | Artefactual                            | :+1:         | :-1:         |
 | Rashmi Amlani        | Quotient-Inc                           | :+1:         | :-1:         |
 | Melissa Anez         | Islandora Foundation                   | :+1:         | :+1:         |
-| Jeffery Antoniuk     | CWRC                                   | :+1:         | :-1:         |
+| Jeffery Antoniuk     | CWRC                                   | :+1:         | :+1:         |
 | Nigel Banks          |                                        | :+1:         | :-1:         |
 | Janice Banser        | Simon Fraser University                | :+1:         | :+1:         |
 | Marcus Barnes        | University of Toronto Scarborough      | :+1:         | :+1:         |
