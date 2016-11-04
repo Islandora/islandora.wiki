@@ -25,7 +25,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-October-14-2016-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-October-14th-2016-11:30-am-AST) 
 
 * 7.x-1.8 Release: will be out this coming Monday Oct 31st
   
