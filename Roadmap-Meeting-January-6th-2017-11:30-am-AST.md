@@ -29,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora Camps
  
 * Islandoracon
-   * Roadmap: please encourage your teams ot send in proposals!
+   * Roadmap: please encourage your teams to send in proposals!
 
 ## Round Table
 
