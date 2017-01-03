@@ -583,7 +583,7 @@ Usage:
 function my_module_islandora_xml_form_builder_form_associations() {
   return array(
     // By convention, the unique name should start with your module's name.
-    'my_module_unique_assoication_name' => array(
+    'my_module_unique_association_name' => array(
       'content_model' => 'content_model:pid',
       'form_name' => 'Form Name', // This is defined above using the islandora_xml_form_builder_forms hook.
       'dsid' => 'DSID',
