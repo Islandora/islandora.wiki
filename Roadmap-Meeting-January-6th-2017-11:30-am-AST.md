@@ -72,7 +72,7 @@ Jean Phillips had questions about the CNI presentation:
 * Presentation to raise awareness about Islandora, and the big picture and long-term goals.  
 
 Jon Green:
-* Proposed to review open PRs on Github during committers calls
+* Mentioned reviewing open PRs on Github during committers calls, which has been placed on agendas going forward.
 
 Melissa:
 * Two new Islandora Foundation members are coming up, details to be released once everything is official.
