@@ -29,7 +29,7 @@ Nick Ruest
 David Wilcox
 
 	
-* Apologies: 
+* Apologies: Kirsta Stapelfeldt
 
 
 # Agenda
