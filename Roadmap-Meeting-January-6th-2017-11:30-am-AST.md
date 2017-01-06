@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending: Jordan Fields, Danny Lamb, Melissa Anez, Will Panting, Rosie Lefaive, Jean Phillips, Gavin Morris, Nick Ruest, Kirsta Stapelfeldt, Jon Green, Diego Pino
 	
-* Apologies: Kim Pham, Mark Bagget
+* Apologies: Kim Pham, Mark Baggett
 
 
 # Agenda
