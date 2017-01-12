@@ -16,6 +16,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business  
 
 * When to unpin the [security notice](https://groups.google.com/d/msg/islandora/tBmPJeGKfD8/6h4VxlXQLwAJ)?
+* New LSAP modules:
+   * Islandora Badges
+      * [Post](https://groups.google.com/d/msg/islandora/mJMkDZlHGRI/fInDAggdAQAJ)
+      * [GitHub](https://github.com/bondjimbond/islandora_badges)
+   * Islandora Social Metatags
+      * [Post](https://groups.google.com/d/msg/islandora/oqivqI4f5Zs/K5lsxAcdAQAJ)
+      * [GitHub](https://github.com/bondjimbond/islandora_social_metatags)
 
 ## Interest Group Updates
 
