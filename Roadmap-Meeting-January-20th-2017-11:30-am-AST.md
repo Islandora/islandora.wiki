@@ -23,6 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    * Islandora Social Metatags
       * [Post](https://groups.google.com/d/msg/islandora/oqivqI4f5Zs/K5lsxAcdAQAJ)
       * [GitHub](https://github.com/bondjimbond/islandora_social_metatags)
+* Islandora 7.x-1.9 release
 
 ## Interest Group Updates
 
