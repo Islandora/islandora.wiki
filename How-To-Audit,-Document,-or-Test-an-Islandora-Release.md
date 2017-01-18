@@ -2,7 +2,7 @@ In order to contribute code - even a single word in a README file - to Islandora
 
 ## Timeline
 ### TL;DR
-Islandora Code Freeze -> Auditing -> Release Candidate and VM -> Testing -> Bug Fixes -> More Testing -> Release!
+Auditing -> Islandora Code Freeze -> Release Candidate and VM -> Testing -> Bug Fixes -> More Testing -> Release!
 
 Documentation: Throughout the release cycle.
 
@@ -13,8 +13,8 @@ Documentation: Throughout the release cycle.
  
 #### 2 months before release
 * Release team sign-up closes
-* Code freeze (only bug fixes allowed on the release branch from now on)
 * Auditing
+* Code freeze (only bug fixes allowed on the release branch from now on)
  
 #### 4-6 weeks before release
 * Release candidate created; virtual machine available for download
