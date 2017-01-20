@@ -65,5 +65,6 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Kirsta Stapelfeldt   | University of Toronto Scarborough      | :+1:         | :+1:         |
 | Frits van Latum      | TU Delft Library                       | :+1:         | :-1:         |
 | Andy Wagner          | University of Toronto                  | :+1:         | :-1:         |
+| Brandon Weigel       | BCELN                                  | :+1:         | :-1:         |
 | Jared Whiklo         | University of Manitoba                 | :+1:         | :+1:         |
 | John Yobb            | University of Saskatchewan             | :+1:         | :-1:         |
