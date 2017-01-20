@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* Bryan Brown stepping in for Jean Phillips
 * When to unpin the [security notice](https://groups.google.com/d/msg/islandora/tBmPJeGKfD8/6h4VxlXQLwAJ)?
 * New LSAP modules:
    * Islandora Badges
