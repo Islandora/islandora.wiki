@@ -107,7 +107,7 @@ Brian
 * Solution pack for Genetic Editions in the works, to be done by the end of March. Maybe [note-taker's note: hopefully!] will be discussed at Islandora Con
 
 Carell
-* Adding content - about 100,000 pages of the Winnipeg Tribune to be ingested! 400 Oral histories are already ingested.
+* Adding content - about 100,000 pages of the Winnipeg Tribune to be ingested! 400 local histories are already ingested.
 
 David:
 * A Fedora Camp in the UK is being planned, hopefully for April. A stateside event will be planned for later this year. Keep an eye out for announcements! 
