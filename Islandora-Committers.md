@@ -45,7 +45,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Donald Moses     | University of Prince Edward Island |
 | William Panting  | discoverygarden inc.               |
 | Matthew Perry    |                                    |
-| Diego Pino       | REUNA                              |
+| Diego Pino       | Metro.org                          |
 | Paul Pound       | University of Prince Edward Island |
 | Don Richards     | University of Tennessee Knoxville  |
 | Nick Ruest       | York University                    |
