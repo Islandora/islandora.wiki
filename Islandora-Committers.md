@@ -36,6 +36,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Bryan Brown      | Florida State University           |
 | Morgan Dawe      | discoverygarden inc.               |
 | Jordan Dukart    | discoverygarden inc.               |
+| Jonathan Green   | LYRASIS                            |
 | Nelson Hart      | discoverygarden inc.               |
 | Mark Jordan      | Simon Fraser University            |
 | Danny Lamb       | Islandora Foundation               |
