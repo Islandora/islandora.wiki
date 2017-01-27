@@ -22,7 +22,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
       * [GitHub](https://github.com/bondjimbond/islandora_social_metatags)
 
 ## New Business  
-
+ * New LSAP modules:
+    * Query Registry Module
+      * [Post](https://groups.google.com/d/msg/islandora/FI6dQ1rReVQ/YhNW-B3uBQAJ)
+      * [GitHub](https://github.com/discoverygarden/query_registry)
 
 ## Interest Group Updates
 
