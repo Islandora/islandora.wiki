@@ -26,6 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Query Registry Module
       * [Post](https://groups.google.com/d/msg/islandora/FI6dQ1rReVQ/YhNW-B3uBQAJ)
       * [GitHub](https://github.com/discoverygarden/query_registry)
+ * IF funding
 
 ## Interest Group Updates
 
@@ -44,6 +45,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting: Feb 17rd
+## Next meeting: Feb 17th
 * Chair: Mark Baggett
 * Notes: Don Moses
