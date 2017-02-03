@@ -137,7 +137,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 	* Last Day 
 		* Longer workshops
 		* Interest Group Meetings
-	* Heated Debate about [Logos](https://docs.google.com/document/d/1CpHQnryreLeq1G-oyH3utIKeIrFYtTI3vfMIiqlb8lg/edit)
+	* Heated Debate about logos
 	* Registration picking up
 	* Hackfest numbers our low right now
 		* Hackfest / Doc style format
