@@ -20,6 +20,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business  
 
 * LSAP revision
+* OAI-ORE support in Islandora
 
 ## Interest Group Updates
 
