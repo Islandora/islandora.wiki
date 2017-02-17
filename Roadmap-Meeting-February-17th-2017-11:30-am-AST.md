@@ -21,6 +21,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Regrets
     * Kirsta Stapelfeldt
     * Jennifer Eustis
+    * Kim Pham
 
 
 # Agenda
