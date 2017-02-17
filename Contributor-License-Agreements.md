@@ -35,6 +35,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Bryan Brown          | Florida State University               | :+1:         | :-1:         |
 | Paul Church          | Ryerson University                     | :+1:         | :-1:         |
 | Aaron Coburn         | Amherst College                        | :+1:         | :-1:         |
+| Ben Companjen        | Leiden University                      | :+1:         | :-1:         |     
 | Logan Cox            | University of Oklahoma                 | :+1:         | :-1:         |
 | nina de jesus        | York University                        | :+1:         | :-1:         |
 | Josh d'Entremont     | Acadia University                      | :+1:         | :-1:         |
