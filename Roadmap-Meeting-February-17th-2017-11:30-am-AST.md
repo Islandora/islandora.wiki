@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Carell Jackimiek
     * David Wilcox
     * Diego Pino Navarro
+    * Jordan Fields    
     * Gavin Morris
     * Gabriela M
     * Jonathan Green
@@ -20,7 +21,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Regrets
     * Kirsta Stapelfeldt
     * Jennifer Eustis
-    * Jordan Fields
 
 
 # Agenda
