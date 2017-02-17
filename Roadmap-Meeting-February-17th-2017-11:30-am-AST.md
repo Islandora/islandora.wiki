@@ -1,12 +1,13 @@
 * Chair: Mark Baggett
-* Notes: Don Moses
+* Notes: Rosie Le Faive
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 
 * Attending:
+    * Mark Baggett (chair)
     * Melissa Anez
-    * Bryan Brown (Chair)
+    * Bryan Brown
     * Carell Jackimiek
     * David Wilcox
     * Diego Pino Navarro
