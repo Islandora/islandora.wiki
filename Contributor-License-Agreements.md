@@ -40,7 +40,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Dwayne Collins       |Trent University                        | :+1:         | :-1:         |
 | Ben Companjen        | Leiden University                      | :+1:         | :-1:         |     
 | Logan Cox            | University of Oklahoma                 | :+1:         | :-1:         |
-| nina de jesus        | York University                        | :+1:         | :-1:         |
+| nina de jesus        | York University                        | :+1:         | :+1:         |
 | Josh d'Entremont     | Acadia University                      | :+1:         | :-1:         |
 | Jordan Dukart        | discoverygarden inc.                   | :+1:         | :+1:         |
 | Ed Fugikawa          | University of Wyoming                  | :+1:         | :+1:         |
@@ -64,7 +64,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Phil Redmon          | University of Missouri                 | :+1:         | :-1:         |
 | Jonathan Roby        | University of Manitoba                 | :+1:         | :+1:         |
 | Ben Rosner           | Barnard College                        | :+1:         | :+1:         |
-| Nick Ruest           | York University                        | :+1:         | :-1:         |
+| Nick Ruest           | York University                        | :+1:         | :+1:         |
 | Adam Soroka          | University of Virginia                 | :+1:         | :-1:         |
 | Kirsta Stapelfeldt   | University of Toronto Scarborough      | :+1:         | :+1:         |
 | Frits van Latum      | TU Delft Library                       | :+1:         | :-1:         |
