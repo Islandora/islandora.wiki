@@ -24,6 +24,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of Tennessee                |              | :+1:         |
 |                      | University of Toronto Scarborough      |              | :+1:         |
 |                      | University of Wyoming                  |              | :+1:         |
+|                      | York University                        |              | :+1:         |
 |                      | Worthington Libraries                  |              | :+1:         |
 | Sara Allain          | Artefactual                            | :+1:         | :-1:         |
 | Rashmi Amlani        | Quotient-Inc                           | :+1:         | :-1:         |
