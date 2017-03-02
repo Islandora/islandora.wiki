@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora 7.x-1.9 release
 * LSAP: Islandora badges
    * results
+* LSAP Review
+   * [community feedback](https://docs.google.com/document/d/16_-Yk3O-gmo93ppiRmoLltkkr4fSUp1IC72hzJz6lm8/edit)
 
 ## New Business  
 
