@@ -88,7 +88,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Carell: saw a IIIF framework session at a conference recently. Is happy to see this will be a part of CLAW.
    * Nick: can't speak to the specifics yet because it's too early in development, but this will be in CLAW. It will open up many viewers as possibilities for CLAW.
 * David: Highlights the [API-X Spec](http://fcrepo.github.io/fcrepo-specification/) again. Looking to do a code sprint around this for test compatibility kits. Organizing another camp, probably in Texas in the fall.
-* DPLA applications has been approved. Also, Marmot Library Network is upgrading to a Partner in the Islandora Foundation.
+* Jordan: DPLA applications has been approved. Also, Marmot Library Network is upgrading to a Partner in the Islandora Foundation.
 * Melissa: upcoming Islandora sessions at CNI, APLA, and OR2017
 * Nick: Heading off on sabbatical this summer. Will likely be replaced by a colleague on Roadmap. Working locally to bring up more York developers to work on CLAW and 7.x, with training days and Islandoracon. York has also signed a cCLA for the Islandora Foundation.
 * Will: dgi has a [pull request](https://github.com/fcrepo3/gsearch/pull/4) to fix up fcrepo3 to help upgrading tomcat.
