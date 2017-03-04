@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Rosie LeFaive, Melissa Anez, Mark Jordan, Nick Ruest, Danny Lamb, Gavin Morris, Jordan Fields, Jonathan Green, David Wilcox, Will Panting, Bryan Brown, Carell Jackimiek, Mark Baggett
+* Attending: Rosie LeFaive, Melissa Anez, Nick Ruest, Danny Lamb, Gavin Morris, Jordan Fields, Jonathan Green, David Wilcox, Will Panting, Bryan Brown, Carell Jackimiek, Mark Baggett
 
 # Agenda
 
