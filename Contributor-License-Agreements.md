@@ -12,6 +12,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Marmot Library Network                 |              | :+1:         |
 |                      | METRO.org                              |              | :+1:         |
 |                      | Michigan State University              |              | :+1:         |
+|                      | New York Academy of Medicine           |              | :+1:         |
 |                      | Simon Fraser University                |              | :+1:         |
 |                      | UPEI                                   |              | :+1:         |
 |                      | University of Manitoba                 |              | :+1:         |
