@@ -13,28 +13,28 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora 7.x-1.9 release
   * Made some minor changes to release VM
   * Had a release call yesterday
-   * Many new JIRA tickets and pull requests
+    * Many new JIRA tickets and pull requests
   * Allowing 2 weeks to test before RC2
   * April 28 final release
 * LSAP Review
   * Approved by Board of Directors
   * Updated on islandora.ca
   * Committers working on how things will work in Islandora Labs
-   * Want to maintain standards but encourage more participation
+    * Want to maintain standards but encourage more participation
 * Travis users for Islandora
   * We are using a free version of this service so we have limits
   * On big merges this causes problems
   * Travis is currently associated with multiple users - should just be one Islandora user
-   * Nick: this won't work. Problems were the result of a perfect storm around code freeze time
+    * Nick: this won't work. Problems were the result of a perfect storm around code freeze time
   * Editing many files (e.g. licenses) on the day of the code freeze will cause problems
   * Some merges may need to wait a few days when we have a code freeze or Travis will break
   * We can cancel builds if there are problems
   * As we approach a release we should talk to the community about how best to mitigate these issues
-   * This will be added to the agenda for the next committers call
+    * This will be added to the agenda for the next committers call
 * Update on LAC theses harvesting
   * Moving (slowly) toward a community specification
   * University of Alberta is the largest Hydra site in Canada and they are scrambling to try to fulfill the requirements
-   * Mark Jordan is coordinating with them
+    * Mark Jordan is coordinating with them
 
 ## New Business  
 
@@ -43,14 +43,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Nick concerned with code of conduct
   * Need to establish owners
   * Why is Slack better than our current options?
-   * Skype versions are a problem to keep up with
-   * Slack is convenient
+    * Skype versions are a problem to keep up with
+    * Slack is convenient
   * Need a public archive
-   * We are currently archiving everything with IRC
-   * Slackarchive is an option: http://slackarchive.io
+    * We are currently archiving everything with IRC
+    * Slackarchive is an option: http://slackarchive.io
   * Free Conference Call line is currently available: https://www.freeconferencecallhd.com/
-   * Has been reliable
-   * Includes international numbers
+    * Has been reliable
+    * Includes international numbers
   * Melissa will survey the community to see if there is interest in Slack
   * This group will continue using Skype for now as it is a closed group and we make use of the Skype chat functionality
 
@@ -72,9 +72,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Slowing pushing forward
 * Getting contributions from UTSC
 * Jonathan did some great work with web tokens
-  * Authentication can now be done with tokens instead of the Drupal filter
+   * Authentication can now be done with tokens instead of the Drupal filter
 * Lots of maintenance on the CLAW GitHub org
-  * Cleaned up the repos
+   * Cleaned up the repos
 * Updating docs
   * Adding pull request templates
 * Please contribute to the Fedora API specification: http://fedora.info/spec/
@@ -106,9 +106,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Working on the release
   * Trying to answer questions on the mailing list
   * Finishing testing for CLAW at METRO
-   * Moving data between Fedora 3 and 4
+    * Moving data between Fedora 3 and 4
   * Testing S3 backend for large binaries
-   * Using caching and S3 event system
+    * Using caching and S3 event system
   * Also testing Solr 6 with Islandora 7.x
 * Donald
   * No updates
@@ -123,17 +123,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Nothing to report
 * Mark
   * Experimenting with integrating Islandora into existing workflows
-   * Automated ingests (put stuff in a watched folder, gets transformed by MIK and pushed into Islandora)
-   * Extracting disk images for preservation but not access. Putting into Islandora with restrictions and fewer derivatives (since they are not needed for access)
+    * Automated ingests (put stuff in a watched folder, gets transformed by MIK and pushed into Islandora)
+    * Extracting disk images for preservation but not access. Putting into Islandora with restrictions and fewer derivatives (since they are not needed for access)
 * Nick
   * Anna St. Onge with replace Nick on the roadmap calls when he leaves for sabbatical in June
   * An Apache Struts vulnerability was identified for Fedora 4
   * Patch release will be out shortly
 * Rosie
   * Working on exporting from Islandora
-   * UPEI had a big push to put everything into Fedora repos
-   * Lots of things to identify - students working on projects have moved on
-   * Need to have timeframes for how long things will be kept
+    * UPEI had a big push to put everything into Fedora repos
+    * Lots of things to identify - students working on projects have moved on
+    * Need to have timeframes for how long things will be kept
   * Transforming VRACore into MODS
   * Pydio sync tool has been updated to support Pydio 7
   * Working on getting things harvested by LAC
