@@ -13,6 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora 7.x-1.9 release
 * LSAP Review
 * Travis users for Islandora
+* Update on LAC theses harvesting
 
 ## New Business  
 
