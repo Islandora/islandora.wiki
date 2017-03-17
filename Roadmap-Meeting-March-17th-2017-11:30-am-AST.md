@@ -23,7 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **Documentation IG** (Melissa)
 * **Dev Ops** (Gavin)
-* **Metadata IG** (Jennifer)
+* **Metadata IG** (Jennifer): The MIG met on March 13, 2017. The [notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2017_03_13.md) are now online. Paul van Schayck presented and showed a demo of his module [Ontology Autocomplete](https://github.com/MaastrichtUniversity/islandora_ontology_autocomplete). For the next meeting, we'll be working through issues from the Authorities and Tools subgroups.
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
    
