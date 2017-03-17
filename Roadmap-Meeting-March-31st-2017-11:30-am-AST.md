@@ -37,4 +37,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting: April 14th? May be a holiday for most.
 * Chair: Nick Ruest
-* Notes: 
+* Notes: Gabriela Mircea
