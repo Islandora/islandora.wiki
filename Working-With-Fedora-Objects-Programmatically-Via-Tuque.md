@@ -91,8 +91,8 @@ Variable|PHP Class|Description
 
 #### Connecting to Fedora
 
-Tuque or Islandora|Islandora Only (via module)
-------------------|--------------|--------------
+Tuque or Islandora|Islandora Only (via module) |
+------------------|--------------|
 `$connection = new RepositoryConnection($fedora_url, $username, $password)`|`$connection = islandora_get_tuque_connection($user)`
 
 ***
