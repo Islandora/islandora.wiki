@@ -11,6 +11,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-March-31st-2017-11:30-am-AST) 
 * Islandora 7.x-1.9 release
+* Islandora Slack
+   * poll & community discussion
+
 
 ## New Business  
 
