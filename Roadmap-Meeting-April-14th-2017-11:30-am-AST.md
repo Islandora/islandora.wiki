@@ -17,7 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
-* [Old wiki documentation](https://wiki.duraspace.org/display/ISLANDORA/Start) - how far back should we maintain?
+* [Old wiki documentation](https://wiki.duraspace.org/display/ISLANDORA/Start) - how far back should we maintain? Balance between helping those who haven't upgraded _versus_ confusing people who stumble on the wrong versions.
 
 ## Interest Group Updates
 
