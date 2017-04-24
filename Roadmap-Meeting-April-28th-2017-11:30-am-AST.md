@@ -19,6 +19,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Old wiki documentation](https://wiki.duraspace.org/display/ISLANDORA/Start) - how far back should we maintain? Balance between helping those who haven't upgraded _versus_ confusing people who stumble on the wrong versions. Each new version requires that the navigation bar in *all* old versions be updated manually.
 * [Proposed Islandora Labs Workflow](https://docs.google.com/document/d/1wdt2JA8_Y-iLDeet3R7PfHvxFBF5Dh9QOgt1nw-TaSA)
+* [Ubuntu Precise 12.04 LTS End of Life](https://blog.travis-ci.com/2017-04-17-precise-EOL)
 
 ## Interest Group Updates
 
