@@ -31,6 +31,8 @@
 
 ## Workflow Merging:
 
+For automatic linking between JIRA tickets and Github pull requests, branch names and commit messages should follow [Islandora's Git Guidelines and Best Practices](https://github.com/Islandora/islandora/wiki/Git-Guidelines-and-Best-Practices)
+
 ### General Guidelines:
 * Identify if a JIRA ticket is needed:
    * Minor grammar / php warning: no ticket required
