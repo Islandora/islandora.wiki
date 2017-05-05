@@ -1,3 +1,8 @@
+This page is out of date and needs to be updated to include pull request templates and required reviews.
+
+***
+
+
 In general we should follow the [[Git guidelines|https://wiki.duraspace.org/display/FCREPO/Git+Guidelines+and+Best+Practices#GitGuidelinesandBestPractices-CommitMessages]] for the fcrepo project since they are sensible.  They go into a lot of detail about line endings which we don't need to worry about as much at the moment. Specifically we should try and do the following, however:
 
 # Commit Messages
