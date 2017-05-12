@@ -56,3 +56,5 @@ On his sabbatical, Nick will be working with several grants and projects relatin
 ## Next meeting: May 26
 * Chair: Kirsta Stapelfeldt
 * Notes: Jennifer Eustis
+
+Nick will initiate the call next week. 
