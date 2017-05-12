@@ -12,19 +12,20 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-April-28th-2017-11:30-am-AST) - no issues raised
 * [Proposed Islandora Labs Workflow](https://docs.google.com/document/d/1wdt2JA8_Y-iLDeet3R7PfHvxFBF5Dh9QOgt1nw-TaSA)
    * Results: Vote has passed. New Islandora Labs workflow should be in place soon, and will open things up quickly. Danny to draft an announcement. There will be delayed timeline so that folks in Labs can adapt to new workflow. 
-* LAC's OAI-PMH requirements (Mark Jordan) - Contact has been made with LAC. ETDMS OAI is required and they require ORE document. Mark sent example on list a couple of weeks ago. Looks straight-forward. Looking for confirmation from tech team, and then development can be started as soon as we hear final confirmation of what is required. A simple task that we can hopefully band together and complete by end summer. 
+* [LAC's OAI-PMH requirements](https://groups.google.com/forum/#!topic/islandora/rd-GxFn_oKA) - Mark Jordan - Contact has been made with LAC. ETDMS OAI is required and they require ORE document. Mark sent example on list a couple of weeks ago. Looks straight-forward. Looking for confirmation from tech team, and then development can be started as soon as we hear final confirmation of what is required. A simple task that we can hopefully band together and complete by end summer. 
 * CoC for Islandoracon - Melissa circulated new form and description for CoC procedure at IslandoraCon. There have been no objections raised and we will use process for IslandoraCon. There is a new anonymous reporting form. Recognition that this stands outside of the current CoC, but that it is common practice among conferences. 
 
-## New Business  
-
+## New Business 
+ 
+No new business.
 
 ## Interest Group Updates
 
-* **Documentation IG** (Melissa)
- * **Dev Ops** (Gavin)
-* **Metadata IG** (Jennifer)
-* **IR interest group** (Bryan)
-* **Security Interest Group** (Rosie)
+* **Documentation IG** (Melissa) - has not met. 
+ * **Dev Ops** (Gavin) - Met and is excited for IslandoraCon
+* **Metadata IG** (Jennifer) - not here.  
+* **IR interest group** (Bryan) - not here. 
+* **Security Interest Group** (Rosie) - Procedural discussion in last meeting (how to report and discuss things) 
    
 ## CLAW
 
