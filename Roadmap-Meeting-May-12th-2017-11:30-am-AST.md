@@ -36,7 +36,7 @@ Open ticket re: CLAW- links from Nick:
 * https://github.com/Islandora-CLAW/CLAW/issues/618
 * https://github.com/Islandora-CLAW/CLAW/issues/504
 
-On his sabbatical, Nick will be working with several grants and projects relating to library's ability to web archive, and infrastructure to do so. (Nick, please enrich this if you like. I know that I've missed issues.)
+On his sabbatical, Nick will be working with several grants and projects relating to library's ability to web archive, and infrastructure to do so. (Nick, please enrich this if you like. I know that I've missed details.)
 
 ## Islandora Camps
  
