@@ -7,3 +7,4 @@
 * [March 31](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-March-31st-2017-11:30-am-AST)
 * [April 28](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-April-28th-2017-11:30-am-AST)
 * [May 12](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-12th-2017-11:30-am-AST)
+* [May 26](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-26th-2017-11:30-am-AST)
