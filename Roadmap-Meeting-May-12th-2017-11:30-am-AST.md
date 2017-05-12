@@ -29,6 +29,15 @@ No new business.
    
 ## CLAW
 
+Danny: Wrapping up basic image functionality in preparation for IslandoraCon which is good. There are a lot of things on the go that are still pending. API-X integration: Mostly works, but we can't make PR requests and merge them yet because there is no API-X release yet (will happen soon. Next week probably.) Finishing touches. 
+
+Open ticket re: CLAW- links from Nick:
+* https://github.com/Islandora-CLAW/CLAW/issues/572
+* https://github.com/Islandora-CLAW/CLAW/issues/618
+* https://github.com/Islandora-CLAW/CLAW/issues/504
+
+On his sabbatical, Nick will be working with several grants and projects relating to library's ability to web archive, and infrastructure to do so. (Nick, please enrich this if you like. I know that I've missed issues.)
+
 ## Islandora Camps
  
 * Islandoracon
