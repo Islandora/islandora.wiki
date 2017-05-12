@@ -1,18 +1,19 @@
-* Chair: Gabriela Mircea
+* Chair: Nick Ruest
 * Notes: Kirsta Stapelfeldt
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Kirsta Stapelfeldt, Rosie Le Faive, Melissa Anez, Mark Jordan, Danny Lamb, Diego Pino, Gail Lewis, Gavin Morris, Jordan Fields, Will Panting, Nick Ruest, 
 
 # Agenda
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-April-28th-2017-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-April-28th-2017-11:30-am-AST) - no issues raised
 * [Proposed Islandora Labs Workflow](https://docs.google.com/document/d/1wdt2JA8_Y-iLDeet3R7PfHvxFBF5Dh9QOgt1nw-TaSA)
-   * Results:
-* CoC for Islandoracon
+   * Results: Vote has passed. New Islandora Labs workflow should be in place soon, and will open things up quickly. Danny to draft an announcement. There will be delayed timeline so that folks in Labs can adapt to new workflow. 
+* LAC's OAI-PMH requirements (Mark Jordan) - Contact has been made with LAC. ETDMS OAI is required and they require ORE document. Mark sent example on list a couple of weeks ago. Looks straight-forward. Looking for confirmation from tech team, and then development can be started as soon as we hear final confirmation of what is required. A simple task that we can hopefully band together and complete by end summer. 
+* CoC for Islandoracon - Melissa circulated new form and description for CoC procedure at IslandoraCon. There have been no objections raised and we will use process for IslandoraCon. There is a new anonymous reporting form. 
 
 ## New Business  
 
