@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Kirsta Stapelfeldt, Rosie Le Faive, Melissa Anez, Mark Jordan, Danny Lamb, Diego Pino, Gail Lewis, Gavin Morris, Jordan Fields, Will Panting, Nick Ruest, 
+* Attending: Kirsta Stapelfeldt, Rosie Le Faive, Melissa Anez, Mark Jordan, Danny Lamb, Diego Pino, Gail Lewis, Gavin Morris, Jordan Fields, Will Panting, Nick Ruest
 
 # Agenda
 
@@ -36,11 +36,11 @@ Open ticket re: CLAW- links from Nick:
 * https://github.com/Islandora-CLAW/CLAW/issues/618
 * https://github.com/Islandora-CLAW/CLAW/issues/504
 
-On his sabbatical, Nick will be working with several grants and projects relating to library's ability to web archive, and infrastructure to do so. (Nick, please enrich this if you like. I know that I've missed details.)
+On his sabbatical, Nick will be working with several grants and projects relating to library's ability to web archive, and infrastructure to do so. (Nick, please enrich this if you like. I know that I've missed details.) Nick reports his pleasure that the time has been put in to do this right. 
 
 ## Islandora Camps
  
-* Islandoracon
+* Islandoracon - Melissa reports 104 registrations for IslandoraCon, which is 24 more people than attended the first time. Last few pieces are getting in a row. Planning committee is meeting. <10 single day registrations and 1 student. Mark and Melissa suggest that targeting students more directly may be beneficial in future IslandoraCon meetings. We have a good variety of attendees, though not many oversees attendants. Not just Ontario folks coming, but about a third are Ontario people. York probably has the largest number of people attending (9 people). 
 * iCampEU
   
 ## Round Table
