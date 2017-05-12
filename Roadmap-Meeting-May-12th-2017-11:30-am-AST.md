@@ -40,7 +40,8 @@ On his sabbatical, Nick will be working with several grants and projects relatin
 
 ## Islandora Camps
  
-* Islandoracon - Melissa reports 104 registrations for IslandoraCon, which is 24 more people than attended the first time. Last few pieces are getting in a row. Planning committee is meeting. <10 single day registrations and 1 student. Mark and Melissa suggest that targeting students more directly may be beneficial in future IslandoraCon meetings. We have a good variety of attendees, though not many oversees attendants. Not just Ontario folks coming, but about a third are Ontario people. York probably has the largest number of people attending (9 people). 
+* Islandoracon - Melissa reports 104 registrations for IslandoraCon, which is 24 more people than attended the first time. Last few pieces are getting in a row. Planning committee is meeting. <10 single day registrations and 1 student. Mark and Melissa suggest that targeting students more directly may be beneficial in future IslandoraCon meetings. We have a good variety of attendees, though not many oversees attendants. Not just Ontario folks coming, but about a third are Ontario people. York probably has the largest number of people attending (9 people). List was circulated. Official thank you to planning committee, particularly Gabriela who has done a great deal of legwork as the local contact. 
+
 * iCampEU
   
 ## Round Table
@@ -48,5 +49,3 @@ On his sabbatical, Nick will be working with several grants and projects relatin
 ## Next meeting: May 26
 * Chair: Kirsta Stapelfeldt
 * Notes: Jennifer Eustis
-
-# Minutes
