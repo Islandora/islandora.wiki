@@ -42,9 +42,13 @@ On his sabbatical, Nick will be working with several grants and projects relatin
  
 * Islandoracon - Melissa reports 104 registrations for IslandoraCon, which is 24 more people than attended the first time. Last few pieces are getting in a row. Planning committee is meeting. <10 single day registrations and 1 student. Mark and Melissa suggest that targeting students more directly may be beneficial in future IslandoraCon meetings. We have a good variety of attendees, though not many oversees attendants. Not just Ontario folks coming, but about a third are Ontario people. York probably has the largest number of people attending (9 people). List was circulated. Official thank you to planning committee, particularly Gabriela who has done a great deal of legwork as the local contact. 
 
-* iCampEU
+* iCampEU - Coming along. Good numbers for this point, but hopes that registration will grow. 
   
 ## Round Table
+
+* Danny says he has been spending a fair amount of time with the Fedora API specification effort, which is moving forward. 
+* Melissa gave a presentation at [CANARIE workshop](https://www.canarie.ca/) CWRC and UPEI were both there. Some interest in what can be done in Islandora for storing and sharing results. Mark Leggott sends his regards. After IslandoraCon, Melissa will be presenting at [APLA](https://apla2017.wordpress.com/) and Danny will be presenting as well. An hour long session on Islandora.  
+
 
 ## Next meeting: May 26
 * Chair: Kirsta Stapelfeldt
