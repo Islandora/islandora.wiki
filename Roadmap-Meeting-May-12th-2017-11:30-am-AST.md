@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Kirsta Stapelfeldt, Rosie Le Faive, Melissa Anez, Mark Jordan, Danny Lamb, Diego Pino, Gail Lewis, Gavin Morris, Jordan Fields, Will Panting, Nick Ruest
+* Attending: Kirsta Stapelfeldt, Rosie Le Faive, Melissa Anez, Mark Jordan, Danny Lamb, Diego Pino, Gail Lewis, Gavin Morris, Jordan Fields, Will Panting, Nick Ruest, Jonathan Green
 
 # Agenda
 
@@ -17,7 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business 
  
-No new business.
+Gail Lewis joins the group from Florida Virtual Campus. Welcome Gail! 
 
 ## Interest Group Updates
 
@@ -48,7 +48,10 @@ On his sabbatical, Nick will be working with several grants and projects relatin
 
 * Danny says he has been spending a fair amount of time with the Fedora API specification effort, which is moving forward. 
 * Melissa gave a presentation at [CANARIE workshop](https://www.canarie.ca/) CWRC and UPEI were both there. Some interest in what can be done in Islandora for storing and sharing results. Mark Leggott sends his regards. After IslandoraCon, Melissa will be presenting at [APLA](https://apla2017.wordpress.com/) and Danny will be presenting as well. An hour long session on Islandora.  
-
+* Diego making changes at Metro that will result in a few new repositories. IA changes will be moving to IIIF. Diego will be offering some free Code4Lib NY Islandora sessions to spread the word about Islandora. 
+* Nick - making a big visualization of CLAW development for last two years for next week's conference. 
+* Mark - working on a new module since February that lets you mint DOIs for Islandora objects: https://git.lib.sfu.ca/mjordan/islandora_doi_framework - you need a prefix, but it's built so that you can write a submodule to plug in any registration agency you want. 
+* 
 
 ## Next meeting: May 26
 * Chair: Kirsta Stapelfeldt
