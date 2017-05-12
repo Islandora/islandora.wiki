@@ -51,7 +51,7 @@ On his sabbatical, Nick will be working with several grants and projects relatin
 * Diego making changes at Metro that will result in a few new repositories. IA changes will be moving to IIIF. Diego will be offering some free Code4Lib NY Islandora sessions to spread the word about Islandora. 
 * Nick - making a big visualization of CLAW development for last two years for next week's conference. 
 * Mark - working on a new module since February that lets you mint DOIs for Islandora objects: https://git.lib.sfu.ca/mjordan/islandora_doi_framework - you need a prefix, but it's built so that you can write a submodule to plug in any registration agency you want. 
-* 
+* Jonathan - Follow up with what Diego was saying - Jonathan and Nigel did some work and submitted a pull request to Open Sea Dragon providing integration with Cantaloupe & IIIF. In addition to the work completed by Diego, this means we may be able to use a IIIF server soon. 
 
 ## Next meeting: May 26
 * Chair: Kirsta Stapelfeldt
