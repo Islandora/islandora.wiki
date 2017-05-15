@@ -50,6 +50,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Jonathan Hunt        |                                        | :+1:         | :-1:         |
 | Mark Jordan          | Simon Fraser University                | :+1:         | :+1:         |
 | Francis Kayiwa       |                                        | :+1:         | :-1:         |
+| Aaron Krebeck        | WRLC                                   | :+1:         | :-1:         |
 | Danny Lamb           | Islandora Foundation                   | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                   | :+1:         | :+1:         |
 | Mitch Mackenzie      |                                        | :+1:         | :-1:         |
