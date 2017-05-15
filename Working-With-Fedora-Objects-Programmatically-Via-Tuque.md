@@ -299,27 +299,31 @@ This loads the datastream as a `FedoraDatastream` object. From there, it can be 
 
 #### Properties
 
-Name|Type|Description
-----|----|-----------
-`checksum`|`string`|The datastream's base64-encoded checksum.
-`checksumType`|`string`|The type of checksum for this datastream, either DISABLED, MD5, SHA-1, SHA-256, SHA-384, SHA-512. Defaults to DISABLED.
-`content`|`string`|The binary content of the datastream, as a string. Can be used to set the content directly if it is an Inline (X)ML or (M)anaged datastream.
-`controlGroup`|`string`|The control group for this datastream , whether Inline (X)ML, (M)anaged Content, (R)edirect, or (E)xternal Referenced..
-`createdDate`|`FedoraDate`|The date the datastream was created.
-`forceUpdate`|`bool`|Whether or not Tuque should respect Fedora object locking on this datastream (`FALSE` to uphold locking). Defaults to `FALSE`.
-`format`|`string`|The format URI of the datastream, if it has one. This is rarely used, but does apply to RELS-EXT.
-`id`|`string`|The datastream identifier.
-`label`|`string`|The datastream label.
-`location`|`string`|A combination of the object ID, the DSID, and the DSID version ID.
-`logMessage`|`string`|The log message associated with actions in the Fedora audit datastream.
-`mimetype`|`string`|The datastream's mimetype.
-`parent`|`AbstractFedoraObject`|The object that the datastream was loaded from.
-`relationships`|`FedoraRelsInt`|The relationships that datastream holds internally within the object.
-`repository`|`FedoraRepository`|The `FedoraRepository` object this particular datastream was loaded from. This functions precisely the same as the `$repository` created in the "Accessing the repository" section above.
-`size`|`int`|The size of the datastream, in bytes. This is only available to ingested datastreams, not ones that have been constructed as objects but are yet to be ingested.
-`state`|`string`|The state of the datastream (A/I/D).
-`url`|`string`|The URL of the datastream, if it is a (R)edirected or (E)xternally-referrenced datastream.
-`versionable`|`bool`|Whether or not the datastream is versionable.
+**N.B.** After an object is ingested, modifying any of these properties counts as generating a new version of your object. Set as many of these datastream properties as possible _before_ initially ingesting it while the datastream is still an `AbstractDatastream`.
+
+This only applies to datastreams whose `versionable` property is set to `TRUE`.
+
+Name|Type|Description|Mutable
+----|----|-----------|-------
+`checksum`|`string`|The datastream's base64-encoded checksum.|N
+`checksumType`|`string`|The type of checksum for this datastream, either DISABLED, MD5, SHA-1, SHA-256, SHA-384, SHA-512. Defaults to DISABLED.|Y
+`content`|`string`|The binary content of the datastream, as a string. Can be used to set the content directly if it is an Inline (X)ML or (M)anaged datastream.|Depends
+`controlGroup`|`string`|The control group for this datastream , whether Inline (X)ML, (M)anaged Content, (R)edirect, or (E)xternal Referenced.|N
+`createdDate`|`FedoraDate`|The date the datastream was created.|N
+`forceUpdate`|`bool`|Whether or not Tuque should respect Fedora object locking on this datastream (`FALSE` to uphold locking). Defaults to `FALSE`.|Y
+`format`|`string`|The format URI of the datastream, if it has one. This is rarely used, but does apply to RELS-EXT.|Y
+`id`|`string`|The datastream identifier.|N
+`label`|`string`|The datastream label.|Y
+`location`|`string`|A combination of the object ID, the DSID, and the DSID version ID.|N
+`logMessage`|`string`|The log message associated with actions in the Fedora audit datastream.|Y
+`mimetype`|`string`|The datastream's mimetype.|Y
+`parent`|`AbstractFedoraObject`|The object that the datastream was loaded from.|N/A
+`relationships`|`FedoraRelsInt`|The relationships that datastream holds internally within the object.|N/A
+`repository`|`FedoraRepository`|The `FedoraRepository` object this particular datastream was loaded from. This functions precisely the same as the `$repository` created in the "Accessing the repository" section above.|N/A
+`size`|`int`|The size of the datastream, in bytes. This is only available to ingested datastreams, not ones that have been constructed as objects but are yet to be ingested.|N
+`state`|`string`|The state of the datastream (A/I/D).|Y
+`url`|`string`|The URL of the datastream, if it is a (R)edirected or (E)xternally-referrenced datastream.|Y
+`versionable`|`bool`|Whether or not the datastream is versionable.|Y
 
 #### Methods
 
@@ -364,7 +368,6 @@ $object->ingestDatastream($datastream);
 // If the object IS only constructed, ingesting it here also ingests the datastream.
 $repository->ingestObject($object);
 ```
-NOTE: when updating an existing datastream, changing each property results in another version.  The example code above results in 3 versions being added (for an existing datastream) because the label, mimeType, and content were changed.  When creating new datastreams, this code only creates one version.  After initial creation of a datastream, you may intend to only update the content and leave the label and mimeType unchanged.
 
 ***
 
