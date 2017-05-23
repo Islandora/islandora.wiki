@@ -5,7 +5,7 @@ This group is to help flesh out the discussion around PHP support
 ## Attendees
 * Danny Lamb
 * Diego Pino
-* Carey Gordon
+* Cary Gordon
 * Bryan Brown
 * Jared Whiklo
 
