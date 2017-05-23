@@ -7,7 +7,7 @@ This group is to help flesh out the discussion around PHP support
 * Diego Pino
 * Cary Gordon
 * Bryan Brown
-* Jared Whiklo
+* Jared Whiklo ⭐️ 
 * Jonathan Green
 * Paul Cummins
 * Jordan Dukart
