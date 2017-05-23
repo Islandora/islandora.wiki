@@ -11,6 +11,8 @@ This group is to help flesh out the discussion around PHP support
 
 ## Agenda
 
+1. https://www.drupal.org/docs/7/system-requirements/php
+
 ##  Minutes
 
 1. 
