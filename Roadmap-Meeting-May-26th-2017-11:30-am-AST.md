@@ -10,7 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-May-12th-2017-11:30-am-AST) 
-* Starting work on implementing OAI-ORE for harvesting of theses by Library and Archives Canada (Mark)
+* Starting work on implementing OAI-ORE for harvesting of theses by Library and Archives Canada ([gist with example and notes](https://gist.github.com/mjordan/86047c0b799f38e2ec86dd8d5453f9c2)) (Mark)
 
 ## New Business  
 
