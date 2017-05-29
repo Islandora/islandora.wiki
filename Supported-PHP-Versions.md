@@ -1,4 +1,4 @@
-Islandora supports Drupal 7's list of supported PHP versions.  This means that our testing matrix will include all of these versions of PHP.  Given the age and stability of the project, it is unlikely to change any time soon. If, however, the Drupal project jettisons support for older PHP versions, then Islandora will follow suit.  Hopefully Drupal will give enough of a warning ahead of time in order for us to keep in lockstep.  If not, best efforts will be made to get in line within a reasonable time frame.
+Islandora supports [Drupal 7's list of supported PHP versions](https://www.drupal.org/docs/7/system-requirements/php) as layed out in their PHP requirements.  This means that our testing matrix will include all of these versions of PHP.  Given the age and stability of the project, it is unlikely to change any time soon. If, however, the Drupal project jettisons support for older PHP versions, then Islandora will follow suit.
 
 ### What does this mean for you?
 
