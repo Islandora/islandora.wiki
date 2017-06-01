@@ -363,8 +363,10 @@ $datastream = isset($object[$dsid]) ? $object[$dsid] : $object->constructDatastr
 $datastream->label = 'Datastream Label';
 $datastream->mimeType = 'datastream/mimetype';
 $datastream->setContentFromFile('path/to/file');
-// There's no harm in doing this if the datastream is already ingested or if the object is only constructed.
-$object->ingestDatastream($datastream);
+// Ingest the datastream if it isn't yet.
+if (!isset($object['DSID'])) {
+  $object->ingestDatastream($datastream);
+}
 // If the object IS only constructed, ingesting it here also ingests the datastream.
 $repository->ingestObject($object);
 ```
