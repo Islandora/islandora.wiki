@@ -37,6 +37,15 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Minutes
 
+## Interest Group Updates
+
+* **Documentation IG** (Melissa)
+ * **Dev Ops** (Gavin)
+* **Metadata IG** (Jennifer): The MIG's next meeting is this coming Monday, 6/12. [Agenda](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2017_06_12.md). For the next meeting, we are going to begin the discussion on how the community wants to move forward on the MODS to RDF discussion. We will be deciding on the steps to take us there as well as deadlines. We also intend on bringing in external folks who have already done this mapping.
+* **IR interest group** (Bryan)
+* **Security Interest Group** (Rosie)
+   
+
 ## Atending:
 
 * William Panting
