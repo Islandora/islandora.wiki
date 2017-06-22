@@ -51,6 +51,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Nick Ruest       | York University                    |
 | Alan Stanley     | Agile Humanities                   |
 | Adam Vessey      | discoverygarden inc.               |
+| Brandon Wiegel   | BCELN                              |
 | Jared Whiklo     | University of Manitoba             |
 
 
