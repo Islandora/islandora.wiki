@@ -15,6 +15,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * AGM July 14th - Report needed from Roadmap (see [previous AGM](https://docs.google.com/document/d/1oTxijl9olftVv_6KDBf0uXNj5b5noQZrU3I-karxErg/edit))
     * Any other items for the agenda?
+* New 7.x Committer: Brandon Weigel
+
 
 ## Interest Group Updates
 
