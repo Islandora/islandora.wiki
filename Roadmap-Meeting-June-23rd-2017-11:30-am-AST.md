@@ -73,7 +73,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## CLAW
 
-* New theme (see above). Logo is cool: ![Carapce logo](https://github.com/Favenzio/carapace/blob/master/logo.png?raw=true)
+* New theme (see "UI Interest Group" above). Logo is cool: ![Carapce logo](https://github.com/Favenzio/carapace/blob/master/logo.png?raw=true)
 * Jared has gotten OpenSeadragon working with a D8 field formatter!
 * Danny is cleaning up some code
 * Focus is on prepping for OR.
