@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Will, Melissa, Danny, Anne, Carell, Diego, David, Bryan, Mark B., Mark J.
+* Attending: Will, Melissa, Danny, Anne, Carell, Jonathan, Diego, David, Bryan, Mark B., Mark J.
 
 # Agenda
 
