@@ -14,6 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* Put a licence on our [CoC](https://islandora.ca/codeofconduct)
+
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa)
