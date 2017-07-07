@@ -10,7 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-June-23rd-2017-11:30-am-AST) 
-* Islandora AGM - review report
+* Islandora AGM - review [report](https://docs.google.com/document/d/15Jb0J1L0Bosn5CbFM_7gMOJNI_LD1AiXtlkYz-qHet0/edit?usp=sharing)
 
 ## New Business  
 
