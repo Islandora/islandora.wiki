@@ -69,7 +69,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **UI Interest Group**
   * Recently rebooted. Danny reported that there is a new [Carapace](https://github.com/Favenzio/carapace) theme for CLAW, which will be demoed at OR. Will make CLAW a better looking product and help sell it; nice to have a user perspective at this point in CLAW.
 * **Oral Histories IG**
-  * No update other than the [notes from their first meeting](https://github.com/islandora-interest-groups/Islandora-Oral-Histories-Interest-Group/blob/master/meetings/2016-06-07-kickoff.md).
+  * No update other than the [notes from their first meeting](https://github.com/islandora-interest-groups/Islandora-Oral-Histories-Interest-Group/blob/master/meetings/2017-06-07-kickoff.md).
    
 ## CLAW
 
