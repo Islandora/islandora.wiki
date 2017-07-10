@@ -162,7 +162,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  * Not much to report but has news about potential Islandora Camp locations for 2018 in Europe and Central US.
 
 * Kim
- * Kristi sent out a [message](https://groups.google.com/forum/#!topic/islandora/AbeguA9wgoo) about Oral Histories tagged releases and issues
+ * Kirsta sent out a [message](https://groups.google.com/forum/#!topic/islandora/AbeguA9wgoo) about Oral Histories tagged releases and issues
 
 * Gail
   * Not a lot of Islandora work at the moment.
