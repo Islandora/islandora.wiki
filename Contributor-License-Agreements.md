@@ -68,6 +68,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Jonathan Roby        | University of Manitoba                 | :+1:         | :+1:         |
 | Ben Rosner           | Barnard College                        | :+1:         | :+1:         |
 | Nick Ruest           | York University                        | :+1:         | :+1:         |
+| Bethany Seeger       | Amherst College                        | :+1:         | :-1:         |
 | Adam Soroka          | University of Virginia                 | :+1:         | :-1:         |
 | Kirsta Stapelfeldt   | University of Toronto Scarborough      | :+1:         | :+1:         |
 | Yamil Suarez         | Berklee College of Music               | :+1:         | :-1:         |
