@@ -13,7 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
-* Pull request as "CCO" with no CLA? [Example](https://github.com/Islandora/islandora_ocr/pull/82)
+* Pull request as "CC0" with no CLA? [Example](https://github.com/Islandora/islandora_ocr/pull/82)
 * Follow up from [AGM](https://islandora.ca/sites/default/files/Islandora%20Foundation%20AGM%20-%20July%2014%202017.pdf)
 
 ## Interest Group Updates
