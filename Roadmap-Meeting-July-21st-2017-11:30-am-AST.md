@@ -30,6 +30,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
 
+* iCampEU - official bid
+
 ## Round Table
 
 ## Next meeting: 
