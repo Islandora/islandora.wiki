@@ -13,12 +13,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* New for LSAP: [Islandora Bibliography](https://groups.google.com/d/msg/islandora/iVxSyCAGdao/rT-vYe_rCAAJ)
+    * [History](https://groups.google.com/d/msg/islandora/vHTVb9w2CY4/g8y2-zrMBwAJ)
 
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa)
  * **Dev Ops** (Gavin)
-* **Metadata IG** (Jennifer)
+* **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
 * **Oral Histories Interest Group** (Kim)
