@@ -182,8 +182,8 @@ http://digital.lib.utk.edu/collections/islandora/object/scopes%3A1390
 
 Going live with new Islandora scholar implementation in two weeks. Will be used in the fall for ETD submissions. Moving from Bepress. 
 
-###Melissa
-Membership update: Born Digital is joining the foundation at a Partner level. Welcome to them.
+### Melissa
+Membership update: Born Digital is upgrading its membership in the foundation to the Partner level. Welcome to them.
 
 ### Rosie
 Finished our collection of PEI post cards. You can see it here:  
