@@ -198,8 +198,11 @@ Looking at making viewers for binary objects. Right now looking at CSV files. Us
 Noting to report
 
 ### David
-ISLE project funding. They are at the final stage. They have 11 institutions that have given funds and born digital is giving in kind labour. They have 80% of the funding completed. They are working on getting the funding complete by the end of August. Looking for more institutions to fund, looking for suggestions.This will be Docker containerization of 7.x, and will be available to the whole community after the work is complete. 
+ISLE project funding is at the final stage. They have 11 institutions that have given funds and born digital is giving in kind labour. They have 80% of the funding completed. They are working on getting the funding complete by the end of August. Looking for 4 more institutions to pledge at $4,000 each, looking for suggestions. This will be Docker containerization of 7.x, and will be available to the whole community after the work is complete.
+https://github.com/Islandora-Collaboration-Group/ISLE 
 
-6 or 7 Islandora communities participated in a DLF panel that was accepted. Should be a good discussion about Islandora at DLF. If there are any more institutions that are interested please contact Martha Tenney (mtenney@barnard.edu).
+DLF proposal for panel discussion accepted: "Islandora: Community and Collections." Brief Abstract: This panel will invite discussion of Islandora as a tool for creating projects that broaden access to important collections as well as an open-source community that lowers barriers to entry for small institutions developing digital library programs. Should be a good discussion about Islandora at DLF. If there are any more institutions that are interested please contact Martha Tenney (mtenney@barnard.edu).
 
-Working on documentation for Diegos IMI module. Its on a branch, but will be contributed back. 
+IMI - Working on documentation and TWIG and sample datasets for Diego's IMI module. Its on a branch, but will be contributed back by ICG. 
+
+Promoting Islandora: Williams hosted an Islandora half-day tour for Rensselaer Polytechnic Institute (RPI) on July 21; great opportunity to meet and greet with a nearby institution working on selecting a digital repository.
