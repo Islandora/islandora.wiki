@@ -121,7 +121,7 @@ https://github.com/dannylamb/islandora_xml_import
 
 **Diego**: Can we migrate from Solr instead of XML documents? Perhaps that would be a good way to do the migration. Solr to RDF instead of XML to RDF. I may have had too much ☕️ .
 
-**Danny**: It would be a lot faster to use solr for sure. Its would be nice if we could script all this when we get to that point.
+**Danny**: It would be a lot faster to use solr for sure. It would be nice if we could script all this when we get to that point.
 
 ## Islandora Camps
 
@@ -131,7 +131,7 @@ https://github.com/dannylamb/islandora_xml_import
 
 ### Halifax
 
-**Melissa**: Mt. Saint Vincent has offered to host a camp. Roadmap meeting will vote on it. Halifax is a good city for a camp because there is a lot of Islandora work in this region. Be easy on the buget as there is much less travel. 
+**Melissa**: Mt. Saint Vincent has offered to host a camp. Roadmap meeting will vote on it. Halifax is a good city for a camp because there is a lot of Islandora work in this region. Be easy on the budget as there is much less travel. 
 
 **Rosie**: Its also been 2 years since an Islandora event is Atlantic Canada. 
 
@@ -143,11 +143,11 @@ No one sees any issue with that.
 
 ### General
 
-**Melissa**: Usually we have 4 camps on years without a Islandoracon, so we are looking for another possible location if anyone has any suggestions. 
+**Melissa**: Usually we have 4 camps on years without a IslandoraCon, so we are looking for another possible location if anyone has any suggestions. 
 
 **Rosie**: We should make sure we can tailor our European camps a little more. Last camp had very advanced users, and it would be nice to have an idea what they are looking about before we go in, so that we can be prepared for questions. That way we are better able to answer questions and give better value to the camp. 
 
-**Melissa**: Very good idea. Each Europe camp has been very different. This is something we will definitely try to address in planning. Its very had to do when people register at the last minute as they did in the last camp.
+**Melissa**: Very good idea. Each Europe camp has been very different. This is something we will definitely try to address in planning. Its very hard to do when people register at the last minute as they did in the last camp.
 
 ## Roundtable
 
@@ -161,10 +161,10 @@ Working on a web service for our faculty CV system. First experience with the `S
 Nothing else to report. 
 
 ### Diego
-Mostly working around IIIF implementation that he has been working on. He wants to integration what Kim and her team has done around web annotations. Its also related to the merge on the openseadragon that happened recently. Working on bringing IIIF into the IA book reader solution pack for islandora. Also working on the multi importer, testing with API and google API and google docs.
+Mostly working around IIIF implementation that he has been working on. He wants to integrate what Kim and her team has done around web annotations. Its also related to the merge on the openseadragon that happened recently. Working on bringing IIIF into the IA book reader solution pack for islandora. Also working on the multi importer, testing with API and google API and google docs.
 
 ### Gavin
-Nothing much to report. Added a new team member. Derek Merlot, taking over a lot of the community calls and responsibilities. Gavin shifting to infrastruction and devops work. 
+Nothing much to report. Added a new team member. Derek Merlot, taking over a lot of the community calls and responsibilities. Gavin shifting to infrastructure and devops work. 
 
 ### Jonathan
 Not much for me this week. 
@@ -195,7 +195,7 @@ Looking into orchid integration in the islandora scholar module.
 Looking at making viewers for binary objects. Right now looking at CSV files. Using the existing binary object solution pack, using JS viewer to display the data in the CSV. And for ZIP files having a viewer to display what is inside the ZIP file. Other ideas of viewers are welcome. 
 
 ### Will
-Noting to report
+Nothing to report
 
 ### David
 ISLE project funding is at the final stage. They have 11 institutions that have given funds and born digital is giving in kind labour. They have 80% of the funding completed. They are working on getting the funding complete by the end of August. Looking for 4 more institutions to pledge at $4,000 each, looking for suggestions. This will be Docker containerization of 7.x, and will be available to the whole community after the work is complete.
