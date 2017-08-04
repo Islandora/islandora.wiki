@@ -64,7 +64,7 @@ Based on roadmap concerns vote will be delayed, and Melissa will take back the p
 
 ## IG Updates
 
-### Documeation 
+### Documentation 
 Melissa will check in on them. 
 
 ### Devops
@@ -96,7 +96,7 @@ Agenda here: https://github.com/islandora-interest-groups/Islandora-Oral-Histori
 ### UI
 Meeting notes: https://github.com/islandora-interest-groups/Islandora-UI-Interest-Group/blob/master/meetings/09_2017-07-27.md
 
-**Rosie**: Work on pretting up the CLAW sandbox to present the CLAW work in a better way. They are also looking for sites that are currently presenting data in a really nice way, so that they can look into the sites and see what we can do to improve Islandora.
+**Rosie**: Work on prettying up the CLAW sandbox to present the CLAW work in a better way. They are also looking for sites that are currently presenting data in a really nice way, so that they can look into the sites and see what we can do to improve Islandora.
 
 **Melissa**: They are working on "Sandbox 2.0" to improve future.islandora.ca. It was initially put together quickly, and working to iterate to make it a much nicer experience. 
 
