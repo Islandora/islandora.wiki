@@ -13,24 +13,37 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 ***
 
 ### Documentation for developers
+#### Administrative
 - [[Contributor License Agreements]]
 - [[Islandora Committers]]
 - [[Islandora Committers Workflow]]
+- [[Git guidelines and best practices]]
+
+#### Islandora Code
 - [[Working With Fedora Objects Programmatically Via Tuque]]
 - [[Creating and Working With XML Forms]]
 - [[Programming Solution Packs]]
-- [[Developing Tests for Islandora Modules]]
-- [[Coding Standards]]  
-- [[Git guidelines and best practices]]  
-- [[How Islandora Code Gets Made]]  
-- [[Installing and configuring codesniffer]]  
-- [[Windows support]]
-- [Committers call agendas & notes](https://islandora.ca/developers/committers_call)
-- [[LoC transforms]]
-- [[SPARQL-and-ITQL]]
 - [[Working with Drupal Rules]]
 
+#### Coding Best Practices
+- [[Developing Tests for Islandora Modules]]
+- [[Coding Standards]]  
+- [[Installing and configuring codesniffer]] 
+- [[How Islandora Code Gets Made]]   
+- [[Windows support]]
+
+#### Reference
+- [[LoC transforms]]
+- [[SPARQL-and-ITQL]]
+- [[Content Models]]
+
 ***
+
+### Committers' Calls
+
+- [Committers call agendas & notes](https://islandora.ca/developers/committers_call)
+
+*** 
 
 ### Roadmap Meetings
 
