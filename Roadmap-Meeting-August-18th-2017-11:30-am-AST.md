@@ -43,7 +43,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Minutes
 
-##Old Business
+## Old Business
 *	Previous meeting notes
 
 *	Islandora Bibliography
@@ -54,7 +54,7 @@ Mark Jordan: Does the heading need to say “code?” Mark would prefer that it 
 
 A vote was called, Melissa will follow up with others by email.
 
-##New Business
+## New Business
 *	New submodules for existing modules
 * **	Example
 
@@ -164,7 +164,7 @@ Mark: We might also need to update terms of reference .
 Melissa: Homework is to brainstorm names and review the terms of reference, she will send instructions as part of the email.
 
 
-##Interest Group Updates
+## Interest Group Updates
 *	Documentation IG (Melissa)
 No meeting, but conveners intent to get the group back together.
 *	Dev Ops (Gavin)
@@ -185,12 +185,12 @@ Presentation about oral history tool.
 *	UI Interest Group (Rosie?)
 Haven’t met since last meeting.
 
-##CLAW
+## CLAW
 Melissa: Danny not present. The CLAW install sprint is starting. 
 
 Jonathan: Goal of the first spring is to bring up a vagrant box with ansible scripts, that will be the checkpoint that they’ve reached their first goal.
 
-##Islandora Camps
+## Islandora Camps
 *	Zurich
 On hold for schedule until August vacations are over.
 *	Halifax
@@ -198,7 +198,7 @@ July 18-20 is the official date, formal announcement will come next week.
 
 We’re still on the fence about IslandoraCamp Texas
 
-##Round Table
+## Round Table
 
 Carell: Jared will be working on the next CLAW sprint. He’s also now part of the Fedora leadership group.
 
