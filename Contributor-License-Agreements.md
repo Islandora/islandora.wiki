@@ -14,6 +14,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Michigan State University              |              | :+1:         |
 |                      | New York Academy of Medicine           |              | :+1:         |
 |                      | Simon Fraser University                |              | :+1:         |
+|                      | SRCE – University of Zagreb            |              | :+1:         |
 |                      | UPEI                                   |              | :+1:         |
 |                      | University of Manitoba                 |              | :+1:         |
 |                      | University of North Carolina Charlotte |              | :+1:         |
