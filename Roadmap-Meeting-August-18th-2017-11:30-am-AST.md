@@ -16,6 +16,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * New submodules for existing modules
     * [example](https://github.com/Islandora/islandora_badges/pull/3)
+* Islandora Board of Directors: Consider name change for Roadmap Committee as a [Technical Advisory Committee](https://docs.google.com/document/d/19xZM8k9SChz1PChOHb06dnlxPO7BbFlZybjS-wA7bow/edit?usp=sharing) is formed.
 
 ## Interest Group Updates
 
