@@ -12,7 +12,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-18th-2017-11:30-am-AST) 
 * [Islandora Bibliography](https://github.com/manez/islandora_bibliography) - results
 * New submodules for existing modules - results
-* Islandora Board of Directors: Consider name change for Roadmap Committee as a [Technical Advisory Committee](https://docs.google.com/document/d/19xZM8k9SChz1PChOHb06dnlxPO7BbFlZybjS-wA7bow/edit?usp=sharing) is formed.
+* Islandora Board of Directors: Consider name change for Roadmap Committee as a [Technical Advisory Group](https://docs.google.com/document/d/19xZM8k9SChz1PChOHb06dnlxPO7BbFlZybjS-wA7bow/edit?usp=sharing) is formed.
    * Homework results?
 
 ## New Business  
