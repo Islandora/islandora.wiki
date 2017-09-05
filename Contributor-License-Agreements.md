@@ -6,6 +6,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Canadian Writing Research Collaboratory                  |              | :+1:         |
 |                      | Common Media                                             |              | :+1:         |
 |                      | discoverygarden inc.                                     |              | :+1:         |
+|                      | Leiden University Library                                |              | :+1:         |
 |                      | Louisiana State University                               |              | :+1:         |
 |                      | LYRASIS                                                  |              | :+1:         |
 |                      | Maastricht University                                    |              | :+1:         |
