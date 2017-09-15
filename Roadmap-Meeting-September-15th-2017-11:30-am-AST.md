@@ -70,7 +70,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    * Hoping the project will be complete by the end of February. 
    * Prototype development is in beginning phases. 
    * Gavin notes that tackling a transition to CLAW is part of the long-term plan and they are trying to make decisions in design to facilitate that move down the line.
-   * ILSE should help provide a common platform for the move to CLAW. It's customizable, but still a standard starting point. 
+   * ISLE should help provide a common platform for the move to CLAW. It's customizable, but still a standard starting point. 
 
 ## Interest Group Updates
 
