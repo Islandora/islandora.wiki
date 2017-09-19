@@ -1,3 +1,5 @@
+> This is a draft and is not official yet!! Please review, write suggestions, etc. The instructions are not guaranteed to work.
+
 So you want to contribute via a pull request! That's awesome. Here's how:
 
 ## 1. Create your own fork of the repository on Github
