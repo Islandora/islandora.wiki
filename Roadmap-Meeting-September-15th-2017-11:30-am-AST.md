@@ -49,7 +49,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Review Roadmap Committee [Terms of Reference](https://github.com/Islandora/islandora/wiki/Roadmap-Committee-Terms-of-Reference) and suggest updates
    * Some concern about decision making authority around major versions. Does this function belong to the TAG now?
    * This group made the decision about deprecating Islandora 6 and pivoting CLAW from Drupal 7 to 8, but both decisions were made before we had a tech Lead and a TAG.
-   * If the authority lies with this group, then it should be made with a lot of consultation with the community and the TAG. The Tag does not have the authority to made these kind of decisions, although it is supposed to advise. 
+   * If the authority lies with this group, then it should be made with a lot of consultation with the community and the TAG. Then TAG does not have the authority to made these kind of decisions, although it is supposed to advise. 
    * An org chart would help. Melissa will draft one for the next meeting.
    * Decisions about version support belongs to the Tech Lead (who's authority isn't that well documented yet because it's still fairly new), who answers to the Board of Directors.
    * For our LSAP procedure, this group still makes the formal decision, but the TAG can advise. This group can initiate that process as needed.
