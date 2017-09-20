@@ -1,3 +1,5 @@
+This group was formerly known as the Islandora Roadmap Committee.
+
 ## Purpose
 The Coordinating Committee operates under the [Islandora Foundation’s Bylaws](http://islandora.ca/if/governance) - specifically Bylaw 27. Committees of the Board of Directors, which states:
 
