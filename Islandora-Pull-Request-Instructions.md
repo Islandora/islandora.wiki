@@ -79,13 +79,13 @@ Remove logic that prevents delete widget from being drawn."
 Again, only ever push to your personal repositories, never to Islandora. 
 
 ```
-$ git push lobstersauce 
+$ git push lobstersauce HEAD
 ```
-will push the branch that you're currently on to your personal remote (as configured in Step 3). 
+will push the branch that you're currently on to your personal remote (as configured in Step 3). If you're lucky, `git push lobstersauce` may be a shortcut, but requires your git settings to be configured in a non-default way.
 
 ## 7. Create a Pull Request
 
-If you load the github page for the repository that you forked from, you'll see a yellow bar. Follow the instructions and FILL OUT THE TEMPLATE then create the pull request. ALso, go to JIRA and mark it as "Ready for test". 
+If you load the github page for the repository that you forked from, you'll see a yellow bar. Follow the instructions and FILL OUT THE TEMPLATE then create the pull request. Also, go to JIRA and mark it as "Ready for test". 
 
 Now that you've created a pull request:
 * someone needs to review it, to prove that the code works. Our branches are currently "protected", requiring a committer to give an approving review before it can be merged.
