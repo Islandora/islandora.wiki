@@ -38,3 +38,13 @@ Where its recommendations may impact on matters of policy or community operation
 
 ### Islandora Committers
 The TAG may consult with Islandora Committers about development goals and other technical requirements. Islandora Committers can also refer issues to the TAG as appropriate. 
+
+
+## Current Members
+
+* Jared Whiklo (University of Manitoba)
+* Bryan Brown (Florida State University)
+* William Panting (discoverygarden, Inc.)
+* Jonathan Green (LYRASIS)
+* Derek Merleaux (Born-Digital)
+* Rosie Le Faive (University of Prince Edward Island)
