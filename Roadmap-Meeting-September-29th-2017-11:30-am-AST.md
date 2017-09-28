@@ -10,12 +10,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-15th-2017-11:30-am-AST) 
-* Islandora Board of Directors: Consider name change for Roadmap Committee as a [Technical Advisory Group](https://docs.google.com/document/d/19xZM8k9SChz1PChOHb06dnlxPO7BbFlZybjS-wA7bow/edit?usp=sharing) is formed.
 * Islandora 7.x-1.10
 * ISLE Update
 
 ## New Business  
-
+* TAG has formed
+* Islandora Org chart
+   * [Complex](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view?usp=sharing)
+   * [Simple](https://drive.google.com/file/d/0B6EMDAWm-p57ZDFYOWZ4LTlSX1E/view?usp=sharing)
 
 ## Interest Group Updates
 
