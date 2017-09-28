@@ -1,3 +1,5 @@
+# Islandora Coordinating Committee
+
 * [January 6](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-January-6th-2017-11:30-am-AST)
 * [January 20](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-January-20th-2017-11:30-am-AST)
 * [February 3](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-February-3rd-2017-11:30-am-AST)
@@ -16,3 +18,4 @@
 * [August 18](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-August-18th-2017-11:30-am-AST)
 * [September 1](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-1st-2017-11:30-am-AST)
 * [September 15](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-15th-2017-11:30-am-AST)
+* [September 29](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-29th-2017-11:30-am-AST)
