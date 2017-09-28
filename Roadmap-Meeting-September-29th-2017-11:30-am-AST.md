@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora Org chart
    * [Complex](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view?usp=sharing)
    * [Simple](https://drive.google.com/file/d/0B6EMDAWm-p57ZDFYOWZ4LTlSX1E/view?usp=sharing)
+* Code of Conduct - borrow [Duraspaces's](http://duraspace.org/news/introducing-duraspace-code-conduct) idea and note that community@islandora.ca is monitored by the employees of the Islandora Foundation?
 
 ## Interest Group Updates
 
