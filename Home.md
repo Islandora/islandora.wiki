@@ -45,7 +45,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 *** 
 
-### Roadmap Meetings
+### Coordinating Committee Meetings
 
 To suggest an agenda item, please contact community@islandora.ca
 
