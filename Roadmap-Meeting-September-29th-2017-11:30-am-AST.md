@@ -68,6 +68,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 		* Jared
 		* Will
 		* Bryan
+                * Rosie
+                * Derek
+                * Jon
 	* Initial meeting hasn't happened yet
 	* Danny will be blasting out stuff to the list to get people organized.
 	* Meeting notes will go to the same place the Coordinating Committee's notes will go.
