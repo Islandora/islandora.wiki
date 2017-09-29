@@ -1,3 +1,5 @@
+`*` _This should be the Islandora Coordinating Committee Meeting, not Roadmap, but changing the title will change the link, which has already been sent out. Next time we'll get it._
+
 * Chair: Mark Baggett
 * Notes: Donald Moses
 
