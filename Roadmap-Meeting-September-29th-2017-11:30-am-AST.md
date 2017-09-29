@@ -14,7 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * ISLE Update
 
 ## New Business  
-* TAG has formed
+* [TAG](https://github.com/Islandora/islandora/wiki/Islandora-Technical-Advisory-Group-Terms-of-Reference) has formed
 * Islandora Org chart
    * [Complex](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view?usp=sharing)
    * [Simple](https://drive.google.com/file/d/0B6EMDAWm-p57ZDFYOWZ4LTlSX1E/view?usp=sharing)
