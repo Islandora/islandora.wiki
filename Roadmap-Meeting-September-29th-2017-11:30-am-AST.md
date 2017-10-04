@@ -178,3 +178,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 	* Mark B. - Chair 
 	* Donald - Notes
 * Asynchronous Round Table:
+	* UTSC: Nat working on video module for CLAW, entire team is working on a CLAW research project, modelling and migrating data: https://github.com/search?q=topic%3Adragomans+org%3Adigitalutsc&type=Repositories
