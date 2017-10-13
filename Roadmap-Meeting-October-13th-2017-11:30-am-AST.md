@@ -5,7 +5,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Mark Baggett, Bryan Brown, Danny Lamb, David Keiser-Clark, Jonathan Green, Melissa Anez, Mark Jordan, Rosie Le Faive, Donald Moses
 
 # Agenda
 
@@ -13,16 +13,23 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-15th-2017-11:30-am-AST) 
 * Islandora 7.x-1.10
+   * Rosie preparing release candidate. Hoping to have a release on Halloween.
 * Islandora Org chart
    * [Complex](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view?usp=sharing)
+   * Most updates done live during last meeting. 
+   * Mark Jordan can see about having a graphics person at SFU revise the drawing. Mark Baggett may be able to help with that as well.
 * Code of Conduct- update wording
+   * See: https://islandora.ca/codeofconduct
 
 ## New Business  
 
+* Mark Jordan attended an event "It takes a village" - invite from Lyrasis. Bring together OS projects and discuss issues and strategies around sustainability of OS project.  Highlighted the Islandora's community/structure as a good example. A report is expected as an outcome.
+* http://www.lyrasis.org/membership/Pages/IMLS-OSS.aspx
 
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa)
+   * Have started to meet again. Monthly meetings being planned.
  * **Dev Ops** (Gavin)
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
