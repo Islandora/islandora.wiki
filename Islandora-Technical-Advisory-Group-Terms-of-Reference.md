@@ -10,11 +10,11 @@ Activities include:
 * Liaising with the Islandora community to clarify optimal development goals and general needs.
 * Providing guidance and support to the Technical Lead for making decisions and setting priorities. 
 * Presenting recommendations to the Board of Directors and/or Coordinating Committee regarding things such as:
-* Licensing issues
-* Spending of money (such as to hire contractors or pay for development tools)
-* Suggesting new nominees at lower levels of membership for the TAG
-* Acceptance of new modules into the code base
-* Organizing meetings and communicating regularly with stakeholders.
+     * Licensing issues
+     * Spending of money (such as to hire contractors or pay for development tools)
+     * Suggesting new nominees at lower levels of membership for the TAG
+     * Acceptance of new modules into the code base
+     * Organizing meetings and communicating regularly with stakeholders.
 
 Meetings of the TAG will be limited to members, but agendas will be published ahead of time with a request for suggested items from the community, and notes will be published after each meeting.
 
