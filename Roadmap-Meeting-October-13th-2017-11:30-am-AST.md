@@ -71,7 +71,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      * ISLE Updates group: https://groups.google.com/forum/#!forum/isle-updates (43 members atm) 
 * Mark Jordan
      * Moving DOI framework forward but would love some feedback on https://github.com/mjordan/islandora_doi_framework/issues/7
-     * Mark B. asked about supporting ARKs in addition to DOIs. Mark J. is in favor, would like to hear use cases, etc.
      * Plan to move from current IR at SFU to Islandora Scholar module
      * Question from Mark Baggett: Any interest in ARKs for identifiers.  Answer: Mark Jordan is looking at what might be possible. There are some specific DOI elements and that and the associated processes would need to be generalized. Mark Baggett to submit use case in the issue queue.
 * Rosie Le Faive 
