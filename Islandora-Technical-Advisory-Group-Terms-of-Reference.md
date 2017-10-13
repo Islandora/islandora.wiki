@@ -14,7 +14,7 @@ Activities include:
      * Spending of money (such as to hire contractors or pay for development tools)
      * Suggesting new nominees at lower levels of membership for the TAG
      * Acceptance of new modules into the code base
-     * Organizing meetings and communicating regularly with stakeholders.
+     * Communicating and meeting with the Board of Directors as necessary
 
 Meetings of the TAG will be limited to members, but agendas will be published ahead of time with a request for suggested items from the community, and notes will be published after each meeting.
 
