@@ -30,8 +30,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **Documentation IG** (Melissa)
    * Have started to meet again. Monthly meetings being planned.
- * **Dev Ops** (Gavin)
+* **Dev Ops** (Gavin)
+   * Meeting happening next week.
 * **Metadata IG** (Rosie)
+   * Met October 2 - notes here: https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2017_10_02.md
+   * Question from Mark Jordan re: use of MODS without mapping within the framework and what the challenges might be. Discussion about storing of properties, raw MODS. Technical debt with previous migrations and creative uses of MODS extension element. 
+   * Rosie: IG working to get more comfortable with tools to clean up MODS. Anticipating the need to do this to refactor and cleanup MODS.  IG is collecting use cases and requirements. 
+   * Examples: Recorded edited date makes sense in MODS XML, but not in graph represented in RDF.
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
 * **Oral Histories Interest Group** (Kim)
