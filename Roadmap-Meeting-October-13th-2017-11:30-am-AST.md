@@ -73,6 +73,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      * Moving DOI framework forward with the hopes that it is generalized - https://github.com/mjordan/islandora_doi_framework/issues/7
      * Plan to move from current IR at SFU to Islandora Scholar module
      * Question from Mark Baggett: Any interest in ARKs for identifiers.  Answer: Mark Jordan is looking at what might be possible. There are some specific DOI elements and that and the associated processes would need to be generalized. Mark Baggett to submit use case in the issue queue.
+* Rosie Le Faive 
+     * Working on IslandArchives migration.
 
 ## Next meeting October 27th
 * Chair: Donald Moses
