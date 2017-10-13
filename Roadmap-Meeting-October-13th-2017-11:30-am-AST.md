@@ -37,12 +37,25 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    * Question from Mark Jordan re: use of MODS without mapping within the framework and what the challenges might be. Discussion about storing of properties, raw MODS. Technical debt with previous migrations and creative uses of MODS extension element. 
    * Rosie: IG working to get more comfortable with tools to clean up MODS. Anticipating the need to do this to refactor and cleanup MODS.  IG is collecting use cases and requirements. 
    * Examples: Recorded edited date makes sense in MODS XML, but not in graph represented in RDF.
+   * Danny and Jonathan both working on getting metadata into Islandora ... XML mapping.
 * **IR interest group** (Bryan)
+   * No meetings
 * **Security Interest Group** (Rosie)
+   * Met on Oct. 4
+   * https://github.com/islandora-interest-groups/Islandora-Security-Interest-Group/blob/master/meetings/2017-10-04.md
 * **Oral Histories Interest Group** (Kim)
-* **UI Interest Group** (Rosie?)
+   * Group may be winding down.
+   * Met on Oct. 4 
+   * https://github.com/islandora-interest-groups/Islandora-Oral-Histories-Interest-Group/blob/master/meetings/2017-10-04.md
+* **UI Interest Group** (Rosie)
+   * on hiatus
    
 ## CLAW
+
+   * Danny participated in a Fedora sprint.
+   * Call out for volunteers to start after the release - Adam S., Jon G., and ___ have volunteered.
+   * FCRepo specification review and draft coming by American Thanksgiving. Plan to ship CLAW with Fedora 5.
+   * APIx meetings/work
 
 ## Islandora Camps
 
