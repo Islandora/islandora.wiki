@@ -23,7 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
-* Mark Jordan attended an event "It takes a village" - invite from Lyrasis. Bring together OS projects and discuss issues and strategies around sustainability of OS project.  Highlighted the Islandora's community/structure as a good example. A report is expected as an outcome.
+* Mark Jordan attended an event "It takes a village" - invite from Lyrasis. Bring together OS projects and discuss issues and strategies around sustainability of OS project.  Highlighted the Islandora's community/structure as a good example. A report is expected as an outcome reflecting discussions and ideas presented. Jonathan Green also attended.
 * http://www.lyrasis.org/membership/Pages/IMLS-OSS.aspx
 
 ## Interest Group Updates
