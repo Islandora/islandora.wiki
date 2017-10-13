@@ -52,14 +52,27 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## CLAW
 
-   * Danny participated in a Fedora sprint.
-   * Call out for volunteers to start after the release - Adam S., Jon G., and ___ have volunteered.
-   * FCRepo specification review and draft coming by American Thanksgiving. Plan to ship CLAW with Fedora 5.
-   * APIx meetings/work
+* Danny participated in a Fedora sprint.
+* Call out for volunteers to start after the release and so far Adam S., Jon G., and ___ have volunteered.
+* FCRepo specification review and draft coming by American Thanksgiving. Plan to ship CLAW with Fedora 5.
+* APIx meetings/work
 
 ## Islandora Camps
 
+* 2018 Schedule has Halifax confirmed.
+
 ## Round Table
+
+* David Keiser-Clark
+     * This week we completed the 3-week Public Comment Period. Thank you all!
+     * Current stage: Documentation + Planning, Prototype Construction, and LSAP considerations
+     * ISLE Steering Committee (David Keiser-Clark, Williams; Ben Rosner, Barnard; Steve Young, Hamilton)
+     * Update bi-weekly lightning meetings (open to all) scheduled for: 10/24, 11/07, 11/21 etc. through February 2018
+     * ISLE Updates group: https://groups.google.com/forum/#!forum/isle-updates (43 members atm) 
+* Mark Jordan
+     * Moving DOI framework forward with the hopes that it is generalized - https://github.com/mjordan/islandora_doi_framework/issues/7
+     * Plan to move from current IR at SFU to Islandora Scholar module
+     * Question from Mark Baggett: Any interest in ARKs for identifiers.  Answer: Mark Jordan is looking at what might be possible. There are some specific DOI elements and that and the associated processes would need to be generalized. Mark Baggett to submit use case in the issue queue.
 
 ## Next meeting October 27th
 * Chair: Donald Moses
