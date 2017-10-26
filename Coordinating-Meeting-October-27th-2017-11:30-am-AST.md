@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [TAG](https://github.com/Islandora/islandora/wiki/Islandora-Technical-Advisory-Group-Terms-of-Reference) has met
 * Islandora Org chart
    * [Complex](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view?usp=sharing)
+* Islandora Board of Directors meeting November 27th - anything to report or pass up the chain?
 
 ## Interest Group Updates
 
