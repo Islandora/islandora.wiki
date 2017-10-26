@@ -23,4 +23,4 @@
 * [October 27](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-October-27th-2017-11:30-am-AST)
 
 # Islandora Technical Advisory Group
-* [October 27]()
+* [October 27](https://github.com/Islandora/islandora/wiki/Technical-Advisory-Group-Meeting-October-27th-2017-2:00-pm-AST)
