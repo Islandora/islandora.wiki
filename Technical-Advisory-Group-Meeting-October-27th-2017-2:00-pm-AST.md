@@ -2,15 +2,15 @@
 * Notes:
 
 * Attending: 
+    * Jared Whiklo
+    * Rosie Lefaive
+    * Will Panting
+    * Bryan Brown
+    * Derek Merleaux
+    * Danny Lamb
+    * Jonathan Green
 
 # Agenda
-* Jared Whiklo
-* Rosie Lefaive
-* Will Panting
-* Bryan Brown
-* Derek Merleaux
-* Danny Lamb
-* Jonathan Green
 
 * PHP 5.3 Support
   * https://github.com/travis-ci/travis-build/pull/1236
