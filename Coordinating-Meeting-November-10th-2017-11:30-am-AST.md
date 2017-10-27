@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * New [LSAP](https://islandora.ca/developers/lsap) - [Islandora Usage Stats Callbacks](https://groups.google.com/d/msg/islandora/RTfuveOg-hg/OgFRfkmoAQAJ)
 * Islandora Org chart
    * [Complex](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view?usp=sharing)
+   * Time for vote
 
 ## New Business  
 
