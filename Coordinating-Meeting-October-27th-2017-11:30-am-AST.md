@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* Welcome new member: Aaron Choate, University of Texas at Austin
 * New [LSAP](https://islandora.ca/developers/lsap) - [Islandora Usage Stats Callbacks](https://groups.google.com/d/msg/islandora/RTfuveOg-hg/OgFRfkmoAQAJ)
 * [TAG](https://github.com/Islandora/islandora/wiki/Islandora-Technical-Advisory-Group-Terms-of-Reference) has met
   * Collecting metrics on islandora instances
