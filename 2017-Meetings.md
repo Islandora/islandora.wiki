@@ -21,6 +21,10 @@
 * [September 29](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-September-29th-2017-11:30-am-AST)
 * [October 13](https://github.com/Islandora/islandora/wiki/Roadmap-Meeting-October-13th-2017-11:30-am-AST)
 * [October 27](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-October-27th-2017-11:30-am-AST)
+* [November 10](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-10th-2017-11:30-am-AST)
+* [November 24](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-24th-2017-11:30-am-AST)
+* [December 8](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-8th-2017-11:30-am-AST)
+* [December 22](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-22nd-2017-11:30-am-AST)
 
 # Islandora Technical Advisory Group
 * [October 27](https://github.com/Islandora/islandora/wiki/Technical-Advisory-Group-Meeting-October-27th-2017-2:00-pm-AST)
