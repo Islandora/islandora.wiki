@@ -28,6 +28,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting November 24th
+## Next meeting December 8th
 * Chair: Anna St.Onge
 * Notes: Gabriela Mircea
