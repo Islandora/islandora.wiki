@@ -9,7 +9,7 @@
 * [March 30](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-30th-2018-11:30-am-AST)
 * [April 13](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-13th-2018-11:30-am-AST)
 * [April 27](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-27th-2018-11:30-am-AST)
-* [May 11])(https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-11th-2018-11:30-am-AST)
+* [May 11](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-11th-2018-11:30-am-AST)
 * [May 25](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-25th-2018-11:30-am-AST)
 * [June 8](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-June-8th-2018-11:30-am-AST)
 
