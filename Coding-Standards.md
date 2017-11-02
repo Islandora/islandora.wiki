@@ -10,7 +10,7 @@ Here are a couple:
 Some quick links to various Drupal coding standards:  
 
 * [Javascript](http://drupal.org/node/172169)
-* [PHP](http://drupal.org/coding-standards which is based on http://pear.php.net/manual/en/standards.php)
+* [PHP](http://drupal.org/coding-standards) which is based on http://pear.php.net/manual/en/standards.php
 
 Unfortunately to be consistent this also means using US spelling (e.g., "color" not "colour"). 
 
