@@ -55,8 +55,8 @@ New Business
 - Original announcement: http://www.discoverygarden.ca/blog/2017/11/3/announcing-drupal-8-islandora-port
 - Statement about relation to Foundation: https://groups.google.com/forum/#!msg/islandora/jxXNtHcJ8GM/dxiRlyAgCQAJ
 - discoverygarden needed the move to Drupal 8 from clients regardless of the state of CLAW
-- discoverygarden not supporting CLAW at the moment
-- Will will request more information from the discoverygarden team about their relationship with CLAW
+- discoverygarden supports CLAW through its contributions to the Islandora foundation, but does not contribute developer time at the moment
+- Will will request more information from the discoverygarden team about their opinions on CLAW design and implementation
 
 - Interest in broadening or articulation of Islandora Foundation goals: https://islandora.ca/if/goals. Bring all suggestions to the Board.
 - David Keiser-Clark is interested in forming a working group to review goals and hopes to solicit volunteers. Will run by Islandora Consortium Group ICG.
