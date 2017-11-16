@@ -3,8 +3,9 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Committer/Contributor| Institution                                              | iCLA on file | cCLA on file |
 |----------------------|----------------------------------------------------------|--------------|--------------|
 |                      | Barnard College                                          |              | :+1:         |
+|                      | Catalyst.Net                                             |              | :+1:         |
 |                      | Canadian Writing Research Collaboratory                  |              | :+1:         |
-|                      | Common Media                                             |              | :+1:         |
+|                      | Common Media/Born-Digital                                |              | :+1:         |
 |                      | discoverygarden inc.                                     |              | :+1:         |
 |                      | Leiden University Library                                |              | :+1:         |
 |                      | Louisiana State University                               |              | :+1:         |
