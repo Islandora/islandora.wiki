@@ -9,7 +9,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-10th-2017-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-10th-2017-11:30-am-AST)
+* LSAP - Islandora Usage Stats Callbacks - results and next steps 
+* Islandora Org Chart - styling
 
 ## New Business  
 
