@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Melissa Anez, David Wilcox, Carrell Jackimiek, Mark Jordan, Danny Lamb, Rosie Le Faive, Gabriele Mircea, William Panting, Anna St.Onge 
+* Attending: Melissa Anez, David Wilcox, Carrell Jackimiek, Mark Jordan, Danny Lamb, Rosie Le Faive, Gabriela Mircea, William Panting, Anna St.Onge 
 
 # Agenda
 
@@ -75,12 +75,12 @@ We voted (all +1 from on the call) will follow up with rest via email.
 * Carrell: nope
 * Anna: nope
 * Danny: nope but wait! Islandora Spec - release candidate will come out for open critique over a month. Will probably start this Monday. See [here](https://fcrepo.github.io/fcrepo-specification/). Please read if you can. Feedback always appreciated.
-* Gabriele: nope
+* Gabriela: nope
 * Mark: problems indexing ancestors into Solr. "search within this collection" requires a Gsearch change. Half objects have it, half do not. Pattern is not clear. It is inconsistently messed up, which is frustrating. Also giving lightening talk at BC C4L. Will share slides when they exist.
 * Rosie: Q for group about core Islandora to find orphan objects if something goes messy (i.e. uploading a book that goes screwy and your orphan objects get scattered all over the place)
 *Discussion*: Suggestion to use Islandora_batch or [this](https://github.com/bondjimbond/islandora_orphaned_objects). Should we ask Brandon to propose that it go through LSAP?
 * Will: Implementing John Greene's work. Might be more pull requests in future. Aiming for IIIF functionality.
 * David: not much going on at the end of the year. Danny, talk about Islandora Spec (see above). Getting the Spec done by the end of the year is a worthy goal. A few camps will be happening next spring and fall when details are settled. Running tests : test suite is in java - not complete yet but in the repo. See [here](https://github.com/fcrepo4-labs/Fedora-API-Test-Suite).
 
-Next meeting is in early December. Anna will chair, Gabriele will take notes.
+Next meeting is in early December. Anna will chair, Gabriela will take notes.
 There was no other business so The Canadians dispersed. 
