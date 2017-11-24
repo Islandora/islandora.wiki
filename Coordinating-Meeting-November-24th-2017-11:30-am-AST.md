@@ -46,27 +46,32 @@ MA: step 3 looks like we've covered it onto step 4.
 We voted (all +1 from on the call) will follow up with rest via email.
 
 * Previous votes on org chart 
-MA: vote was positive - has passed. See [here](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view) MJ may have a SFU graphics person to fancify the org chart (colour, sprinkles, etc.).
+MA: vote was positive - has passed. See [here](https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view) MJ may have a SFU graphics person to fancify the org chart (colour, sprinkles, etc.). RLeF: make sure to include the square.
 
+## New Business
 
+* Interest Group Updates
+* Documentation IG - nothing new
+* DevOps - nobody here to report
+* Metadata - nothing new to report
+* IR - Brian is not here. Nothing to report
+* Security - nothing new to report
 
+## CLAW
+* DL: wrapped up spring recently. Lots of things have been done. We're on the path. Single instance for Ubuntu is pending from UTSC. Might roll in today. We will be deprecating CLAW Vagrant and moving people into Ubuntu. Things are moving along. Nicest aspect of the sprint: contributions from Andrea from Serbia and also a vendor from NZ (Catalyst?) Frederick Leon who is helping out with pull requests and contributing. Dany is looking into the [Context model](https://www.drupal.org/project/context) as a potential replacement for Rules because it will satisfy several use cases. 
 
-New Business
+MJ: UofCantebury is getting involved we should encourage them. Also involved in KOHA the OA integrated library systems. They have also sicnged a CCLA. 
 
-Interest Group Updates
+## Camps
+* confirmation that EU camp will be June 20-22 at UofLimerick. Thanks to Rosie and Dany who will be organizing the event while Melissa is away. 
+* aiming for a fall 2018 camp in US confirmation soon
 
-
-
-Interest Group Reports
-
-    Documentation IG
-    DevOps -
-    Metadata -
-    IR -
-    Security-
-
-CLAW
-
-Camps
-
-Roundtable
+## Roundtable
+* Melissa: nope
+* Carrell: nope
+* Anna: nope
+* Dany: nope
+* Gabriele: nope
+* Mark: problems indexing ancestors into Solr. "search within this collection" requires a Gsearch change. Half objects have it, half do not. Pattern is not clear. It is inconsistently messed up, which is frustrating. Also giving lightening talk at BC C4L, aiming for recruitment. Will share slides when they exist.
+* Rosie: Q for group about core Islandora to find orphan objects if something goes messy (i.e. uploading a book that goes screwy)
+*Discussion*: Suggestion to use Islandora_batch or [this](https://github.com/bondjimbond/islandora_orphaned_objects). Should we ask Brandon to propose that it go through LSAP?
