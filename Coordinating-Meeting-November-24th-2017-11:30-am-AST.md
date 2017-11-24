@@ -36,7 +36,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Meeting Notes
 
-## Old Business - previous meeting notes - 
+## Old Business
+ 
 * LSAP for Usage Stats call back - more to discuss?
 MJ: Committee had some comments on previous meeting - needed to review module for adherence to basic Islandora coding standards and security and permissions. I believe they were addressed.
 MA: it can come up for a vote. Brian is not here this week. 
@@ -52,16 +53,16 @@ We voted (all +1 from on the call) will follow up with rest via email.
 ## New Business
 
 * Interest Group Updates
-* *Documentation IG* (Melissa) - nothing new
-* *DevOps* - nobody here to report
-* *Metadata* - nothing new to report
-* *IR* - Bryan is not here. Nothing to report
-* *Security* (Rosie) - nothing new to report
+* **Documentation IG** (Melissa) - nothing new
+* **DevOps** - nobody here to report
+* **Metadata** - nothing new to report
+* **IR** - Bryan is not here. Nothing to report
+* **Security** (Rosie) - nothing new to report
 
 ## CLAW
 
 * DL: wrapped up spring recently. Lots of things have been done. We're on the path. Single instance for Ubuntu is pending from UTSC. Might roll in today. We will be deprecating CLAW Vagrant and moving people into Ubuntu. Things are moving along. Nicest aspect of the sprint: contributions from Andrea from Serbia and also a vendor from NZ (Catalyst?) Frederick Leon who is helping out with pull requests and contributing. Danny is looking into the [Context model](https://www.drupal.org/project/context) as a potential replacement for Rules because it will satisfy several use cases. 
-* MJ: UofCantebury is getting involved we should encourage them. Also involved in KOHA the OA integrated library systems. They have also sicnged a CCLA. 
+* MJ: UofCantebury is getting involved, we should encourage them. They're also involved in [KOHA](https://www.catalyst.net.nz/products/library-management-koha), the OA integrated library system in NZ. They have also signed a CCLA. 
 
 ## Camps
 
