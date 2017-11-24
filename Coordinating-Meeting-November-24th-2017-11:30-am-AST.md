@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Melissa Anez, Danny Lamb, Anna St.Onge, 
 
 # Agenda
 
@@ -33,3 +33,29 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Next meeting December 8th
 * Chair: Anna St.Onge
 * Notes: Gabriela Mircea
+
+# Meeting Notes
+* Old Business
+
+Previous meeting notes
+Org chart vote results and next steps
+
+New Business
+
+Interest Group Updates
+
+
+
+Interest Group Reports
+
+    Documentation IG
+    DevOps -
+    Metadata -
+    IR -
+    Security-
+
+CLAW
+
+Camps
+
+Roundtable
