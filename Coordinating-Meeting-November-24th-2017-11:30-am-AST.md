@@ -79,4 +79,5 @@ MJ: UofCantebury is getting involved we should encourage them. Also involved in 
 * Will: Implementing John Greene's work. Might be more pull requests in future. Aiming for IIIF functionality.
 * David: not much going on at the end of the year. Dany, talk about Islandora Spec (see above). Getting the Spec done by the end of the year is a worthy goal. A few camps will be happening next spring and fall when details are settled. Running tests : test suite is in java - not complete yet but in the repo. See [here](https://github.com/fcrepo4-labs/Fedora-API-Test-Suite).
 
-Anything else?: 
+Next meeting is in early December. Anna will chair, Gabriele will take notes.
+There was no other business so The Canadians dispersed. 
