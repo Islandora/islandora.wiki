@@ -19,7 +19,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Interest Group Updates
 
 * **Documentation IG** (Melissa)
- * **Dev Ops** (Gavin)
+* **Dev Ops** (Gavin)
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
@@ -67,11 +67,16 @@ MJ: UofCantebury is getting involved we should encourage them. Also involved in 
 * aiming for a fall 2018 camp in US confirmation soon
 
 ## Roundtable
+
 * Melissa: nope
 * Carrell: nope
 * Anna: nope
-* Dany: nope
+* Dany: nope but wait! Islandora Spec - release candidate will come out for open critique over a month. Will probably start this Monday. See [here](https://fcrepo.github.io/fcrepo-specification/). Please read if you can. Feedback always appreciated.
 * Gabriele: nope
 * Mark: problems indexing ancestors into Solr. "search within this collection" requires a Gsearch change. Half objects have it, half do not. Pattern is not clear. It is inconsistently messed up, which is frustrating. Also giving lightening talk at BC C4L, aiming for recruitment. Will share slides when they exist.
-* Rosie: Q for group about core Islandora to find orphan objects if something goes messy (i.e. uploading a book that goes screwy)
+* Rosie: Q for group about core Islandora to find orphan objects if something goes messy (i.e. uploading a book that goes screwy and your orphan objects get scattered all over the place)
 *Discussion*: Suggestion to use Islandora_batch or [this](https://github.com/bondjimbond/islandora_orphaned_objects). Should we ask Brandon to propose that it go through LSAP?
+* Will: Implementing John Greene's work. Might be more pull requests in future. Aiming for IIIF functionality.
+* David: not much going on at the end of the year. Dany, talk about Islandora Spec (see above). Getting the Spec done by the end of the year is a worthy goal. A few camps will be happening next spring and fall when details are settled. Running tests : test suite is in java - not complete yet but in the repo. See [here](https://github.com/fcrepo4-labs/Fedora-API-Test-Suite).
+
+Anything else?: 
