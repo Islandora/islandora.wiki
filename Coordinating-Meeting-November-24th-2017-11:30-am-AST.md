@@ -73,7 +73,7 @@ MJ: UofCantebury is getting involved we should encourage them. Also involved in 
 * Anna: nope
 * Dany: nope but wait! Islandora Spec - release candidate will come out for open critique over a month. Will probably start this Monday. See [here](https://fcrepo.github.io/fcrepo-specification/). Please read if you can. Feedback always appreciated.
 * Gabriele: nope
-* Mark: problems indexing ancestors into Solr. "search within this collection" requires a Gsearch change. Half objects have it, half do not. Pattern is not clear. It is inconsistently messed up, which is frustrating. Also giving lightening talk at BC C4L, aiming for recruitment. Will share slides when they exist.
+* Mark: problems indexing ancestors into Solr. "search within this collection" requires a Gsearch change. Half objects have it, half do not. Pattern is not clear. It is inconsistently messed up, which is frustrating. Also giving lightening talk at BC C4L. Will share slides when they exist.
 * Rosie: Q for group about core Islandora to find orphan objects if something goes messy (i.e. uploading a book that goes screwy and your orphan objects get scattered all over the place)
 *Discussion*: Suggestion to use Islandora_batch or [this](https://github.com/bondjimbond/islandora_orphaned_objects). Should we ask Brandon to propose that it go through LSAP?
 * Will: Implementing John Greene's work. Might be more pull requests in future. Aiming for IIIF functionality.
