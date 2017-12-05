@@ -15,6 +15,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* Melissa's leave
+   * Agendas & invites
+   * Listserv monitors
 
 ## Interest Group Updates
 
