@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Melissa's leave
    * Agendas & invites
    * Listserv monitors
+   * Update on OAI-ORE harvesting by Theses Canada - MJ
 
 ## Interest Group Updates
 
