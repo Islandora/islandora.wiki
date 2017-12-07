@@ -19,6 +19,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    * Agendas & invites
    * Listserv monitors
 * Update on OAI-ORE harvesting by Theses Canada - MJ
+* Questions:
+  * "What license will DGI's Drupal 8 fork of Islandora be licensed under?"
+  * "Will the community be able to make PRs on DGI's Drupal 8 fork, as in the Drupal 7 version of Islandora?"
 
 ## Interest Group Updates
 
