@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Melissa Anez, Anna St.Onge, Gabriela Mircea, Danny Lamb, Mark Jordan, David Keiser-Clark, Jonathan Green, Rosie Le Faive, Carell Jackimiek, William Panting, Jordan Fields, Bryan Brown
 
 # Agenda
 
