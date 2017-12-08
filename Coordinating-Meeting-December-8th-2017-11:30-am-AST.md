@@ -110,14 +110,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * No new news
 
 ## Round Table
-Rosie: working on ORCID integration - they're going to post an update soon and hopefully lead a demo in the new year
-Mark: nope
-Carell: working to get their servers behind a firewall before year's end
-Will: nope 
-Bryan: working on a spring 2018 initiative to transform IR into a research data repo - stay tuned
-Melissa: you can expect news of new members and committers joining us in the new year - stay tuned
-Danny: nope
-David: update on ISLE
+* Rosie: working on ORCID integration - they're going to post an update soon and hopefully lead a demo in the new year
+* Mark: nope
+* Carell: working to get their servers behind a firewall before year's end
+* Will: nope 
+* Bryan: working on a spring 2018 initiative to transform IR into a research data repo - stay tuned
+* Melissa: you can expect news of new members and committers joining us in the new year - stay tuned
+* Danny: nope
+* David: update on ISLE
 ISLE Updates:
 - Successful ISLE prototype demo (December 1, 2017): view 5-minute video (https://vimeo.com/245777329). This installed complete Islandora 7x installation in 45 minutes.
 - ISLE Steering Committee members successfully tested ISLE on Ubuntu 16.04, MacOSX (CentOS will be next)
@@ -130,13 +130,11 @@ ISLE Updates:
 --- Use ISLE to spin up a full Islandora 7x stack (documentation and friendly ISLE teachers included)
 --- Further improve ISLE documentation
 --- Address questions of how to migrate Islandora 7x to the ISLE framework of Docker containers
-
-Public ISLE Updates Agenda + Notes:
-https://docs.google.com/document/d/1GciJWXOgYXJz4U9SobVjbTa5sgbYJwN2KsLCp8zNwwU/edit#
+Public ISLE Updates Agenda + Notes: https://docs.google.com/document/d/1GciJWXOgYXJz4U9SobVjbTa5sgbYJwN2KsLCp8zNwwU/edit#
 Also planning on hosting a HackDoc in NYC from 12-13 March 2018. Details to come.
 
-Jonathan: nope
-Anna: nope
+* Jonathan: nope
+* Anna: nope
 
 ## Next meeting December 22nd
 * Chair: Gabriela Mircea
