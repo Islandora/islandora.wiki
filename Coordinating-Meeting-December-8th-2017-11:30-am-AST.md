@@ -88,22 +88,58 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
          * Licensing for Drupal remains the same, there's no choice there is only [DPL v plus?] *sorry didn't catch that part accurately
   * "Will the community be able to make PRs on DGI's Drupal 8 fork, as in the Drupal 7 version of Islandora?"
         *  WP: absolutely, DGI is happy to accept pull requests to all our open repos
-[still more to do]
+        *  MJ: we've already opened a number in [REST?]
+  * Who holds the tradmark for Islandora's logo?
+        * Islandora as a term is trademarked but the logo is under copyright and belongs to the Foundation. MJ reports that the Foundation is seeking clarity from UPEI about sorting out the IP re. names/logos in various jurisdictions (CAN, USA etc.)
+
 
 ## Interest Group Updates
 
-* **Documentation IG** (Melissa)
- * **Dev Ops** (Gavin)
-* **Metadata IG** (Rosie)
-* **IR interest group** (Bryan)
-* **Security Interest Group** (Rosie)
+* **Documentation IG** (Melissa) : Nothing to report
+ * **Dev Ops** (Gavin) : Nothing to report
+* **Metadata IG** (Rosie) : The group met two weeks ago to talk about MODS mapping - they're looking at BIBFrame, EAD and how they fit into RDF. Based on discussion with the CLAW group they're going to push for using URIs instead of strings and work in a mode that supports a linked data mentality.
+
+* **IR interest group** (Bryan) - The group is looking at the CORE Next Generation Repository Report which should feed into a series of recommendations for the community. Notes: [[https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2017-11-30.md]]
+
+* **Security Interest Group** (Rosie) - no one on the call had participated in the meeting.
    
 ## CLAW
+ * Danny says they're dangerously close to deprecating CLAW and moving to CLAW Playbook - wrapping up and getting ducks in a row, including documentation about a remote server - can't use outcome of last two community sprints on stuff. They're taking time to delve into Context module to allow users to make choices - trying to move away from Rules a bit. Seth from UN Las Vegas - may be (unofficially) starting a project with CLAW in the new year.
 
 ## Islandora Camps
+* No new news
 
 ## Round Table
+Rosie: working on ORCID integration - they're going to post an update soon and hopefully lead a demo in the new year
+Mark: nope
+Carell: working to get their servers behind a firewall before year's end
+Will: nope 
+Bryan: working on a spring 2018 initiative to transform IR into a research data repo - stay tuned
+Melissa: you can expect news of new members and committers joining us in the new year - stay tuned
+Danny: nope
+David: update on ISLE
+ISLE Updates:
+- Successful ISLE prototype demo (December 1, 2017): view 5-minute video (https://vimeo.com/245777329). This installed complete Islandora 7x installation in 45 minutes.
+- ISLE Steering Committee members successfully tested ISLE on Ubuntu 16.04, MacOSX (CentOS will be next)
+- First Alpha Test institution is Grinnell College began on December 6, 2017
+- Public ISLE Hack/Doc @ METRO (NYC) 
+--- March 12-13 (Mon, Tues,  9:30am-5pm)
+--- Free and Open to Islandora, DLF, HBCU, Code4Lib, etc. communities
+--- Capacity: 35 (pre-registration recommended)
+--- Goals:
+--- Use ISLE to spin up a full Islandora 7x stack (documentation and friendly ISLE teachers included)
+--- Further improve ISLE documentation
+--- Address questions of how to migrate Islandora 7x to the ISLE framework of Docker containers
+
+Public ISLE Updates Agenda + Notes:
+https://docs.google.com/document/d/1GciJWXOgYXJz4U9SobVjbTa5sgbYJwN2KsLCp8zNwwU/edit#
+Also planning on hosting a HackDoc in NYC from 12-13 March 2018. Details to come.
+
+Jonathan: nope
+Anna: nope
 
 ## Next meeting December 22nd
 * Chair: Gabriela Mircea
 * Notes: Kirsta Stapelfeldt
+
+## Meeting ended at 12:00 EST
