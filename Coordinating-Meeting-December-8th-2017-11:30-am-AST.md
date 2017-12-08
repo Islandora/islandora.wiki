@@ -52,7 +52,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * Passed
     * Danni will take it over
 * Islandora Org Chart - styling
-    * Mark J - https://drive.google.com/file/d/0B6EMDAWm-p57T2dCMmx0RWFLYVFvUzY0V3ZDczIwbU9PQ2Fj/view
+    * Mark J - https://drive.google.com/file/d/0B6EMDAWm-p57T2dCMmx0RWFLYVFvUzY0V3ZDczIwbU9PQ2Fj/view SFU approved Tony Liu's time to help improve our rough draft
     * Feedback - TAG a bit lower to represent report; size of circles not representing the power; combination of changing the name to Coordinating Committee and adding TAG - distinguishing from coordination committee; the role of the coordinating committee not representative; this is what we agreed on https://drive.google.com/file/d/0B6EMDAWm-p57VnhxVmdmaFNVd3M/view; visual cue to address the issue of who do I contact about this; If this group is wanting to make some changes, then we can't vote until we work out the required changes; decide on the changes we want
     * Rosie Le Faive - make the TAG bubble look less important than the Coordinating bubble; Mark J - if approved, how do we implement it - suggest a scale
     * TAG bubble smaller and lower it
@@ -68,17 +68,27 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business  
 
 * Melissa's leave
+   * Melissa will be away until 4 June 2018. Dany and Mark J are going to help out and cover off some of her responsibilities while she's away.
    * Agendas & invites
-        * The chair will take the responsabilty for these
+        * Melissa has already created stub agendas in git hub for the next six months
+        * The chair will take the responsibility for population of agendas and ensuring invites go out
         * Anyone in the group can start the call
         * Invites - Melissa will send calendar invites for all the meetings to June
         * Melissa will document voting procedures, so the chair can be clear on how to handle absent members, etc.
    * Listserv monitors
-		
+        * Need volunteers for list-serv monitoring (only about 2-3 messages on average) to approve posts within 24 hours. Mark Jordan, John Green and Anna St.Onge are willing to step forward in this role. Will follow up with Melissa to get that sorted.
+        * Question about general questions that we would not want to distract Dany with. Should be posted to Google Groups or posed to Mark Jordan. Questions for the Islandora Foundation should also be directed to Danny and Mark
+        * Question about the CofC: who is monitoring? Dany. What if the complaint is about Dany? Committee will sort out a contingency plan.
+
+	
 * Update on OAI-ORE harvesting by Theses Canada - MJ
-* Questions:
+        * LAC has been non responsive about the tech specs about harvesting (if you provide the data, we'll comment on it). MJ has been speaking with UofA to start creating a solution. Others interested in joining? Get in touch (Rosie is interested). MJ will open a ticket and proceed from there.
+* Questions (for DGI):
   * "What license will DGI's Drupal 8 fork of Islandora be licensed under?"
+         * Licensing for Drupal remains the same, there's no choice there is only [DPL v plus?] *sorry didn't catch that part accurately
   * "Will the community be able to make PRs on DGI's Drupal 8 fork, as in the Drupal 7 version of Islandora?"
+        *  WP: absolutely, DGI is happy to accept pull requests to all our open repos
+[still more to do]
 
 ## Interest Group Updates
 
