@@ -118,20 +118,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Melissa: you can expect news of new members and committers joining us in the new year - stay tuned
 * Danny: nope
 * David: update on ISLE
-ISLE Updates:
-- Successful ISLE prototype demo (December 1, 2017): view 5-minute video (https://vimeo.com/245777329). This installed complete Islandora 7x installation in 45 minutes.
-- ISLE Steering Committee members successfully tested ISLE on Ubuntu 16.04, MacOSX (CentOS will be next)
-- First Alpha Test institution is Grinnell College began on December 6, 2017
-- Public ISLE Hack/Doc @ METRO (NYC) 
---- March 12-13 (Mon, Tues,  9:30am-5pm)
---- Free and Open to Islandora, DLF, HBCU, Code4Lib, etc. communities
---- Capacity: 35 (pre-registration recommended)
---- Goals:
---- Use ISLE to spin up a full Islandora 7x stack (documentation and friendly ISLE teachers included)
---- Further improve ISLE documentation
---- Address questions of how to migrate Islandora 7x to the ISLE framework of Docker containers
-Public ISLE Updates Agenda + Notes: https://docs.google.com/document/d/1GciJWXOgYXJz4U9SobVjbTa5sgbYJwN2KsLCp8zNwwU/edit#
-Also planning on hosting a HackDoc in NYC from 12-13 March 2018. Details to come.
+    * ISLE Updates:
+       * Successful ISLE prototype demo (December 1, 2017): view 5-minute video (https://vimeo.com/245777329). This installed complete Islandora 7x installation in 45 minutes.
+       * ISLE Steering Committee members successfully tested ISLE on Ubuntu 16.04, MacOSX (CentOS will be next)
+       * First Alpha Test institution is Grinnell College began on December 6, 2017
+       * Public ISLE Hack/Doc @ METRO (NYC) -- March 12-13 (Mon, Tues,  9:30am-5pm). 
+           * Free and Open to Islandora, DLF, HBCU, Code4Lib, etc. communities. Capacity: 35 (pre-registration recommended)
+           * Goals:
+                * Use ISLE to spin up a full Islandora 7x stack (documentation and friendly ISLE teachers included)
+                * Further improve ISLE documentation
+                * Address questions of how to migrate Islandora 7x to the ISLE framework of Docker containers
+       * Public ISLE Updates Agenda + Notes: https://docs.google.com/document/d/1GciJWXOgYXJz4U9SobVjbTa5sgbYJwN2KsLCp8zNwwU/edit#
 
 * Jonathan: nope
 * Anna: nope
