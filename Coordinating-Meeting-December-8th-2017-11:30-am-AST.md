@@ -104,7 +104,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Security Interest Group** (Rosie) - no one on the call had participated in the meeting.
    
 ## CLAW
- * Danny says they're dangerously close to deprecating CLAW and moving to CLAW Playbook - wrapping up and getting ducks in a row, including documentation about a remote server - can't use outcome of last two community sprints on stuff. They're taking time to delve into Context module to allow users to make choices - trying to move away from Rules a bit. Seth from UN Las Vegas - may be (unofficially) starting a project with CLAW in the new year.
+ * Danny says they're dangerously close to deprecating CLAW and moving to CLAW Playbook - wrapping up and getting ducks in a row, including documentation about a remote server - can use outcome of last two community sprints on stuff. They're taking time to delve into Context module to allow users to make choices - trying to move away from Rules a bit. Seth from UN Las Vegas - may be (unofficially) starting a project with CLAW in the new year.
 
 ## Islandora Camps
 * No new news
