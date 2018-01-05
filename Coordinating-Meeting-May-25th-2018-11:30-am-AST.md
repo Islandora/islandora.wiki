@@ -1,5 +1,5 @@
-* Chair: Rosie Le Faive
-* Notes: Mark Baggett
+* Chair: Mark Baggett
+* Notes: Donald Moses
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -29,5 +29,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 ## Next meeting June 8th:
-* Chair: Mark Baggett
-* Notes: Donald Moses
+* Chair: Donald Moses
+* Notes: Melissa Anez
