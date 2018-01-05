@@ -1,5 +1,5 @@
-* Chair: Will Panting
-* Notes: Mark Jordan
+* Chair: Mark Jordan
+* Notes: Gavin Morris/Derek Merleaux
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -29,5 +29,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 ## Next meeting January 19th
-* Chair: Mark Jordan
-* Notes: Gavin Morris/Derek Merleaux
+* Chair: Gavin Morris/Derek Merleaux 
+* Notes: Bryan Brown
