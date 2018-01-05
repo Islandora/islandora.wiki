@@ -31,4 +31,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting January 19th
 * Chair: Mark Jordan
-* Notes: Mark Jordan
+* Notes: Gavin Morris/Derek Merleaux
