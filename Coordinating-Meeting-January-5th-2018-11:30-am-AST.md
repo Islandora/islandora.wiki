@@ -77,7 +77,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
   * Bryan: Looking at running Islandora on AWS.
   * Danny: CLAW: PRs open to integrate Context UI and REST API; has work done on derivative generation; wants to start a sprint early this year; mentioned Google Summmer of Code application. Camps: NTR other than announcing registration for European camp.
-  * David: 1) Williams College is looking at using AWS to deploy Islandora via ISLE 2) holding an upcoming workshop at METRO; 3) ICG Consortium has created an IR working group
+  * David:
+    1. Williams College is looking at using Google Cloud or AWS to deploy Islandora via ISLE; 
+    1. The ICG will be holding an upcoming (open and free) ISLE Hack/Doc at METRO on March 12-13; 
+    1. ICG Consortium has created an IR working group
   * Gavin: NTR
   * Jonathan: NTR
   * Jordan: NTR
