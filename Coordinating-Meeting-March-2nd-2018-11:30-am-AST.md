@@ -1,5 +1,5 @@
-* Chair: Bryan Brown
-* Notes: Jon Green
+* Chair: Jon Green
+* Notes: Jordan Fields
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -29,5 +29,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 ## Next meeting March 16th:
-* Chair: Jon Green
-* Notes: Jordan Fields
+* Chair: Jordan Fields
+* Notes: Kim Pham
