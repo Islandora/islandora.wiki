@@ -1,34 +1,29 @@
 # Coding Standards
 
-The Islandora module follows the [Drupal coding standards](http://drupal.org/coding-standards). This will be tested at commit time by the [coder module](http://drupal.org/project/coder), and/or via Travis when a pull request is initiated. In order to make things easier try to test your code with the coder module before creating a pull request. There are also some great pages on the [Drupal wiki](http://drupal.org/node/147789) about how to setup your favorite IDE to use the Drupal standards.
+The Islandora project follows the [Drupal coding standards](http://drupal.org/coding-standards) for PHP files, which everyone is encouraged to read. Compliance is tested via Travis using CodeSniffer when a pull request is initiated or merged. We will not merge a pull request if Travis finds coding standard errors.
 
-Here are a couple:  
-
-* [Netbeans](http://drupal.org/node/1019816) 
-* [VIM](http://drupal.org/node/29325)
+In order to make things easier, try to test your code with CodeSniffer before creating a pull request. There are also some great pages on the [Drupal wiki](https://www.drupal.org/node/147789#ide) about how to setup your favourite IDE.
 
 Some quick links to various Drupal coding standards:  
 
 * [Javascript](http://drupal.org/node/172169)
-* [PHP](http://drupal.org/coding-standards) which is based on http://pear.php.net/manual/en/standards.php
+* [PHP](http://drupal.org/coding-standards) 
 
-Unfortunately to be consistent this also means using US spelling (e.g., "color" not "colour"). 
+Remember, to be consistent means using US spelling (e.g., "color" not "colour"). 
 
 ## PHP Version
 
-Islandora developers should be using PHP 5.3, in order to ensure that our code will run on CentOS boxes and we follow along with the [minimum version of PHP supported by Drupal](https://www.drupal.org/requirements). Everyone is encouraged to install this older version of PHP on development boxes as there are significant differences between PHP 5.2.x and PHP 5.3.x, and even differences in the 5.2.x line. TODO: Someone should put a guide up on how to install PHP 5.2.5 on Ubuntu and OSX. 
-
-Code that doesn't meet this guideline will not be merged. 
+The minimum supported PHP version for Islandora is 5.3.3, which is loosely in line with the [minimum version of PHP supported by Drupal](https://www.drupal.org/requirements). Code that does not run on PHP 5.3 and greater will not be merged.
 
 ## Module Theming Guidelines
 
-Much can be summed up about the benefits of coding for themers in the document [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) or [Using the theme layer (Drupal 6.x)](http://drupal.org/node/165706) on drupal.org. 
+Much can be summed up about the benefits of coding for themers in the document [Using the theme layer (Drupal 7.x)](http://drupal.org/node/933976) on drupal.org. 
 
 > A well-made Drupal module allows all elements of its presentation to be overridden by the theme of the site on which it is used. In order for this theme layer to be usable, a module must be written to take advantage of it.
 
 **Guidelines to note:**
 
-* Strongly avoid explicitly printing HTML tags by using drupal API calls as much as possible. This will avoid unnecessary container usage, and help ensure your module's output fits with the enabled theme's look-and-feel.
+* Strongly avoid explicitly printing HTML tags by using drupal API calls as much as possible. This will avoid unnecessary container usage, and help ensure your module's output fits with the enabled theme's look-and-feel. Whenever possible, the use of [Drupal render arrays](https://www.drupal.org/docs/7/api/render-arrays/render-arrays-overview) is encouraged.
 * Use theme_table and theme_list functions where they make sense such as admin tables, etc. Otherwise use table/list markup in templates when there is a case for separating presentation from logic, such as search output and collection displays. Not everyone who wants to make simple markup changes to tables/lists is going to be a pro at wrangling pre-process functions, and we should not expect them to. Further reading: http://drupal.org/node/165706 (D6) & http://drupal.org/node/933976 (D7) Examples: [Forum Lists in Drupal Core](https://github.com/drupal/drupal/blob/6.x/modules/forum/forum-list.tpl.php), [Views grid layout](http://drupalcode.org/project/views.git/blob/50247e152a7823f55038e1fedb0fe711f4e82ff9:/theme/views-view-grid.tpl.php), [Island Scholar Solr Tables](https://github.com/rwincewicz/islandora_scholar_upei/blob/master/templates/scholar.tpl.php)
 * When using module css files, name/structure them properly. see [CSS Cleanup](http://drupal.org/node/1089868) (this applies to core and contrib modules)
 
