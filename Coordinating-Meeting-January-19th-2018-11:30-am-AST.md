@@ -41,7 +41,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-January-5th-2018-11:30-am-AST)
-* One thing to update report Mark Jordan asked Board to vote on Org Chart. Voting to be finished early next week. Looks like majority is voting to approve.
+* Mark J. asked Board to vote on Org Chart. Voting to be finished early next week. Looks like majority is voting to approve.
 
 ## New Business
 * None
