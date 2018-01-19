@@ -136,7 +136,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      5. Enabling computations at scale from Hannah Frost at Stamford
       * Mark J. to represent Islandora Community
       * Q: HF is interested in knowing if any islandora implementers are giving out raw data for download?
-      * Q: How do Institutions package up its collections for download by researches e.g. https://github.com/discoverygarden/islandora_zip_download
+      * Q: How do Institutions package up its collections for download by researchers 
+        * https://github.com/discoverygarden/islandora_zip_download (does not require doubling disk size)
         * Mark J. wanted to do it but meant doubling disk size.
         * Discussion and thoughts on how to do this
 
