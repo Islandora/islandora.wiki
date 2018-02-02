@@ -74,6 +74,9 @@ William Panting, Gabriela M, Kim Pham
 
   * ISLE Updates:
    * David K-C:
+     * 3 Alpha Tests currently running (RPI, University of Pittsburgh, Williams)
+     * [Code4Lib ISLE workshop](http://2018.code4lib.org/workshops/isle-islandora-installation-simplified) on Feb 13
+     * ISLE Hack/Doc @ METRO, NYC on March 12-13
    * Gavin Morris working hard at documentation, as well as RPI installation, and University of Pittsburgh installation.
 
 * Anna: nothing to report.
