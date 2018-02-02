@@ -1,4 +1,4 @@
-* Chair: Kim Pham
+* Chair: Kim Pham (Chair starts kype call)
 * Notes: David Keiser-Clark
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
@@ -29,5 +29,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 ## Next meeting April 13th:
-* Chair: David Keiser-Clark
+* Chair: David Keiser-Clark (Chair starts kype call)
 * Notes: Aaron Choate
