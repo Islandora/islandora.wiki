@@ -31,6 +31,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting February 2nd:
+## Next meeting February 16:
 * Chair: Bryan Brown
 * Notes: Jon Green
