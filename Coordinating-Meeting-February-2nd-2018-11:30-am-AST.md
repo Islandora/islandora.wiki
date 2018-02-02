@@ -16,6 +16,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 * Leiden is now officially a collaborator
+* IMLS grant pre-proprosal submitted: "Developing Islandora to be an Equitable Open-Source IR Platform"
 
 ## Interest Group Updates
 
