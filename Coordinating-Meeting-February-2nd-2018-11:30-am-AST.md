@@ -15,7 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Donald's suggestion
 
 ## New Business  
-
+* Leiden is now officially a collaborator
 
 ## Interest Group Updates
 
