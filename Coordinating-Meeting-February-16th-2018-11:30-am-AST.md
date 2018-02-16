@@ -53,3 +53,24 @@ ISLE steering committee working on final punch list
   * I am pleased to share that the ISLE: Islandora Installation Simplified workshop at the Code4Lib preconference went quite well. Our room was filled to capacity with a mix of 15 active viewers and installers, and all were quite engaged in discussion and Q&A. The ISLE installation of Islandora using Docker containers was completed successfully on both Mac and Windows laptops using VMs. We learned a lot through our first public installation walk-through, and also received a live pulse from members in our workshop in regards to hurdles with using or adopting Islandora as the repository at each of their institutions. Processing afterwards was maybe the highlight for me as that helps to inform our next steps.
   * [ISLE Hack/Doc @ METRO](https://islandora-collaboration-group.github.io/icg_information/hack_docs/METRO/), NYC on March 12-13
   * [Registration](https://docs.google.com/forms/d/e/1FAIpQLSdCDs6WESTKNUcPVLeE3fs21M_P48xR6glxqyrv0wnAz-wZYw/viewform) (free + open)
+
+* Conference representation
+  * Could do a blog post when OR proposals get accepted to promote all the Islandora happenings.
+  * Someone should curate islandora_bibliography, or at least give it better promotion
+
+* IG Updates
+  * Documentation IG
+    * Nothing much going on
+  * DevOps IG
+    * Met yesterday, discussed SSL and Djatoka.  Seeing advice or a Djatoka replacement (is Cantaloupe ready?)
+  * MIG
+    * https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2018_02_05.md
+    * Looking into Europeana Data Model or DPLA for compatibility standards even though they don't have all the granularity we might need.
+    * MODS to BIBFrame mapping is out, but has lead to further questions
+    * Natkeeran from UTSC is attempting to make a dcterms metadata profile for CLAW
+    * MODS to MODRDF mapping is still active
+* IR IG
+    * https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2018-01-25.md
+    * Discussed https://www.coar-repositories.org/files/NGR-Final-Formatted-Report-cc.pdf and its potential for CLAW Use Cases
+    * Discussed creative commons licenses on non-cultural materials
+    * [Islandora Datastreams IO](https://docs.google.com/document/d/1CZ9zeawiZ1364-PWNzE4CCEo4MniJiiSN35YII4XHlk/edit?usp=sharing)
