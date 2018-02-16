@@ -7,7 +7,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Danny Lamb
   * Bryan Brown
   * Mark Jordan
-  * Gabriella
+  * Gabriella M
   * David Keiser-Clark
   * Will Panting
   * Gavin Morris
@@ -44,3 +44,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Minutes
 * Not setting a precedent to run islandora.ca by committee
 * Votes during meeting will be totaled and added to email votes
+* Danny will publish the org chart on islandora.ca 
+
+
