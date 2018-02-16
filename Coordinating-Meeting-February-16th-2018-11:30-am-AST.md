@@ -42,10 +42,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Notes: Jordan Fields
 
 ## Minutes
+
 * Email
   * Not setting a precedent to run islandora.ca by committee
   * Votes during meeting will be totaled and added to email votes
   * Danny will publish the org chart on islandora.ca 
+
 * ISLE
   * Three ISLE Alpha tests still running and moving towards completion: RPI, University of Pittsburgh, Williams
 ISLE steering committee working on final punch list
@@ -69,8 +71,25 @@ ISLE steering committee working on final punch list
     * MODS to BIBFrame mapping is out, but has lead to further questions
     * Natkeeran from UTSC is attempting to make a dcterms metadata profile for CLAW
     * MODS to MODRDF mapping is still active
+
 * IR IG
     * https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2018-01-25.md
     * Discussed https://www.coar-repositories.org/files/NGR-Final-Formatted-Report-cc.pdf and its potential for CLAW Use Cases
     * Discussed creative commons licenses on non-cultural materials
     * [Islandora Datastreams IO](https://docs.google.com/document/d/1CZ9zeawiZ1364-PWNzE4CCEo4MniJiiSN35YII4XHlk/edit?usp=sharing)
+
+* Security IG
+    * Discussed use of `exec` throughout codebase
+
+* CLAW
+    * Work moving forward towards flexible metadata profiles in CLAW while still maintaining control over the Solr index
+    * Lots of exciting work using the `context` module to push things that would normally be in code to the UI for our users
+    * CENTOS installation support is moving forward through collaborative community effort.
+
+* Islandora Camps
+    * Several new registrations for iCampEU
+
+* Roundtable
+  * Nothing new for most people
+  * Will: PDF support in [discoverygaren's Drupal 8 port](http://www.discoverygarden.ca/blog/2017/11/3/announcing-drupal-8-islandora-port)
+  * Bryan Brown: Working on keeping metadata in Fedora and binaries in S3 with torrent downloads for large files.
