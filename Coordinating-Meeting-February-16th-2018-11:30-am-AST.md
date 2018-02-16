@@ -4,6 +4,14 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
+  * Danny Lamb
+  * Bryan Brown
+  * Mark Jordan
+  * Gabriella
+  * David Keiser-Clark
+  * Will Panting
+  * Gavin Morris
+  * Rosie LeFaive
 
 # Agenda
 
@@ -32,3 +40,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Next meeting February 16th:
 * Chair: Jon Green (Chair starts kype call)
 * Notes: Jordan Fields
+
+## Minutes
+* Not setting a precedent to run islandora.ca by committee
+* Votes during meeting will be totaled and added to email votes
