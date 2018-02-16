@@ -65,6 +65,7 @@ ISLE steering committee working on final punch list
     * Nothing much going on
   * DevOps IG
     * Met yesterday, discussed SSL and Djatoka.  Seeing advice or a Djatoka replacement (is Cantaloupe ready?)
+      * DGI: We are working close with Cantaloupe on a few critical issues. 
   * MIG
     * https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2018_02_05.md
     * Looking into Europeana Data Model or DPLA for compatibility standards even though they don't have all the granularity we might need.
