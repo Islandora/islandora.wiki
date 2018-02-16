@@ -42,8 +42,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Notes: Jordan Fields
 
 ## Minutes
-* Not setting a precedent to run islandora.ca by committee
-* Votes during meeting will be totaled and added to email votes
-* Danny will publish the org chart on islandora.ca 
+* Email
+  * Not setting a precedent to run islandora.ca by committee
+  * Votes during meeting will be totaled and added to email votes
+  * Danny will publish the org chart on islandora.ca 
+* ISLE
+  * On the downhill slope for Alpha testing
+  * Had a successful workshop at Code4Lib, including people successfully installing!
+  * Upcoming Hack/Doc at Metro
 
 
