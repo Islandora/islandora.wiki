@@ -30,4 +30,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting March 16th:
 * Chair: Jordan Fields (Chair starts kype call)
-* Notes: Kim Pham
+* Notes: Kim Pham can't attend next meeting
