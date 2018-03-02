@@ -3,15 +3,15 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
-Bryan Brown
-David Keiser-Clark
-David Wilcox
-Anna St.Onge
-Jordan Fields
-kim pham
-Mark Jordan
-William Panting
+## Attending: 
+* Bryan Brown
+* David Keiser-Clark
+* David Wilcox
+* Anna St.Onge
+* Jordan Fields
+* kim pham
+* Mark Jordan
+* William Panting
 
 # Agenda
 
@@ -42,9 +42,16 @@ Call for proposals for Halifax closed yesterday. EU camp closes 1 month from yes
 ## Round Table
 
 David Wilcox: Getting started with Fedora Webinars: http://duraspace.org/duraspace-solutions
+
 Bryan Brown: Working to hook up Fedora / Solr on separate EC2 servers
+
 Jordan Fields: (Seeking)[http://marmot.org/announcements/open-position-executive-director] an Executive Director in Colorado. 
-kim pham: CLAW Lunch & Learn (video up)[https://www.youtube.com/watch?v=uC1mujWB30k]. New (release of the Web Annotations module)[https://github.com/digitalutsc/islandora_web_annotations/releases/tag/7.x-1.10] - Feat rich text support for more object types; search integration for video/audio annotations, and easier management of annotations and annotation containers (easier to delete). New release of (OH solution pack)[https://github.com/Islandora-Labs/islandora_solution_pack_oralhistories/releases/tag/v7.x-1.10] - bug fixes, and compatible with 7.x-1.10. Side-by-side viewer is now deprecated. For both modules, a 1h training/support session is offered for installation/training/troubleshooting. Email kim to arrange. 
+
+kim pham: 
+* CLAW Lunch & Learn (video up)[https://www.youtube.com/watch?v=uC1mujWB30k]. 
+* New (release of the Web Annotations module)[https://github.com/digitalutsc/islandora_web_annotations/releases/tag/7.x-1.10] - Feat rich text support for more object types; search integration for video/audio annotations, and easier management of annotations and annotation containers (easier to delete). 
+* New release of (OH solution pack)[https://github.com/Islandora-Labs/islandora_solution_pack_oralhistories/releases/tag/v7.x-1.10] - bug fixes, and compatible with 7.x-1.10. Side-by-side viewer is now deprecated. For both modules, a 1h training/support session is offered for installation/training/troubleshooting. Email kim to arrange. 
+
 Mark Jordan: working on proof-of-concept (CLAW REST Ingester)[https://github.com/mjordan/claw_rest_ingester] - allowing machine-initiated ingest (which may be used in migration, possibly). Which is exciting - CLAW is moving forward. 
 
 ## Next meeting March 16th:
