@@ -45,7 +45,7 @@ David Wilcox: Getting started with Fedora Webinars: http://duraspace.org/duraspa
 
 Bryan Brown: Working to hook up Fedora / Solr on separate EC2 servers
 
-Jordan Fields: (Seeking)[http://marmot.org/announcements/open-position-executive-director] an Executive Director in Colorado. 
+Jordan Fields: [Seeking](http://marmot.org/announcements/open-position-executive-director) an Executive Director in Colorado. 
 
 kim pham: 
 * CLAW Lunch & Learn [video up](https://www.youtube.com/watch?v=uC1mujWB30k). 
