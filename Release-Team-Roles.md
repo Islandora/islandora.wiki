@@ -1,5 +1,5 @@
 ## Release Manager 
-**Duties**: Establishes expected timeline and milestones for the release. Reviews pull requests over a release cycle - flagging items that may constitute architectural changes to the code base, or which may require more substantial code review. The Release Manager will also chair every other Committers Call and participate actively in the management of JIRA tickets, and will attend Roadmap meetings over a release cycle to guide the release schedule. The Release Manager also packages code to be released.
+**Duties**: Establishes expected timeline and milestones for the release. Reviews pull requests over a release cycle - flagging items that may constitute architectural changes to the code base, or which may require more substantial code review. The Release Manager will also chair every other Committers Call and participate actively in the management of JIRA tickets, and will attend Coordinating Committee meetings over a release cycle to guide the release schedule. The Release Manager also packages code to be released.
 
 ## Communication Manager
 **Duties**: Works with the Release Manager to announce release timeline milestones to the community. Reminds volunteers of upcoming deadlines and unfinished tasks. Reports to the Release Manager.
