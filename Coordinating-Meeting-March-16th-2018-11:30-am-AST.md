@@ -36,7 +36,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Minutes
 
-Rosie (chair), Jon G., Danny, Diego (invited guest), David W. David KC, Will, Bryan, Mark (notes)
+Rosie (chair), Jon G., Danny, Diego (invited as Co-Release Manager), David W. David KC, Will, Bryan, Mark (notes)
 
 ## Old Business
 
@@ -46,7 +46,7 @@ Rosie (chair), Jon G., Danny, Diego (invited guest), David W. David KC, Will, Br
 ## New Business  
 
 * Islandora 7.x-1.11 Release (Rosie, Diego)
-  * First release call yesterday, code freeze is X,  release date is X. 
+  * First release call yesterday, code freeze is Mar 30, 2018,  release date is June 1 2018. 
   * [Release announcement](https://groups.google.com/forum/#!topic/islandora/SNtE4k6WjZ4)
   * Some discussion of role of component managers who aren't active. Will confirmed that DGI usually steps in to maintain a module if no one else steps up.
 
