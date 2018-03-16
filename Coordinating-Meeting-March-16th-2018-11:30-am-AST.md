@@ -95,5 +95,5 @@ Rosie (chair), Jon G., Danny, Diego (invited as Co-Release Manager), David W. Da
 * Danny: watch for a series of PRs on CLAW for derivative creation (woot!)
 * Jon: pointed out https://www.lyrasis.org/technology/Documents/ITAV_Interactive_Guidebook.pdf. Mark suggested that the Coordinating Committee should coordinate with the IF Board on reviewing the guidelines as applied to the Islandora community.
 * David W: Some upcoming [code sprints](https://wiki.duraspace.org/display/FF/Alignment+with+Specification+-+2018+Spring+Sprints) to bring Fedora in line with the spec. Also took part in a call on the [Oxford Common Filesystem](https://docs.google.com/document/d/1SQi87Stjo6aFpmDO9KaN9AtGSLuhxB_zF4j5zckIbA4/edit).
-David KC: Hackdoc in NY last week was a [big success](https://islandora-collaboration-group.github.io/icg_information/hack_docs/METRO/). Nice diversity of paricipants.
+* David KC: The [ISLE Hackdoc @ METRO](https://islandora-collaboration-group.github.io/icg_information/hack_docs/METRO/) in NYC last week was a [big success](https://groups.google.com/forum/#!topic/islandora/h4AEkJmrGRw). Nice diversity of participants.
 * Rosie: NTR
