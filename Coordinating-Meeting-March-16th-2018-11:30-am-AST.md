@@ -86,7 +86,12 @@ Rosie (chair), Jon G., Danny, Diego (invited guest), David W. David KC, Will, Br
 ## Round Table
 
 * Will: NTR
-* Mark: Moving forward with IR migration. Mentioned stats modules and thanked Brandon for testing them. Also thanked Bryan for help understanding Scholar. Added later that OR sessions were accepted. List forthcoming.
+* Mark: Moving forward with IR migration. Mentioned stats modules and thanked Brandon for testing them. Also thanked Bryan for help understanding Scholar. Added later that the following Open Repositories sessions were accepted:
+  * No project is an Island: How Islandora developed a community while developing software
+  * Islandora CLAW: Technical Overview
+  * Repository Rodeo
+  * Islandora Outside the Box 
+  * Enabling Computational Access at Scale: Are Repositories Serving Collections-as-Data?
 * Danny: watch for a series of PRs on CLAW for derivative creation (woot!)
 * Jon: pointed out https://www.lyrasis.org/technology/Documents/ITAV_Interactive_Guidebook.pdf. Mark suggested that the Coordinating Committee should coordinate with the IF Board on reviewing the guidelines as applied to the Islandora community.
 * David W: Some upcoming [code sprints](https://wiki.duraspace.org/display/FF/Alignment+with+Specification+-+2018+Spring+Sprints) to bring Fedora in line with the spec. Also took part in a call on the [Oxford Common Filesystem](https://docs.google.com/document/d/1SQi87Stjo6aFpmDO9KaN9AtGSLuhxB_zF4j5zckIbA4/edit).
