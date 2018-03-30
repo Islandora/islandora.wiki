@@ -24,19 +24,21 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   - nothing to report
 
 * **Dev Ops** (Gavin)
- - nothing to report
+  - nothing to report
+
 * **Metadata IG** (Rosie)
- - Jonathan Green shared that a discussion took place on ways to migrate from Islandora 7x to CLAW
+  - Jonathan Green shared that a discussion took place on ways to migrate from Islandora 7x to CLAW
 Drupal 8 module called "Migrate Plus" has potential.
- - Notes from that meeting on this and how to model Drupal 8 data can be found here:
+  - Notes from that meeting on this and how to model Drupal 8 data can be found here:
 [https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2018_03_19.md](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2018_03_19.md)
 * **IR interest group** (Bryan)
- - Critical mass not met. no meeting. 
+  - Critical mass not met. no meeting. 
+
 * **Security Interest Group** (Rosie)
- - Drupal core - Highly critical - Remote Code Execution - SA-CORE-2018-002 (Zero-Day Patch)
- - [https://www.drupal.org/sa-core-2018-002](https://www.drupal.org/sa-core-2018-002)
- - Questions arise of how to better provide this information to our Islandora Community and alert everyone.
- - Recommended that Islandora users subscribe to the Drupal security advisories: [https://www.drupal.org/security](https://www.drupal.org/security)
+  - Drupal core - Highly critical - Remote Code Execution - SA-CORE-2018-002 (Zero-Day Patch)
+  - [https://www.drupal.org/sa-core-2018-002](https://www.drupal.org/sa-core-2018-002)
+  - Questions arise of how to better provide this information to our Islandora Community and alert everyone.
+  - Recommended that Islandora users subscribe to the Drupal security advisories: [https://www.drupal.org/security](https://www.drupal.org/security)
 
    
 ## CLAW
