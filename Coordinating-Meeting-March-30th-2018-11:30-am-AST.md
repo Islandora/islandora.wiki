@@ -22,6 +22,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **Documentation IG** (Gabriela)
  - nothing to report
+
 * **Dev Ops** (Gavin)
  - nothing to report
 * **Metadata IG** (Rosie)
