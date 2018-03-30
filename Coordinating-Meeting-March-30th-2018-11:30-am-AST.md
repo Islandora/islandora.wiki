@@ -35,8 +35,7 @@ Drupal 8 module called "Migrate Plus" has potential.
   - Critical mass not met. no meeting. 
 
 * **Security Interest Group** (Rosie)
-  - Drupal core - Highly critical - Remote Code Execution - SA-CORE-2018-002 (Zero-Day Patch)
-  - [https://www.drupal.org/sa-core-2018-002](https://www.drupal.org/sa-core-2018-002)
+  - Drupal core - Highly critical - Remote Code Execution - SA-CORE-2018-002 (Zero-Day Patch) [https://www.drupal.org/sa-core-2018-002](https://www.drupal.org/sa-core-2018-002)
   - Questions arise of how to better provide this information to our Islandora Community and alert everyone.
   - Recommended that Islandora users subscribe to the Drupal security advisories: [https://www.drupal.org/security](https://www.drupal.org/security)
 
