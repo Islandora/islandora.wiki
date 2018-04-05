@@ -23,6 +23,7 @@ Committers share the following responsibilities:
 * Ensure code contributions are properly licensed
 * Guide and mentor new committers
 * Welcome new contributors, ask people who are contributing without a CLA to sign a CLA, and point them to CONTRIBUTING.md if needed.
+* Be active and contribute to releases when possible
 
 ## Committers
 
