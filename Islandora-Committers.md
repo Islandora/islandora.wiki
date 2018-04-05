@@ -106,7 +106,7 @@ The availability and engagement of individual project committers fluctuates over
 ### Policy
 At any time, a project committer may request to be transitioned to emeritus status by sending an email to the project committers mailing list indicating that intent.
 
-Additionally, if a project committer has not performed any of the defined committer responsibilities in over one year, the Community Manager should email the committer asking if they would like to remain a committer or transition to emeritus status. If no response is received within a four week period, the committer will be transitioned to emeritus status.
+Additionally, if a project committer has not performed any of the [defined committer responsibilities](https://github.com/Islandora/islandora/wiki/Islandora-Committers#responsibilities) in over one year, the Community Manager should email the committer asking if they would like to remain a committer or transition to emeritus status. If no response is received within a four week period, the committer will be transitioned to emeritus status.
 If a project committer transitions to being an emeritus committer, the following actions must be performed:
 - removal of rights on GitHub organizations
 - removal from the project committers mailing list
