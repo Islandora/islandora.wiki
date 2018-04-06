@@ -22,3 +22,24 @@
 - [[LoC transforms]]
 - [[SPARQL-and-ITQL]]
 - [[Content Models]]
+
+### Meeting agendas and notes
+#### Committers' Calls
+
+- [Agendas & notes [islandora.ca]](https://islandora.ca/developers/committers_call)
+
+#### Coordinating Committee Meetings
+
+* [2012 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012)
+* [2013 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013)
+* [2014 Meetings](https://github.com/Islandora/islandora/wiki/2014-Meetings)
+* [2015 Meetings](https://github.com/Islandora/islandora/wiki/2015-Meetings)
+* [2016 Meetings](https://github.com/Islandora/islandora/wiki/2016-Meetings)
+* [2017 Meetings](https://github.com/Islandora/islandora/wiki/2017-Meetings)
+* [2018 Meetings](https://github.com/Islandora/islandora/wiki/2018-Meetings)
+
+### Resources 
+* [Islandora Users Mailing List [google groups]](http://groups.google.com/group/islandora)
+* [Islandora Development Mailing List [google groups]](http://groups.google.com/group/islandora-dev)
+* [Islandora Homepage [islandora.ca]] (http://islandora.ca)
+* [Islandora User Documentation Wiki [duraspace.org]](https://wiki.duraspace.org/display/ISLANDORA/Islandora)
