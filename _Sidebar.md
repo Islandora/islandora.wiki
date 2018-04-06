@@ -37,7 +37,10 @@ Coordinating Committee Meetings
 * [2017 Meetings](https://github.com/Islandora/islandora/wiki/2017-Meetings)
 * [2018 Meetings](https://github.com/Islandora/islandora/wiki/2018-Meetings)
 
-Resources 
+7.x-1.4 release meetings (legacy)
+* [[7x14-Meetings]]
+
+### Resources 
 * [Islandora Users Mailing List [google groups]](http://groups.google.com/group/islandora)
 * [Islandora Development Mailing List [google groups]](http://groups.google.com/group/islandora-dev)
 * [Islandora Homepage [islandora.ca]](http://islandora.ca)
