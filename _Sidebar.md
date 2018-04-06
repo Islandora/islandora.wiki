@@ -6,6 +6,7 @@ Administrative
 - [[Git guidelines and best practices]]
 
 Islandora Code
+- [How to create a pull request](https://github.com/Islandora/islandora/wiki/How-To-Create-A-Pull-Request-(Github-101))
 - [[Working With Fedora Objects Programmatically Via Tuque]]
 - [[Creating and Working With XML Forms]]
 - [[Programming Solution Packs]]
