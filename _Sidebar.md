@@ -1,34 +1,33 @@
 ### Documentation for developers
-#### Administrative
+Administrative
 - [[Contributor License Agreements]]
 - [[Islandora Committers]]
 - [[Islandora Committers Workflow]]
 - [[Git guidelines and best practices]]
 
-#### Islandora Code
+Islandora Code
 - [[Working With Fedora Objects Programmatically Via Tuque]]
 - [[Creating and Working With XML Forms]]
 - [[Programming Solution Packs]]
 - [[Working with Drupal Rules]]
 
-#### Coding Best Practices
+Coding Best Practices
 - [[Developing Tests for Islandora Modules]]
 - [[Coding Standards]]  
 - [[Installing and configuring codesniffer]] 
 - [[How Islandora Code Gets Made]]   
 - [[Windows support]]
 
-#### Reference
+Reference
 - [[LoC transforms]]
 - [[SPARQL-and-ITQL]]
 - [[Content Models]]
 
 ### Meeting agendas and notes
-#### Committers' Calls
+Committers' Calls
+* [Agendas & notes [islandora.ca]](https://islandora.ca/developers/committers_call)
 
-- [Agendas & notes [islandora.ca]](https://islandora.ca/developers/committers_call)
-
-#### Coordinating Committee Meetings
+Coordinating Committee Meetings
 
 * [2012 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012)
 * [2013 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013)
@@ -38,7 +37,7 @@
 * [2017 Meetings](https://github.com/Islandora/islandora/wiki/2017-Meetings)
 * [2018 Meetings](https://github.com/Islandora/islandora/wiki/2018-Meetings)
 
-### Resources 
+Resources 
 * [Islandora Users Mailing List [google groups]](http://groups.google.com/group/islandora)
 * [Islandora Development Mailing List [google groups]](http://groups.google.com/group/islandora-dev)
 * [Islandora Homepage [islandora.ca]](http://islandora.ca)
