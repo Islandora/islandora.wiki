@@ -24,6 +24,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 - [[Creating and Working With XML Forms]]
 - [[Programming Solution Packs]]
 - [[Working with Drupal Rules]]
+- [[Render Arrays in Islandora]]
 
 #### Coding Best Practices
 - [[Developing Tests for Islandora Modules]]
