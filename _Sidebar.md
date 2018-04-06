@@ -41,5 +41,5 @@
 ### Resources 
 * [Islandora Users Mailing List [google groups]](http://groups.google.com/group/islandora)
 * [Islandora Development Mailing List [google groups]](http://groups.google.com/group/islandora-dev)
-* [Islandora Homepage [islandora.ca]] (http://islandora.ca)
+* [Islandora Homepage [islandora.ca]](http://islandora.ca)
 * [Islandora User Documentation Wiki [duraspace.org]](https://wiki.duraspace.org/display/ISLANDORA/Islandora)
