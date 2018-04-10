@@ -5,13 +5,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending: 
 
+* Regrets: Mark Jordan
+
 # Agenda
 
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-30th-2018-11:30-am-AST) 
 
-## New Business  
+## New Business
+
+* [LSAP for Islandora Simple Maps](https://groups.google.com/d/msg/islandora/-YdygYJEzkA/33TLoLcpBwAJ)
 
 
 ## Interest Group Updates
