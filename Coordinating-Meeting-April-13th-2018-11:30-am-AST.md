@@ -17,6 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [LSAP for Islandora Simple Maps](https://groups.google.com/d/msg/islandora/-YdygYJEzkA/33TLoLcpBwAJ)
 
+## Release Update
 
 ## Interest Group Updates
 
