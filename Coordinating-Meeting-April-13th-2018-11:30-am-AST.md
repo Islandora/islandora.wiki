@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending: 
 
-* Regrets: Mark Jordan
+* Regrets: Mark Jordan, Anna St.Onge
 
 # Agenda
 
