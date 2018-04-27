@@ -102,7 +102,7 @@ This meeting will take place using https://zoom.us/j/390949673.
 * Mark 
   * Nothing to report
 * Will 
-  * http://www.discoverygarden.ca/blog/2017/11/3/announcing-drupal-8-islandora-port
+  * http://www.discoverygarden.ca/blog/2017/11/3/announcing-drupal-8-islandora-port the VM has been updated with 4 more ported modules xacml, fits, basic image, large image. Testers welcome.
 * Aaron
   * Nothing to report
 
