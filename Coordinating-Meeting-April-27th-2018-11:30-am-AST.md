@@ -47,12 +47,12 @@ This meeting will take place using https://zoom.us/j/390949673.
 
 ## Notes
 
-####LSAP for Islandora Simple Maps
+#### LSAP for Islandora Simple Maps
 
 * Mark added to get an update.
 * Since Danny is not here.  We'll skip.
 
-####IF now DuraSpace affiliate
+#### IF now DuraSpace affiliate
 * Happened in last two weeks
 * Purpose:  get equitable visibility with Samvera
 * Samvera has had a tighter affiliation with Duraspace
@@ -61,7 +61,7 @@ This meeting will take place using https://zoom.us/j/390949673.
 * We should encourage people to present at conferences. That's not
 
 
-####Interest Groups
+#### Interest Groups
 * Documentation:
   * Nothing to report
 * DevOps
@@ -73,7 +73,7 @@ This meeting will take place using https://zoom.us/j/390949673.
 * Security
   * Nothing to report
 
-####CLAW Update
+#### CLAW Update
 * Media is now in core (as of Drupal 8.5). This, combined with the simplified content modeling, means that we get PDF, audio, video, and binary content as standard Drupal features. However, we still need to complete the derivative creation services we want.
 * Rendering of media can embedded as a View. Using Views within Display Modes is a common pattern in D8. This View encodes logic for filtering what gets rendered (relationships, filters on mimetype, etc.).
 * This means can now use Drupal for file management
@@ -84,11 +84,11 @@ This meeting will take place using https://zoom.us/j/390949673.
     * A possible migration path for 7.x to CLAW might be Migrate Plus.
 * In Drupal, you can limit specific access to certain taxonomies.
 
-####Camps:
+#### Camps:
 * Been doing more promotion with DuraSpace
 * Registrations are low, but working on that to get them up soon.
 
-####Roundtable:
+#### Roundtable:
 * David:
   * ISLE is working through the next set of features they want to build.
   * Working through a new technical spec for high volume ingest (basically, make it work for really large collections)
