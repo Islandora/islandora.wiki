@@ -14,7 +14,8 @@ This meeting will take place using https://zoom.us/j/390949673.
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-13th-2018-11:30-am-AST)
   * LSAP for Islandora Simple Maps
 
-## New Business  
+## New Business
+  * IF is now a DuraSpace affiliate
 
 
 ## Interest Group Updates
