@@ -28,6 +28,7 @@ This meeting will take place using https://zoom.us/j/390949673.
    
 ## CLAW
 * [Notes from the April 25 weekly call](https://github.com/Islandora-CLAW/CLAW/wiki/April-25%2C-2018)
+* Interesting results with Drupal Migrate tools
 
 ## Islandora Camps
 
