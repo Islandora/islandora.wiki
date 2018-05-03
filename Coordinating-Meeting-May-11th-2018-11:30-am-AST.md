@@ -14,8 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business
 
 * LSAP
-  * https://github.com/bondjimbond/islandora_badges-1/tree/creative_commons/modules/rightsstatements
-  * https://github.com/bondjimbond/islandora_badges-1/tree/creative_commons/modules/creative_commons  
+  * [Islandora Rightsstatements](https://github.com/bondjimbond/islandora_badges-1/tree/creative_commons/modules/rightsstatements)
+  * [Islandora Creative Commons](https://github.com/bondjimbond/islandora_badges-1/tree/creative_commons/modules/creative_commons)
 
 
 ## Interest Group Updates
