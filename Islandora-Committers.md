@@ -50,13 +50,18 @@ The following is an alphabetized list of the current Islandora committers:
 | Diego Pino       | Metro.org                          |
 | Paul Pound       | University of Prince Edward Island |
 | Don Richards     | University of Tennessee Knoxville  |
-| Nick Ruest       | York University                    |
 | Alan Stanley     | Agile Humanities                   |
 | Adam Vessey      | discoverygarden inc.               |
 | Brandon Wiegel   | BCELN                              |
 | Jared Whiklo     | University of Manitoba             |
 
+## Committers
 
+The following is an alphabetized list of the prior Islandora committers:
+
+| Name             | Organization                      |
+|------------------|------------------------------------|
+| Nick Ruest       | York University                    |
 
 ## Guidelines for assessing new candidates for committership
 
