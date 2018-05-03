@@ -55,7 +55,7 @@ The following is an alphabetized list of the current Islandora committers:
 | Brandon Wiegel   | BCELN                              |
 | Jared Whiklo     | University of Manitoba             |
 
-## Committers
+## Committers Emeritus
 
 The following is an alphabetized list of the prior Islandora committers:
 
