@@ -79,6 +79,20 @@ Mark J asked about tests for modules undergoing LSAP. Mark will also transfer ow
   * Have been evaluating Drupal "Features", which allows configuration to be exported and reused in other Drupal instances.
   * Hoping to also have a face-to-face meet up just prior to the Halifax Camp. 
 
-### Camps
+### Islandora Camps
 
 * iCamp EU teeshirt has been ordered. Thanks Rosie for the design.
+
+## Round Table
+
+* David Keiser-Clark gave updates on the LASIR project for Islandora 7.x Scholar:
+  * [LASIR](https://github.com/Islandora-Collaboration-Group/LASIR) is a collaborative project—initially created by the Islandora Collaboration Group (ICG) and funded by nine academic institutions and Born-Digital—that is developing a robust suite of Institutional Repository (IR) features within Islandora to enable the platform to be competitive with the top proprietary and open-source IRs currently available. An IR is a type of digital access and preservation system that focuses on institution-generated scholarly content. LASIR will advance Islandora’s position as a versatile, highly attractive, and affordable platform that will be a viable open-source alternative to commercial solutions. LASIR will build upon existing code to further develop these key IR features: 
+    * Search engine optimization (SEO) and Google Scholar integration
+    * Usage stats/impact factor/assessment, including system-generated visualizations of usage/content
+    * Enhanced author profiles for university and college faculty members
+    * A generalized and simplified submission workflow
+    * Facilitated options to contribute to larger disciplinary networks
+    * Complete documentation that is accessible and thorough
+  * Bryan Brown and Joanna DiPasquale are the LASIR technical leads and are soliciting involvement from and representation with the rest of the IR community. LASIR has raised $41,000 in contributed funds to move the project forward for Phase I (June-Sept 2018) which will create visual designs and wireframes for new and enhanced IR features. They will be pursuing Phase II, which is the actual development, from Oct 2018 to Sept 2019. Mark J. suggested keeping the known transition to CLAW in mind so that features that are part of this work are consistent with CLAW's capabilities. A future Phase III would involve refactoring 7x IR features for CLAW. Mark Jordan asked if LASIR is familiar with the COAR Next Gen report and David said yes.
+  * [LASIR Executive Summary](https://docs.google.com/document/d/1iRCOhiLRFoqEF3alOQiLEaK8-IGc1KArWLBMYv8xWEk/edit#)
+* Next_person_here
