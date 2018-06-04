@@ -41,18 +41,21 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Bryan Brown          | Florida State University                                 | :+1:         | :-1:         |
 | Paul Church          | Ryerson University                                       | :+1:         | :-1:         |
 | Aaron Coburn         | Amherst College                                          | :+1:         | :-1:         |
-| Dwayne Collins       |Trent University                                          | :+1:         | :-1:         |
+| Dwayne Collins       | Trent University                                         | :+1:         | :-1:         |
 | Ben Companjen        | Leiden University                                        | :+1:         | :-1:         |     
 | Logan Cox            | University of Oklahoma                                   | :+1:         | :-1:         |
 | nina de jesus        | York University                                          | :+1:         | :+1:         |
 | Josh d'Entremont     | Acadia University                                        | :+1:         | :-1:         |
+| d-r-p                |                                                          | :+1:         | :-1:         |
 | Jordan Dukart        | discoverygarden inc.                                     | :+1:         | :+1:         |
 | Ed Fugikawa          | University of Wyoming                                    | :+1:         | :+1:         |
 | Jonathan Green       | LYRASIS                                                  | :+1:         | :+1:         |
 | Nelson Hart          | discoverygarden inc.                                     | :+1:         | :+1:         |
 | Jonathan Hunt        |                                                          | :+1:         | :-1:         |
 | Mark Jordan          | Simon Fraser University                                  | :+1:         | :+1:         |
+| Nia Kathoni          | University of Guelph                                     | :+1:         | :-1:         |
 | Francis Kayiwa       |                                                          | :+1:         | :-1:         |
+| David Keiser-Clark   | Williams College                                         | :+1:         | :-1:         |
 | Aaron Krebeck        | WRLC                                                     | :+1:         | :-1:         |
 | Danny Lamb           | Islandora Foundation                                     | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                                     | :+1:         | :+1:         |
@@ -65,6 +68,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Althaf Mohamed       | Honeywell                                                | :+1:         | :-1:         |
 | Donald Moses         | UPEI                                                     | :+1:         | :+1:         |
 | Peter Murray         | Index Data                                               | :+1:         | :-1:         |
+| Alexander O'Neill    | UPEI                                                     | :+1:         | :+1:         |
 | Suthira Owlarn       |                                                          | :+1:         | :-1:         |
 | Kim Pham             | University of Toronto Scarborough                        | :+1:         | :+1:         |
 | Diego Pino           | METRO                                                    | :+1:         | :+1:         |
@@ -72,6 +76,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Jonathan Roby        | University of Manitoba                                   | :+1:         | :+1:         |
 | Ben Rosner           | Barnard College                                          | :+1:         | :+1:         |
 | Nick Ruest           | York University                                          | :+1:         | :+1:         |
+| Andrija Sagic        | Milutin Bojic Library                                  | :+1:         | :-1:         |
 | Bethany Seeger       | Amherst College                                          | :+1:         | :-1:         |
 | Adam Soroka          | University of Virginia                                   | :+1:         | :-1:         |
 | Kirsta Stapelfeldt   | University of Toronto Scarborough                        | :+1:         | :+1:         |
