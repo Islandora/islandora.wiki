@@ -10,14 +10,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-25th-2018-11:30-am-AST) 
+* Release updates
 
 ## New Business  
 
+ * Project & Community Manager is back from leave. Any pressing issues for her to attend?
+ * Committers: One List to Rule Them All (or at least, to find them all in one easy place). Can we add a section for CLAW to [this](https://github.com/Islandora/islandora/wiki/Islandora-Committers)?
 
 ## Interest Group Updates
 
-* **Documentation IG** (Gabriela)
- * **Dev Ops** (Gavin)
+* **Documentation IG** (on hiatus)
+ * **Dev Ops** (on hiatus)
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
@@ -25,6 +28,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+
+* iCampEU
+* iCampHRM
 
 ## Round Table
 
