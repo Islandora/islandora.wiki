@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business  
 
  * Project & Community Manager is back from leave. Any pressing issues for her to attend?
+ * Zoom meetings - how to handle security?
  * Committers: One List to Rule Them All (or at least, to find them all in one easy place). Can we add a section for CLAW to [this](https://github.com/Islandora/islandora/wiki/Islandora-Committers)?
 
 ## Interest Group Updates
