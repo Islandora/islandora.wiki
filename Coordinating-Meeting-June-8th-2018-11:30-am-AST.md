@@ -16,14 +16,28 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-25th-2018-11:30-am-AST) 
 * Release updates
+   * postponed by two weeks; a couple of blockers and a few other tasks.
+   * Looks good to go for next Friday
+   * Wonderful work by contributors
+   * Islandora OA-DOI module of Badges replaced by unpaywalled version
+   * JWPLayer also deprecated 
+   * Release Notes will have further details
 
 ## New Business  
 
  * Project & Community Manager is back from leave. Any pressing issues for her to attend?
  * Zoom meetings - how to handle security?
  * Committers: One List to Rule Them All (or at least, to find them all in one easy place). Can we add a section for CLAW to [this](https://github.com/Islandora/islandora/wiki/Islandora-Committers)?
+    * Raises further questions about where these pages should live at all. Referring it to the DIG (if revived).
 * [Microsoft has acquired Github](https://blog.github.com/2018-06-04-github-microsoft/). How does this affect the Islandora community?
+    * May be too early to evaluate how this effects us, but we should keep an eye for changes
 * ["Public Ask" for reviving the Documentation Interest Group](https://docs.google.com/document/d/14RPcbzRS8fwUBj5Pdedjf696rfim21Mn1lhmMQvyf1w/edit#)
+    * Reviving the DIG with specific goals to review, consolidate, and update the documentation.
+    * Current docs are in several places, several formats, multiple logins etc.
+    * Good opportunity for participation from new community members
+    * CC members should take the 'ask' back to their home teams to see if people with appropriate skills can join up
+    * Looking at the difference between wikis and readmes. GitHub versus Confluence, etc.
+    * Mark B will reach out to the existing convenors
 
 ## Interest Group Updates
 
@@ -38,9 +52,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora Camps
 
 * iCampEU
+  * all a go
 * iCampHRM
+  * needs more people
 * Islandoracon 2019
-
+  * EOI call soon
+  * Melissa will seek volunteers for a planning committee at the next CC meeting
 ## Round Table
 
 ## Next meeting June 22nd:
