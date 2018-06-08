@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+* Attending: Donald Moses, Melissa Anez (left at 12:30), Danny Lamb, David Keiser-Clark, Brandon Cole, Wilhelmina Randtke, Rosie Le Faive, Mark Baggett, Will Panting, Anna St. Onge
 
 # Agenda
 
