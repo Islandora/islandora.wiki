@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  * Zoom meetings - how to handle security?
  * Committers: One List to Rule Them All (or at least, to find them all in one easy place). Can we add a section for CLAW to [this](https://github.com/Islandora/islandora/wiki/Islandora-Committers)?
 * [Microsoft has acquired Github](https://blog.github.com/2018-06-04-github-microsoft/). How does this affect the Islandora community?
+* ["Public Ask" for reviving the Documentation Interest Group](https://docs.google.com/document/d/14RPcbzRS8fwUBj5Pdedjf696rfim21Mn1lhmMQvyf1w/edit#)
 
 ## Interest Group Updates
 
