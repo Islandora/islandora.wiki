@@ -7,7 +7,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
-# Welcome New Members
+## Welcome New Members
 
 * Brandon Cole - Marmot
 * Wilhelmina Randtke - FLVC
