@@ -32,22 +32,30 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Microsoft has acquired Github](https://blog.github.com/2018-06-04-github-microsoft/). How does this affect the Islandora community?
     * May be too early to evaluate how this effects us, but we should keep an eye for changes
 * ["Public Ask" for reviving the Documentation Interest Group](https://docs.google.com/document/d/14RPcbzRS8fwUBj5Pdedjf696rfim21Mn1lhmMQvyf1w/edit#)
-    * Reviving the DIG with specific goals to review, consolidate, and update the documentation.
+    * Reviving the DIG with specific goals to review, consolidate, and update the documentation?
     * Current docs are in several places, several formats, multiple logins etc.
     * Good opportunity for participation from new community members
     * CC members should take the 'ask' back to their home teams to see if people with appropriate skills can join up
     * Looking at the difference between wikis and readmes. GitHub versus Confluence, etc.
     * Mark B will reach out to the existing convenors
+    * A subgroup of Coordinating committee will diagnose what the problem is, choose a direction, then we will pass it back to the DIG 
+    * Documentation "Working group" with a clear, finite goal. 
+    * How will this impact CLAW workflow? MkDocs is being used, and allows tech + user documentation in the same place. Requires some git knowledge, which may help bring devs/documenters into the fold.
+    
 
 ## Interest Group Updates
 
 * **Documentation IG** (on hiatus)
  * **Dev Ops** (on hiatus)
-* **Metadata IG** (Rosie)
-* **IR interest group** (Bryan)
+* **Metadata IG** (Rosie) - haven't met
+* **IR interest group** (Bryan) - David Keiser-Clark gave an update on LASIR - https://github.com/Islandora-Collaboration-Group/LASIR
 * **Security Interest Group** (Rosie)
    
 ## CLAW
+
+* Content modelling pulls have just gone through
+* OR Demo video: https://www.youtube.com/watch?v=hCpktVpfCiw 
+* Challenge updating the Installer, because of supporting PHP 5.6. Slated to ditch PHP 5.6. .
 
 ## Islandora Camps
 
