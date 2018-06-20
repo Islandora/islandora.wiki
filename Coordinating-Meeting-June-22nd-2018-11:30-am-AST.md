@@ -17,8 +17,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora 7.x-1.11 Release 
 * ["Public Ask" for reviving the Documentation Interest Group](https://docs.google.com/document/d/14RPcbzRS8fwUBj5Pdedjf696rfim21Mn1lhmMQvyf1w/edit#)
 
-## New Business  
-
+## New Business 
+ 
+* Islandoracon 2019 Planning Committee
 
 ## Interest Group Updates
 
