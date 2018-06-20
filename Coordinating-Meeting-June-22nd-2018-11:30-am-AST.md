@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-June-8th-2018-11:30-am-AST) 
 * Islandora 7.x-1.11 Release 
+* ["Public Ask" for reviving the Documentation Interest Group](https://docs.google.com/document/d/14RPcbzRS8fwUBj5Pdedjf696rfim21Mn1lhmMQvyf1w/edit#)
 
 ## New Business  
 
