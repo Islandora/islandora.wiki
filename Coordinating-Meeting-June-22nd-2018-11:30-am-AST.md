@@ -58,7 +58,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## CLAW:
 
-Mark reported on the UPEI CANARIE application and its potential to boost CLAW development. Danny mentioned some recent work on the CLAW installer. He also said that he's planning a community sprint on migrations as soon as he finishes up the basic Flysystem work that will allow better integration between Drupal and Fedora. "This is going to add quite a bit of Wow factor to Islandora."
+* Mark reported on the UPEI CANARIE application and its potential to boost CLAW development.
+* Danny mentioned some recent work on the CLAW installer.
+* He also said that he's planning a community sprint on migrations as soon as he finishes up the basic Flysystem work that will allow better integration between Drupal and Fedora. "This is going to add quite a bit of Wow factor to Islandora."
 
 ## Camps
 
