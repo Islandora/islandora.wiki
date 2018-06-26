@@ -13,6 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* Islandoracon 2019 Planning Committee
 
 ## Interest Group Updates
 
@@ -28,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting July 6
+## Next meeting July 20
 * Chair: David Wilcox
 * Notes: Anna St. Onge
 
