@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandoracon 2019 Planning Committee
 * [Draft](https://docs.google.com/document/d/1cFBPFkWsvdJN7p4vAzkZ4D_tq65I9Z7czZE8TXXWWsU/) Strategic Goals 2018/2019
+* Upcoming Islandora Foundation AGM - report needed ([here's](https://docs.google.com/document/d/15Jb0J1L0Bosn5CbFM_7gMOJNI_LD1AiXtlkYz-qHet0/edit) last year's)
 
 ## Interest Group Updates
 
@@ -27,6 +28,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+
+* iCampEU
+* iCampHRM
+* 3rd 2018 camp?
 
 ## Round Table
 
