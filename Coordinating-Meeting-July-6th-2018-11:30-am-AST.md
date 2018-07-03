@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business  
 
 * Islandoracon 2019 Planning Committee
+* [Draft](https://docs.google.com/document/d/1cFBPFkWsvdJN7p4vAzkZ4D_tq65I9Z7czZE8TXXWWsU/) Strategic Goals 2018/2019
 
 ## Interest Group Updates
 
