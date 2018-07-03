@@ -29,6 +29,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting August 17
 * Chair: Will Panting
-* Notes: 
+* Notes: Mark Jordan
 
 # Minutes
