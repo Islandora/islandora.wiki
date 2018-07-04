@@ -27,7 +27,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting August 31
+## Next meeting Sept 14
 * Chair: Gavin or Derek
 * Notes: Bryan Brown
 
