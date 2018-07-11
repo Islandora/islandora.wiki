@@ -6,6 +6,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Catalyst.Net                                             |              | :+1:         |
 |                      | Canadian Writing Research Collaboratory                  |              | :+1:         |
 |                      | Common Media/Born-Digital                                |              | :+1:         |
+|                      | David Thorne, Ltd.                                       |              | :+1:         |
 |                      | discoverygarden inc.                                     |              | :+1:         |
 |                      | Leiden University Library                                |              | :+1:         |
 |                      | Louisiana State University                               |              | :+1:         |
@@ -81,7 +82,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Adam Soroka          | University of Virginia                                   | :+1:         | :-1:         |
 | Kirsta Stapelfeldt   | University of Toronto Scarborough                        | :+1:         | :+1:         |
 | Yamil Suarez         | Berklee College of Music                                 | :+1:         | :-1:         |
-| David Thorne         |                                                          | :+1:         | :-1:         |
+| David Thorne         | David Thorne Ltd.                                        | :+1:         | :+1:         |
 | Paul Trilsbeek       | Max Planck Institute for Psycholinguistics               | :+1:         | :-1:         |
 | Frits van Latum      | TU Delft Library                                         | :+1:         | :-1:         |
 | Andy Wagner          | University of Toronto                                    | :+1:         | :-1:         |
