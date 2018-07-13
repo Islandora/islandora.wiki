@@ -11,6 +11,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-July-6th-2018-11:30-am-AST)
 * LSAP - Islandora Dev 101 approved
+   * Next steps
+* Islandoracon 2019 Planning Committee
+   * Volunteers?
+* [Draft](https://docs.google.com/document/d/1cFBPFkWsvdJN7p4vAzkZ4D_tq65I9Z7czZE8TXXWWsU/) Strategic Goals 2018/2019
+   * Comments?
+* Upcoming Islandora Foundation AGM - report needed ([here's](https://docs.google.com/document/d/15Jb0J1L0Bosn5CbFM_7gMOJNI_LD1AiXtlkYz-qHet0/edit) last year's)
+   * Volunteers?
+
 
 ## New Business  
 
@@ -19,7 +27,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Interest Group Updates
 
 * **Documentation IG** (hiatus?)
- * **Dev Ops** (hiatus)
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
