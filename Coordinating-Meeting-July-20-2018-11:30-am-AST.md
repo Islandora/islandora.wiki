@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Attending: 
     - Jonathan Green 🌟 
-    - Janice
+    - Janice Banser
     - Mark Jordan
     - Martha
     - Aaron Choate
