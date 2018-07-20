@@ -68,5 +68,19 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     - https://islandora.ca/content/establishing-islandora-interest-groups
  - Interest group updates: 
     - DIG (documentation interest group) has not met recently. 
-    - 
+        - Some coordination around getting meetings restarted for this group.
+    - MIG (metadata interest group) 
+        - No one here to report from this group. 
+        - Some movement forward in incremental improvement for mappings. 
+        - Preparing for the CLAW sprint. 
+    - IRIG (IR interest group)
+        - Nothing to report. No one to report from this group.
+    - SIG (security interest group)
+        - Nothing to report from this group.
+ - CLAW 
+   - This is the first Islandora camp where CLAW is being covered during the Admin track.
+   - Danny Lamb is also covering CLAW in the dev track for the Islandora camp. 
+      - Presentation is here: https://docs.google.com/presentation/d/1Qlb08lGvxYPQUmGfsquJgQspLHIESuckAG_PYWHjeng
+ - Islandora Camp
+   - Interesting in having another camp in the Southern US this year.
     
