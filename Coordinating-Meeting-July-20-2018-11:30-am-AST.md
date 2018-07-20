@@ -95,4 +95,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
      - Florida DPLA group released metadata guidelines
      - Working on remediating metadata that already exists
      - Consortium has been restructured so they have a focus quarterly
-   - 
+   - Aaron:
+     - Started using Islandora to ingest production content
+     - Still a couple more features to add
+     - System launched and being used in production
+     - Moving forward with Mellon grant to update a collection to CLAW
+       - Developer working on paged content
+   - Martha: 
+     - ISLE presentation happening at DLF
+   - Jonathan: 
+     - Discussions about hosting CLAW.
