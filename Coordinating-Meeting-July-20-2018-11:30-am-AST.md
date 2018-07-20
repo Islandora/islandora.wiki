@@ -10,7 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     - Martha
     - Aaron
     - Carolyn Moritz
-    - Gavin
+    - Gavin Morris
     - Wei Xuan
     - Will Panting
     - W Randtke
@@ -52,4 +52,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Notes: Will Panting
 
 # Minutes
- - Mark J is being replaced by Janice from SFU for the foreseeable future.
+ - Mark J is being replaced on Coordinating Committee by Janice from SFU for the foreseeable future.
+ - No comments on previous meeting. 
+ - If anyone is interested in Islandoracon planning committee, please contact Melissa. 
+ - Feedback on strategic goals:
+    - Please contact with comments. 
+    - Needs to be submitted before annual general meeting. 
+    
