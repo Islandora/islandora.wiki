@@ -81,6 +81,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    - This is the first Islandora camp where CLAW is being covered during the Admin track.
    - Danny Lamb is also covering CLAW in the dev track for the Islandora camp. 
       - Presentation is here: https://docs.google.com/presentation/d/1Qlb08lGvxYPQUmGfsquJgQspLHIESuckAG_PYWHjeng
- - Islandora Camp
+ - Islandora Camps
    - Interesting in having another camp in the Southern US this year.
+   - Halifax camp is ongoing today. 
+ - Roundtable
+   - Mark J: 
+     - SFU is busy migrating their IR to Islandora. 
+     - They are using parts of scholar, but not the whole scholar suit of modules. 
+     - Module Mark has been working on: https://github.com/mjordan/islandora_change_cmodel
+     - Migration has brought about idea of uncoupling scholar modules from IR Cmodels.
+     
     
