@@ -1,9 +1,19 @@
-* Chair: David Wilcox (Mark Jordan?)
-* Notes: Anna St. Onge
+* Chair: Mark Jordan
+* Notes: Jonathan Green
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
+    - Jonathan Green 🌟 
+    - Janice
+    - Mark Jordan
+    - Martha
+    - Aaron
+    - Carolyn Moritz
+    - Gavin
+    - Wei Xuan
+    - Will Panting
+    - W Randtke
 
 # Agenda
 
@@ -42,3 +52,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Notes: Will Panting
 
 # Minutes
+ - Mark J is being replaced by Janice from SFU for the foreseeable future.
