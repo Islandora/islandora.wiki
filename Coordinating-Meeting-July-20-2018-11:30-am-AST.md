@@ -86,9 +86,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    - Halifax camp is ongoing today. 
  - Roundtable
    - Mark J: 
-     - SFU is busy migrating their IR to Islandora. 
-     - They are using parts of scholar, but not the whole scholar suit of modules. 
+     - SFU is busy migrating their IR to Islandora
+     - They are using parts of scholar, but not the whole scholar suit of modules
      - Module Mark has been working on: https://github.com/mjordan/islandora_change_cmodel
-     - Migration has brought about idea of uncoupling scholar modules from IR Cmodels.
-     
-    
+     - Migration has brought about idea of uncoupling scholar modules from IR Cmodels
+     - https://jira.duraspace.org/browse/ISLANDORA-2262
+   - Wilhemina: 
+     - Florida DPLA group released metadata guidelines
+     - Working on remediating metadata that already exists
+     - Consortium has been restructured so they have a focus quarterly
+   - 
