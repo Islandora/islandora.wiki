@@ -58,4 +58,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  - Feedback on strategic goals:
     - Please contact with comments. 
     - Needs to be submitted before annual general meeting. 
+ - Volunteers needed for AGM Report subgroup. 
+    - Please contact Melissa if you are interested. 
+ - ISLE Interest Group Update:
+    - Small but growing group of people interested in the ISLE project. 
+    - Started a google group for ISLE project, from project updates to project troubleshooting. 
+    - Interest group is interested in trying to work with the rest of the Islandora community in a way that people can work with. 
+    - Group needs a terms of reference to be written, basically a summary of what was presented.
     
