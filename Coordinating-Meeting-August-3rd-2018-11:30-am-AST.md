@@ -24,6 +24,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+* Last iCamp of 2018 is...
 
 ## Round Table
 
