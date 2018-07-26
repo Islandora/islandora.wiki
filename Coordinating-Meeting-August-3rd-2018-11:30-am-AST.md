@@ -27,7 +27,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
 * iCampHRM
-* Last iCamp of 2018 is...
+* Last iCamp of 2018 is... [San Diego!](https://islandora.ca/camps/ca2018)
 
 ## Round Table
 
