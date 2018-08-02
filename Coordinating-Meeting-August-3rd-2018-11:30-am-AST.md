@@ -10,6 +10,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-July-20-2018-11:30-am-AST) 
+* Upcoming Islandora Foundation AGM - report needed ([here's](https://docs.google.com/document/d/15Jb0J1L0Bosn5CbFM_7gMOJNI_LD1AiXtlkYz-qHet0/edit) last year's)
+   * Volunteers?
+* Islandoracon 2019 Planning Committee
+   * Volunteers?
+* ISLE Interest group
 
 ## New Business  
 
