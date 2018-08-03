@@ -43,13 +43,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 # Minutes
 
 ## Attending:
-
-* William Panting
+ 
+* William Panting (notes)
 * Melissa Anez
-* Janice
+* Janice Banser
 * Jonathan Green
 * Mark Jordan
-* Rosie Le Faive
+* Rosie Le Faive (chair)
 * Wilhelmina Randtke
 * Daniel
 * Brian Brown
