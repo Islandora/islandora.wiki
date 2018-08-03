@@ -44,16 +44,16 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Attending:
 
-William Panting
-Melissa Anez
-Janice
-Jonathan Green
-Mark Jordan
-Rosie Le Faive
-Wilhelmina Randtke
-Daniel
-Brian Brown
-Wei Xuan
+* William Panting
+* Melissa Anez
+* Janice
+* Jonathan Green
+* Mark Jordan
+* Rosie Le Faive
+* Wilhelmina Randtke
+* Daniel
+* Brian Brown
+* Wei Xuan
 
 ## Old Business
 
