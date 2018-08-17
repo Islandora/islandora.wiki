@@ -50,7 +50,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-August-3rd-2018-11:30-am-AST) 
 * AGM report - [draft for review](https://docs.google.com/document/d/1v_otFUz0sC_KsWVxf5aS7L4xUB6-EDY3xqyKLzgVVMc)
- * Please review and comments until the middle of next week. Final copy to be sent out August 27th.
+     * Please review and comments until the middle of next week. Final copy to be sent out August 27th.
 
 ## New Business 
  
