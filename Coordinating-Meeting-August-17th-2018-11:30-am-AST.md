@@ -75,6 +75,7 @@ And newly-named google group is [here](https://groups.google.com/forum/#!forum/i
    * [Registration](https://islandora.ca/camps/ca2018) is open
    * [CFP](https://islandora.ca/content/icamp-ca-call-proposals) is open too
 * Islandoracon
+   * Still nailing down exact dates before making announcement
 
 ## Round Table
 * Melissa: Islandora Foundation [newsletter](https://islandora.ca/newsletter) is back and going montlhy
