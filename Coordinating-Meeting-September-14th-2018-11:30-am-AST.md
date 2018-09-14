@@ -72,6 +72,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Last meeting notes: https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2018-08-23.md
   * Mark Jordan did a presentation about SFU's IR migration
 
+* **Security interest group** (Don)
+  * Last meeting notes: https://docs.google.com/document/d/1qTfLeLtBdkhfshJ74BB6PgaxbytVgvAvFTKmEDI3p84/
+  * Still reviewing and working on [ISLANDORA-1999](https://jira.duraspace.org/browse/ISLANDORA-1999)
+  * Reviewed and commented on [ISLANDORA-2045](https://jira.duraspace.org/browse/ISLANDORA-2045) and [ISLANDORA-1873](https://jira.duraspace.org/browse/ISLANDORA-1873)
+
 ## CLAW
 * Finishing up migration issues leftover from the sprint
 * Updating deployment and testing features with Drupal 8.6
