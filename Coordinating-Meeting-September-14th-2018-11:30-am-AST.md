@@ -7,6 +7,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
+## Welcome new members
+
+* Don Richards (UTK)
+
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-August-31st-2018-11:30-am-AST) 
