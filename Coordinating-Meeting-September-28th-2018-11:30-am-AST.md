@@ -42,17 +42,17 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Attendees
 
-Melissa Anez
-Bryan Brown (Chair)
-Daniel Lamb
-Janice Banser
-David Wilcox 
-Don Richards
-Marcus Barnes
-Rosie LeFave
-Wilhelmina Randtke
-Will Panting
-Gavin Morris (Notetaker)
+* Melissa Anez
+* Bryan Brown (Chair)
+* Daniel Lamb
+* Janice Banser
+* David Wilcox 
+* Don Richards
+* Marcus Barnes
+* Rosie LeFave
+* Wilhelmina Randtke
+* Will Panting
+* Gavin Morris (Notetaker)
 
 * Apologies in advance if I slaughtered the spelling of your name. Zoom doesn't display everything. 
 
@@ -132,8 +132,10 @@ Islandora 7.x-1.12
     * There are DPLA-like challenges to normalizing metadata which is non trivial. 
   * Discussed integrations from pulling or pushing from an external source e.g. SSRN. 
   * Discussed Google's new neat dataset search tool like Google Scholar but only for datasets. Reviewing their shared information about how to put structured data so the Google crawler will index it. 
-    * [https://toolbox.google.com/datasetsearch](https://toolbox.google.com/datasetsearch)     * [https://developers.google.com/search/docs/data-types/dataset](https://developers.google.com/search/docs/data-types/dataset)
+    * [https://toolbox.google.com/datasetsearch](https://toolbox.google.com/datasetsearch) 
+    * [https://developers.google.com/search/docs/data-types/dataset](https://developers.google.com/search/docs/data-types/dataset)
     * [https://www.blog.google/products/search/making-it-easier-discover-datasets/](https://www.blog.google/products/search/making-it-easier-discover-datasets/) 
+
 ### Security Interest Group (Rosie)
 
 * No new updates. Still working on 1999.
@@ -156,7 +158,7 @@ Islandora 7.x-1.12
 
   * Once 7.x.12 is out then switching to working on CLAW release. 
 
-  * [Technical Roadmap](https://docs.google.com/document/d/1zQb-XTAcVTdrY7MCuoP1BbKsZgSZIbjjmYr1POKaI_s/edit?usp=sharing)currently available for community comments and review.  
+  * [Technical Roadmap](https://docs.google.com/document/d/1zQb-XTAcVTdrY7MCuoP1BbKsZgSZIbjjmYr1POKaI_s/edit?usp=sharing) currently available for community comments and review.  
   * Boatload of [Github issues](https://github.com/Islandora-CLAW/CLAW/issues?q=is%3Aissue+is%3Aopen+label%3ARoadmap) that correspond. 
 
   * Top of list is migrations with needed examples and further documentation. 
