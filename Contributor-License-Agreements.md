@@ -67,6 +67,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Matthew Miguez       | Florida State University                                 | :+1:         | :-1:         |
 | Ashok Modi           |                                                          | :+1:         | :-1:         |
 | Althaf Mohamed       | Honeywell                                                | :+1:         | :-1:         |
+| Michael Mohkamkar    | Florida State University                                 | :+1:         | :-1:         |
 | Donald Moses         | UPEI                                                     | :+1:         | :+1:         |
 | Peter Murray         | Index Data                                               | :+1:         | :-1:         |
 | Alexander O'Neill    | UPEI                                                     | :+1:         | :+1:         |
