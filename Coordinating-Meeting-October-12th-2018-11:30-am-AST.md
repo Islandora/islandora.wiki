@@ -14,6 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* IF Newsletter next week - any updates to include?
+
 ## Interest Group Updates
 
 * **Documentation IG** (hiatus?)
