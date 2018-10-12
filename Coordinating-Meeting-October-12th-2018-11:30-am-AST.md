@@ -9,7 +9,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-September-28th-2018-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-September-28th-2018-11:30-am-AST)
+* 7.x-1.12
 
 ## New Business  
 
@@ -20,6 +21,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
+* **ISLE Interest Group**
    
 ## CLAW
 
