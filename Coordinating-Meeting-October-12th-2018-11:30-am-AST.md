@@ -25,6 +25,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
 
+* iCampCA
+* iCampEU
+* Islandoracon
+
 ## Round Table
 
 ## Next meeting October 26
