@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-October-12th-2018-11:30-am-AST) 
+* 7.x-1.12 update
 
 ## New Business  
 
@@ -24,6 +25,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+
+* iCampCA
+* Islandoracon
 
 ## Round Table
 
