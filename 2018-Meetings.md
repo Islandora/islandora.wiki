@@ -23,7 +23,9 @@
 * [October 12](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-October-12th-2018-11:30-am-AST)
 * [October 26](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-October-26th-2018-11:30-am-AST)
 * [November 9](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-9th-2018-11:30-am-AST)
- 
+* [November 23](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-23rd-2018-11:30-am-AST)
+* [December 7]https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-7th-2018-11:30-am-AST)
+* [December 21](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-21st-2018-11:30-am-AST)
 
 
 # Islandora Technical Advisory Group
