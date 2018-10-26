@@ -11,6 +11,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-October-12th-2018-11:30-am-AST) 
 * 7.x-1.12 update
+  * need a few more Testers and Documenters
 
 ## New Business  
 
