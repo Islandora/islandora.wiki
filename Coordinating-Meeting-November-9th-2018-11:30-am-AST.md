@@ -52,7 +52,12 @@ The MIG continues to work through the mapping and is meeting again next week.  L
 
 ## ISLE Update
 
-Version 1.1 is due for public release before American Thanksgiving.  Going through a final documentation run before release.  Link to presentation from DLF: https://dlfforum2018.sched.com/event/FVCs/t6d-platform-updates  Received a grant from the Mellon Foundation for ISLE phase 2.  Amherst is joining ISLE: https://digitalcollections.wordpress.amherst.edu/2018/10/12/no-college-is-an-island-amherst-college-chooses-islandora/
+* The Andrew W. Mellon Foundation has awarded a $153,000 grant to the [Islandora Collaboration Group](https://islandora-collaboration-group.github.io/) (ICG) to create “Islandora for All: Extending the Open-Source Platform to Include Broad Scale Institutional Repository Appeal and High-Performance Scalability”. This grant funds Phase II for both the ISLE and LASIR projects.
+* ISLE Version 1.1 is due for public release before American Thanksgiving (Nov 25).  Going through a final documentation run before release, and will include updated documentation.
+* LASIR: for Task 1 objective, we will be enhancing SEO by including this [Jira ticket](https://jira.duraspace.org/browse/ISLANDORA-2262) that has been outstanding in the community (we’ve interpreted that as an in general call to help optimize the Islandora Google Scholar submodule, leading to better SEO). Other tasks have been proceeding well as well, and we're really trying to keep an eye out for building on work that was already done, and meeting community need and our needs.
+* ISLE being added as installation method for Islandora (production, development, laptop) (end of Nov)
+* [Islandora for All presentation at DLF](https://dlfforum2018.sched.com/event/FVCs/t6d-platform-updates)
+* The ICG is excited that Amherst College has joined the ICG. (Este Pope wrote this post: [No college is an island: Amherst College chooses Islandora](https://digitalcollections.wordpress.amherst.edu/2018/10/12/no-college-is-an-island-amherst-college-chooses-islandora/)
 
 ## LASIR Update
 Looking to upgrade SEO for IR and work through long-standing JIRA tickets for scholar: https://jira.duraspace.org/browse/ISLANDORA-2262
