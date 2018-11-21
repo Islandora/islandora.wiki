@@ -7,11 +7,18 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
+## Welcome to new member: Jeff Rubin
+
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-9th-2018-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-9th-2018-11:30-am-AST)
+* 7.x-1.12 Release update 
 
 ## New Business  
+
+* New LSAP: [Islandora Usage Stats Charts](https://github.com/mjordan/islandora_usage_stats_charts)
+   * Looking to go to Labs
+   * [Google post](https://groups.google.com/d/msg/islandora/2Ghksx-33kc/8TSoMRGOCQAJ)
 
 ## Interest Group Updates
 
@@ -26,6 +33,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
 
+* iCampCA
+* Islandoracon
 
 ## Round Table
 
