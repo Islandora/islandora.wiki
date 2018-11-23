@@ -69,10 +69,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     * What to do with subject headings, when lots of sub-headings that relate to each other
   * IR interest group (Bryan)
     * [Agenda](https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2018-11-15.md)
-   * Danny talked about openAIRE Dublin Core based metadata can be exposed via oai-pmh. Discussed adding to CLAW
-   * Don Richards demo of UTK browser testing tool
-
-  * ISLE Interest Group
+    * Danny talked about openAIRE Dublin Core based metadata can be exposed via oai-pmh. Discussed adding to CLAW
+    * Don Richards demo of UTK browser testing tool
+ * ISLE Interest Group
    * Melissa - shared [news release](https://communications.williams.edu/news-releases/10_30_2018_islandora/)
 
 ## CLAW
