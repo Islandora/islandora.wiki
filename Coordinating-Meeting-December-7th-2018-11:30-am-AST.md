@@ -19,8 +19,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Interest Group Updates
 
-* **Documentation IG** (hiatus?)
- * **Dev Ops** (hiatus)
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Rosie)
@@ -29,6 +27,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+
+* iCampEU
+* Islandoracon
 
 
 ## Round Table
