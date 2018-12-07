@@ -37,7 +37,7 @@ Welcome new member: Mike Kemezis (UConn)
 ## Round Table
 
 ## Next meeting December 21
-* Chair: Brad Spry
+* Chair: ~~Brad Spry~~ Vacation starting December 14th.  Please put me down for meetings in the New Year!
 * Notes: Rosie Le Faive
 
 # Minutes
