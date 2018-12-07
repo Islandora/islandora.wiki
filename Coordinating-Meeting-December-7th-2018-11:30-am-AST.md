@@ -1,5 +1,5 @@
 * Chair: Wilhelmina Randtke
-* Notes: Brad Spry
+* Notes: Rosie Le Faive
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * David Wilcox
 * Don Richards
 * Francesca Livermore
+* Gavin Morris
 * Jonathan Green
 
 # Agenda
