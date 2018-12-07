@@ -49,8 +49,8 @@ Welcome new member: Mike Kemezis (UConn)
 ## Round Table
 
 ## Next meeting December 21
-* Chair: ~~Brad Spry~~ Vacation starting December 14th.  Please put me down for meetings in the New Year!
-* Notes: Rosie Le Faive
+* Chair: Melissa Anez
+* Notes: Don Richards
 
 # Minutes
 
@@ -68,7 +68,7 @@ Welcome new member: Mike Kemezis (UConn)
 * Can we retire some old [Islandora docs](https://wiki.duraspace.org/display/ISLANDORA/Start)?
   * Very old versions have some very wrong info. Are they worth it anymore?
   * No. Wrapping them into PDF creates a pretty navigable version that can be posted instead of maintaining each version.
-  * Melissa is working to put a "this is deprecated" header in the  
+  * Melissa is working to put a "this is deprecated" header in the generated PDF's.
   * Proposal to PDF-ify all but the latest 6.x version, and for 7.x leave a 2+-year rolling wall (PDF-ifying 7.x-1.7 and before)
 
 * New Grant: [Islandora for All](https://communications.williams.edu/news-releases/10_30_2018_islandora/) (Mellon)
