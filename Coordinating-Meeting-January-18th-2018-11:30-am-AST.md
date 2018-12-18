@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business  
 
+* Islandora CLAW - naming & branding strategy
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
@@ -28,7 +30,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 ## Next meeting Feb 1
-* Chair: Dn Richards
+* Chair: Don Richards
 * Notes: Don Moses
 
 # Minutes
