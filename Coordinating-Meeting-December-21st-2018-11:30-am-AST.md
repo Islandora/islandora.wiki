@@ -29,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting January 4
+## Next meeting January 18
 * Chair: Rosie Le Faive
 * Notes: Don Richards
 
