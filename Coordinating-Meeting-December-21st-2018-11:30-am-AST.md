@@ -71,7 +71,7 @@ December's meeting is delayed until January.
     * Some changes still needed to include additional improvements on github features
 
 ## Islandora Camps
-	“**Collaborate. CHANGE. Connect.**” the majority seemed to like. 
+“**Collaborate. CHANGE. Connect.**” the majority seemed to like. 
 
 ## Round Table
 
