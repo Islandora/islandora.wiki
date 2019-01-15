@@ -26,6 +26,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
 
+* Islandoracon
+   * [CFP](https://docs.google.com/forms/d/1R8UPd51pgHoPhwUR9hBJHIfv8wc2-7PuaVzEi4C8s54)
+   * [Workshops](https://docs.google.com/forms/d/1eQrwmQ9C9eCWOWzFZFwIbKtiCqitynUeNGsEnxA60CE)
 
 ## Round Table
 
