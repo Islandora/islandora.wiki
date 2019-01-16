@@ -42,7 +42,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ### Committers' Calls
 
-- [Committers call agendas & notes](https://islandora.ca/developers/committers_call)
+- [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
 
 *** 
 
