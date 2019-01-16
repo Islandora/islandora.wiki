@@ -1,4 +1,4 @@
-Islandora Committers Calls are a biweekly meeting of the developers of Islandora, who discuss modifications and innovations in the code, and review new and open tickets. If you are interested in being added to the committers list, please contact us at [community@islandora.ca](mailto:community@islandora.ca) with your name and Skype handle.
+Islandora Committers Calls are a biweekly meeting of the developers of Islandora, who discuss modifications and innovations in the code, and review new and open tickets. If you are interested in attending, please follow the join information on each agenda. This meeting is open to all.
 
 ## Meeting Agendas & Notes
 
