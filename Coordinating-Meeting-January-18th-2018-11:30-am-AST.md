@@ -4,16 +4,16 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
-  * Mellissa 
-  * Danny
-  * Janice
+  * Melissa Anez
+  * Danny Lamb
+  * Janice Banser
   * Bryan Brown
-  * Gavin
+  * Gavin Morris
   * Jonathan Green
   * Marcus Barnes 
   * Wilhelmina Randtke
-  * Will
-  * Martha Barnard
+  * Will Panting
+  * Martha Tenney
   * Don Richards
 
 # Agenda
