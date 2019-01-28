@@ -9,8 +9,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-January-18th-2018-11:30-am-AST) 
-
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-January-18th-2018-11:30-am-AST)
+* Islandora Versions Support Statement
+    * Review draft
+    * Timelines: Can/should we set firm dates to end support?
+ 
 ## New Business  
 
 ## Interest Group Updates
@@ -18,7 +21,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **Security Interest Group** (Don R)
-* **ISLE Interest Group**
+* **ISLE Interest Group** (Martha)
    
 ## CLAW
 
@@ -26,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Islandoracon
    * [CFP](https://docs.google.com/forms/d/1R8UPd51pgHoPhwUR9hBJHIfv8wc2-7PuaVzEi4C8s54)
-   * [Workshops](https://docs.google.com/forms/d/1eQrwmQ9C9eCWOWzFZFwIbKtiCqitynUeNGsEnxA60CE)
+
 
 
 ## Round Table
