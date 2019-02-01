@@ -11,7 +11,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-January-18th-2018-11:30-am-AST)
 * Islandora Versions Support Statement
-    * Review draft
+    * [Review draft](https://docs.google.com/document/d/1M2RsQNWvJ5b8N9e9YPUYQesBQErkuKTjMTdKOYmeiXc/edit)
     * Timelines: Can/should we set firm dates to end support?
  
 ## New Business  
