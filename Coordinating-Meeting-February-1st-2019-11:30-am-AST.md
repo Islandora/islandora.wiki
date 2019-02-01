@@ -12,11 +12,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Brad Spry
   * Bryan Brown
   * David Wilcox
-  * Janice
+  * Janice Banser
   * Jeff Rubin
   * Jonathan Green
   * Marcus Barnes
-  * Martha (Barnard)
+  * Martha Tenney
   * Will Panting
   * Danny Lamb
 
