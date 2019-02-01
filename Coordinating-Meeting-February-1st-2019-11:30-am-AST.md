@@ -110,7 +110,7 @@ ISLE 2.0: Adding Blazegraph as option to the default Mulgara. Blazegraph enables
 * Don: Nothing new to report
 * Melissa: already covered.
 * Aaron: team will be presenting at S Central States Fedora Users Group - happened. Moving forward with CLAW, going pretty well.
-* Brad: Launching new AWS Storage Gateway into production on Monday. Will be publishing S3-based ingest method as Islandora Drag-n-Drop for AWS Storage Gateway. 
+* Brad: Launching new AWS Storage Gateway into production on Monday. Will be publishing S3-based ingest method as Islandora Drag-n-Drop for AWS Storage Gateway.   Hat tip to Janice; [lobbying continues for MODS record harvesting](https://ideas.exlibrisgroup.com/forums/308176-primo/suggestions/34212136-add-mods-template-as-date-source-for-oai-pmh-harve) from Islandora via OAI into Ex Libris ILS.
 * Bryan: Nothing new to report
 * Danny: shout-out to Mini at UT Austin. Excited to hear about paged content and books in CLAW. CANARIE grant with UPEI - hired Alan Stanley and Alexander O'Neil.
 * David: Anyone interested in a Fedora Camp, upcoming @ Emery in Atlanta in May. Next major Fedora release is underway. Just put out 5.0, API changes to bring in line wiht Spec. The 6.0 release is in design phase - no API changes but more application changes. Goals: replace Modeshape with more performant back-end, renew focus on preservation. Adopt OCFL spec (more human-readable file system). Collecting (storage/back-end) use cases - feel free to contribute! 
