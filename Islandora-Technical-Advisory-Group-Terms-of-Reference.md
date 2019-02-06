@@ -49,3 +49,4 @@ The TAG may consult with Islandora Committers about development goals and other 
 * Derek Merleaux (Born-Digital)
 * Rosie Le Faive (University of Prince Edward Island)
 * Bethany Seeger (Amherst College)
+* Carolyn Moritz (Vassar College)
