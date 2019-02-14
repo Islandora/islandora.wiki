@@ -8,6 +8,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Common Media/Born-Digital                                |              | :+1:         |
 |                      | David Thorne, Ltd.                                       |              | :+1:         |
 |                      | discoverygarden inc.                                     |              | :+1:         |
+|                      | Glucksman Library, University of Limerick                |              | :+1:         |
 |                      | Leiden University Library                                |              | :+1:         |
 |                      | Louisiana State University                               |              | :+1:         |
 |                      | LYRASIS                                                  |              | :+1:         |
@@ -48,6 +49,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Logan Cox            | University of Oklahoma                                   | :+1:         | :-1:         |
 | nina de jesus        | York University                                          | :+1:         | :+1:         |
 | Josh d'Entremont     | Acadia University                                        | :+1:         | :-1:         |
+| Caleb Derven         | University of Limerick                                   | :+1:         | :+1:         |
 | d-r-p                |                                                          | :+1:         | :-1:         |
 | Jordan Dukart        | discoverygarden inc.                                     | :+1:         | :+1:         |
 | Ed Fugikawa          | University of Wyoming                                    | :+1:         | :+1:         |
