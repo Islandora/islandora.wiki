@@ -9,9 +9,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-1st-2018-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-1st-2018-11:30-am-AST)
+* [Version Support Timeline](https://islandora.ca/content/islandora-7-and-8-version-support-timeline) is public 
+   * [listserv discussion](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/islandora/DH0KAVv2Qt8)
 
 ## New Business  
+
+* [Draft Islandora Foundation Mission Statement](https://docs.google.com/document/d/1CXpwBsolN7yRIzt5_V6rJF9sgHgWcSU3JBfndGgYCeM) open for comments
 
 ## Interest Group Updates
 
@@ -23,6 +27,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+
+* iCampEU
+* Islandoracon
 
 ## Round Table
 
