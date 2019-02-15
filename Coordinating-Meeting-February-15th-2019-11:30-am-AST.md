@@ -16,6 +16,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business  
 
 * [Draft Islandora Foundation Mission Statement](https://docs.google.com/document/d/1CXpwBsolN7yRIzt5_V6rJF9sgHgWcSU3JBfndGgYCeM) open for comments
+* [Multisites Interest Group](https://groups.google.com/d/msg/islandora-dev/DS4-0b00rCs/5EL1RVDNGgAJ)?
 
 ## Interest Group Updates
 
