@@ -57,6 +57,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Nelson Hart          | discoverygarden inc.                                     | :+1:         | :+1:         |
 | Jonathan Hunt        |                                                          | :+1:         | :-1:         |
 | Mark Jordan          | Simon Fraser University                                  | :+1:         | :+1:         |
+| Cillian Joy          | NUI Galway Library                                       | :+1:         | :-1:         |
 | Nia Kathoni          | University of Guelph                                     | :+1:         | :-1:         |
 | Francis Kayiwa       |                                                          | :+1:         | :-1:         |
 | David Keiser-Clark   | Williams College                                         | :+1:         | :-1:         |
