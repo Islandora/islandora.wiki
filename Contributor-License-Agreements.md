@@ -17,6 +17,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | METRO.org                                                |              | :+1:         |
 |                      | Michigan State University                                |              | :+1:         |
 |                      | New York Academy of Medicine                             |              | :+1:         |
+|                      | Queen's University Library                               |              | :+1:         |
 |                      | Simon Fraser University                                  |              | :+1:         |
 |                      | SRCE – University of Zagreb, University Computing Centre |              | :+1:         |
 |                      | Tulane University                                        |              | :+1:         |
