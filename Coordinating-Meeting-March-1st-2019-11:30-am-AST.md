@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * Per version support statement... when is the next 7.x release? 
+* [Islandora CoC](https://islandora.ca/codeofconduct) - time to review?
 
 ## Interest Group Updates
 
