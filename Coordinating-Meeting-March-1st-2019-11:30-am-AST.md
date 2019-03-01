@@ -10,8 +10,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-15th-2018-11:30-am-AST) 
+* Multisites Interest Group?
 
-## New Business  
+## New Business 
+
+* Per version support statement... when is the next 7.x release? 
 
 ## Interest Group Updates
 
@@ -23,6 +26,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+
+* iCampEU
+* Islandoracon
 
 ## Round Table
 
