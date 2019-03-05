@@ -5,3 +5,6 @@
 * [February 15](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-15th-2019-11:30-am-AST)
 * [March 1](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-1st-2019-11:30-am-AST)
 * [March 15](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-15th-2019-11:30-am-AST)
+* [March 29](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-29th-2019-11:30-am-AST)
+* [April 12](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-12th-2019-11:30-am-AST)
+* [April 26](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-26th-2019-11:30-am-AST)
