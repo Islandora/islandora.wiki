@@ -26,7 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting April 12
+## Next meeting April 26
 
 * Chair: Janice Banser
 * Notes: Gavin Morris
