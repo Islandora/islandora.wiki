@@ -1,4 +1,4 @@
-### Documentation for developers
+### Documentation for developer
 Administratives
 - [[Contributor License Agreements]]
 - [[Islandora Committers]]
