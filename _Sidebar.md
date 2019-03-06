@@ -1,5 +1,5 @@
 ### Documentation for developers
-Administrative
+Administratives
 - [[Contributor License Agreements]]
 - [[Islandora Committers]]
 - [[Islandora Committers Workflow]]
