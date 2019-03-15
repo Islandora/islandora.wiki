@@ -16,6 +16,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Travis CI - Long term support
 * LSAP review - we eventually need to make it work for Islandora 8. How to generalize?
+* Mailing list for the ICC?
 
 ## Interest Group Updates
 
