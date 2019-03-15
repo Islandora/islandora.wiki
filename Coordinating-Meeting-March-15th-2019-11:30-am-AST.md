@@ -72,7 +72,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 * Aaron: Nothing to report.
-* Bryan: Spent some time messing with Simple Site and Metatags modules. Intuitive to use. Also looking at Groups (spiritual successor to Organic Groups).
+* Bryan: Spent some time messing with Simple Sitemap and Metatags modules. Intuitive to use. Also looking at Groups (spiritual successor to Organic Groups).
 * Martha: Nothing new to report.
 * Don: Nothing to report.
 * Wei: Nothing new.
