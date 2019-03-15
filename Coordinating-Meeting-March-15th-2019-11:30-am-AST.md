@@ -42,11 +42,22 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
+   * [Meeting notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2019_03_11.md).
 * **IR interest group** (Bryan)
+   * Nothing new to report.
 * **Security Interest Group** (Don R)
+   * Due to low attendance, we should evaluate whether or not this group should go on hiatus or meet less frequently.
+   * Danny: Group should meet as needed.
 * **ISLE Interest Group**
+   * Good representation at Code4Lib. [Lightning talk slides](https://osf.io/fby9s/).
+   * New [WebRecorder integration](https://groups.google.com/forum/#!topic/islandora-isle/dmvghEjj4qM).
    
 ## CLAW
+* Wrapping up a doc sprint today. Very successful, lots of engagement.
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1wI_K5Y0XJSIBXoJ84VxObcy8TT07TuypIE_P3C0rnzU/edit#gid=0)
+* Lots of stuff still in progress, trying to wrap up today.
+* UNLV doing the first large migration into Islandora 8 via CSV.
+* Fedora 6.0 design focuses on swapping out ModeShape with OCFL-compliant persistence.
 
 ## Islandora Camps
 
