@@ -1,5 +1,5 @@
-* Chair: David Wilcox
-* Notes: Will Panting
+* Chair: Will Panting
+* Notes: David Wilcox
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
@@ -28,7 +28,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting April 12
 
-* Chair: Will Panting
+* Chair: David Wilcox
 * Notes: Janice Banser
 
 # Minutes
