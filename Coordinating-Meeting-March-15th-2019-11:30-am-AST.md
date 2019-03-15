@@ -58,13 +58,30 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Lots of stuff still in progress, trying to wrap up today.
 * UNLV doing the first large migration into Islandora 8 via CSV.
 * Fedora 6.0 design focuses on swapping out ModeShape with OCFL-compliant persistence.
+* How should we [replace the cheeseburger diagram](https://github.com/Islandora-CLAW/CLAW/pull/1053)?
+   * Input welcome.
 
 ## Islandora Camps
 
 * iCampEU
+   * [Instructors announced](https://islandora.ca/content/icamp-switzerland-instructors-announced).
+   * Registration is open.
 * Islandoracon
+   * Getting confirmation on the last couple workshops before we post the schedule.
+   * Working with planning committee on a potential new format for the hackfest - [Islandora 8 Use-a-thon](https://docs.google.com/document/d/1secsdNmZEBgD7Bm07sENSmCzPDG_dgwEHC33UU9IB-s).
 
 ## Round Table
+* Aaron: Nothing to report.
+* Bryan: Spent some time messing with Simple Site and Metatags modules. Intuitive to use. Also looking at Groups (spiritual successor to Organic Groups).
+* Martha: Nothing new to report.
+* Don: Nothing to report.
+* Wei: Nothing new.
+* Janice: Stability and performance issues with some Islandora installations. Working with DGI to audit and improve. Enjoyed working with Islandora 8.
+* Will: Nothing to discuss.
+* Melissa: [Presenting on Islandora 8](https://www.cni.org/events/membership-meetings/upcoming-meeting/spring-2019) at CNI. New member joining the IF soon.
+* David: [Fedora 6.0 Design Summary](https://wiki.duraspace.org/display/FF/2019-02+Fedora+Design+Summary).
+* Jonathan: Nothing this time.
+* Danny: Output from UPEI grant - Alan Stanley is now a co-maintainer of the ORCiD module. Minnie showed off paged content module in Islandora 8 and released some batch ingest code. It will work with any paged content type. 
 
 ## Next meeting March 29
 * Chair: David Wilcox
