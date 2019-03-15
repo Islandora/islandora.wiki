@@ -84,7 +84,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Danny: Output from UPEI grant - Alan Stanley is now a co-maintainer of the ORCiD module. Minnie showed off paged content module in Islandora 8 and released some batch ingest code. It will work with any paged content type. 
 
 ## Next meeting March 29
-* Chair: David Wilcox
-* Notes: Will Panting
+* Chair: Will Panting
+* Notes: David Wilcox
 
 # Minutes
