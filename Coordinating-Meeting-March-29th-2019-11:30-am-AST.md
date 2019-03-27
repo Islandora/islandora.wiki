@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-15th-2018-11:30-am-AST) 
+* [CoC review survey](https://docs.google.com/forms/d/1qOwGvTlB-8DdoMs1eQ-aGCdaNSifTKXzB7Klj620v5k) - Time to fill it out!
 
 ## New Business  
 
