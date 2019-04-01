@@ -35,7 +35,6 @@ The following is an alphabetized list of the current Islandora committers:
 |------------------|------------------------------------|
 | Daniel Aitken    | discoverygarden inc.               |
 | Melissa Anez     | Islandora Foundation               |
-| Nigel Banks      | Independent Contractor             |
 | Bryan Brown      | Florida State University           |
 | Morgan Dawe      | discoverygarden inc.               |
 | Jordan Dukart    | discoverygarden inc.               |
@@ -62,6 +61,7 @@ The following is an alphabetized list of the prior Islandora committers:
 
 | Name             | Organization                      |
 |------------------|------------------------------------|
+| Nigel Banks      | Independent Contractor             |
 | Mitch MacKenzie  | Independent Contractor             |
 | Nick Ruest       | York University                    |
 
