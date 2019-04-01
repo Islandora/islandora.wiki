@@ -61,7 +61,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## CLAW
 
-* There's a testing sprint coming. [Sign up sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo
+* There's a testing sprint coming. [Sign up sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo)
 * In May, there's a 1.0 release coming!
 
 ## Islandora Camps
