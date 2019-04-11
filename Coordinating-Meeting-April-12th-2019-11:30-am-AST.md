@@ -9,9 +9,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-29th-2018-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-29th-2018-11:30-am-AST)
+* [CoC Survey](https://docs.google.com/forms/d/1qOwGvTlB-8DdoMs1eQ-aGCdaNSifTKXzB7Klj620v5k) is still ongoing 
 
-## New Business  
+## New Business 
+
+* [Islandora at CNI](https://docs.google.com/presentation/d/174TB71JmN_HjJ3DMkkufZqp3JeD1vWGWhDz45GrnDPM)
+* Islandora at OR2019
 
 ## Interest Group Updates
 
@@ -20,9 +24,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Security Interest Group** (Don R)
 * **ISLE Interest Group**
    
-## CLAW
+## Islandora 8
 
 ## Islandora Camps
+
+* iCampEU
+* Islandoracon
 
 ## Round Table
 
