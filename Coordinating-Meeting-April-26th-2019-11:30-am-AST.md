@@ -17,7 +17,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
-* **Security Interest Group** (Don R)
 * **ISLE Interest Group**
    
 ## CLAW
