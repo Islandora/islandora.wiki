@@ -15,7 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * [Islandora at CNI](https://docs.google.com/presentation/d/174TB71JmN_HjJ3DMkkufZqp3JeD1vWGWhDz45GrnDPM)
-* Islandora at OR2019
+* [Islandora at OR2019](https://islandora.ca/content/islandora-or2019)
 
 ## Interest Group Updates
 
