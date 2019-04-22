@@ -42,7 +42,6 @@ The following is an alphabetized list of the current Islandora committers:
 | Nelson Hart      | discoverygarden inc.               |
 | Mark Jordan      | Simon Fraser University            |
 | Danny Lamb       | Islandora Foundation               |
-| Rosie Le Faive   | University of Prince Edward Island |
 | Donald Moses     | University of Prince Edward Island |
 | William Panting  | discoverygarden inc.               |
 | Matthew Perry    |                                    |
@@ -62,6 +61,7 @@ The following is an alphabetized list of the prior Islandora committers:
 | Name             | Organization                      |
 |------------------|------------------------------------|
 | Nigel Banks      | Independent Contractor             |
+| Rosie Le Faive   | University of Prince Edward Island |
 | Mitch MacKenzie  | Independent Contractor             |
 | Nick Ruest       | York University                    |
 
