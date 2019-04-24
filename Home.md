@@ -46,7 +46,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 *** 
 
-### Coordinating Committee Meetings
+### Meetings: Coordinating Committee, Technical Advisory Group
 
 To suggest an agenda item, please contact community@islandora.ca
 
