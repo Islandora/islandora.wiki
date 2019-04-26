@@ -88,6 +88,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     - There was an update from LASIR as well.
 * **ISLE Interest Group**
     - No updates from ISLE / LASIR.
+
 ## Islandora 8 Update
     - In the final bit of the testing sprint
     - Recently added more test cases, currently at 30 / 48 issues covered in the spreadsheet. 
