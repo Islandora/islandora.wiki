@@ -44,7 +44,6 @@ The following is an alphabetized list of the current Islandora committers:
 | Danny Lamb       | Islandora Foundation               |
 | Donald Moses     | University of Prince Edward Island |
 | William Panting  | discoverygarden inc.               |
-| Matthew Perry    |                                    |
 | Kim Pham         | University of Toronto Scarborough  |
 | Diego Pino       | Metro.org                          |
 | Paul Pound       | University of Prince Edward Island |
@@ -63,6 +62,7 @@ The following is an alphabetized list of the prior Islandora committers:
 | Nigel Banks      | Independent Contractor             |
 | Rosie Le Faive   | University of Prince Edward Island |
 | Mitch MacKenzie  | Independent Contractor             |
+| Matthew Perry    |                                    |
 | Nick Ruest       | York University                    |
 
 ## Guidelines for assessing new candidates for committership
