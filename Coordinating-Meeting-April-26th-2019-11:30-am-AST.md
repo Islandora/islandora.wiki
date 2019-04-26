@@ -104,7 +104,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 - Danny
-    - Forgot to mention in the Islandora 8 update, there is currently a review of the committers workflow going on. If anyone has any comments take a look at it (here)[https://docs.google.com/document/d/1ZhUxAeTXyI1QCn34abP7hdT7gMfItm9-oEcNFYCoJDA/edit]. Everyones feedback is welcome on the document.
+    - Forgot to mention in the Islandora 8 update, there is currently a review of the committers workflow going on. If anyone has any comments take a look at it [here](https://docs.google.com/document/d/1ZhUxAeTXyI1QCn34abP7hdT7gMfItm9-oEcNFYCoJDA/edit). Everyones feedback is welcome on the document.
 - David
     - Nothing to share today.
 - Don Richards
