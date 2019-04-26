@@ -4,16 +4,16 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
- - Jonathan Green
- - Melissa Anez
- - Rosie Le Faive
- - Danny Lamb
- - David Wilcox
- - Don Richards
- - Marcus Barnes
- - Michael Kemezis
- - Wei Xuan
- - Will Panting
+   - Jonathan Green
+   - Melissa Anez
+   - Rosie Le Faive
+   - Danny Lamb
+   - David Wilcox
+   - Don Richards
+   - Marcus Barnes
+   - Michael Kemezis
+   - Wei Xuan
+   - Will Panting
 
 # Agenda
 
