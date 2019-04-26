@@ -17,6 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Access CFP](https://accessconference.ca/2019/04/18/call-for-proposals-open-2019/) closes May 10 - anyone going? Want to give a lightning talk?
     * Related: Can/should we try to provide some travel funding for Islandora community members to go talk about the platform at conferences? 
 * Islandora 7.x-1.13 Release Managers
+* new Committers Emeritus
 
 ## Interest Group Updates
 
