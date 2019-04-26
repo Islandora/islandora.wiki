@@ -71,7 +71,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
-    - Notes available here: https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2019_04_22.md
+    - Notes available [here](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2019_04_22.md).
     - Close to the final MODS mapping document
     - Trying to get the workflow eased in
         - Workflow will involve some YAML
@@ -80,7 +80,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
         - But we go a little further with linked data in the basic mapping
         - It has been influenced by the Samvera mapping
 * **IR interest group** (Don Richards)
-    - Notes available here: https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2019-04-25.md
+    - Notes available [here](https://github.com/islandora-interest-groups/Islandora-IR-Interest-Group/blob/master/meetings/2019-04-25.md). 
     - There were a number of demos shown at the meeting. 
     - Don Richards did a demo in the IG of the automated ingest workflow they are working on. 
     - Bryan talked about LD-Base a new project that he is working on 80% now. 
