@@ -90,12 +90,36 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     - No updates from ISLE / LASIR.
 
 ## Islandora 8 Update
-    - In the final bit of the testing sprint
-    - Recently added more test cases, currently at 30 / 48 issues covered in the spreadsheet. 
-    - Lots of good output from the UPEI RDM project to address issues that have been found. 
-    - Have begin to sweep though the issue queue to create a [milestone](https://github.com/Islandora-CLAW/CLAW/milestone/17) of things needed for v1.0 release of the software. 
-    - After the sprint Danny will use the milestone to come up with our release date for v1.0. 
-    - Started to integrate with the Fedora 5 external content feature during this sprint. 
+- In the final bit of the testing sprint
+- Recently added more test cases, currently at 30 / 48 issues covered in the spreadsheet. 
+- Lots of good output from the UPEI RDM project to address issues that have been found. 
+- Have begin to sweep though the issue queue to create a [milestone](https://github.com/Islandora-CLAW/CLAW/milestone/17) of things needed for v1.0 release of the software. 
+- After the sprint Danny will use the milestone to come up with our release date for v1.0. 
+- Started to integrate with the Fedora 5 external content feature during this sprint. 
+
 ## Islandora Camps
+- Islandoracon CFP is the big news for Islandoracon
+- No updates for the Islandora Camp EU
+- No camps for 2020 selected yet, if you would like one at your institution please talk to Melissa.
 
 ## Round Table
+- Danny
+    - Forgot to mention in the Islandora 8 update, there is currently a review of the committers workflow going on. If anyone has any comments take a look at it (here)[https://docs.google.com/document/d/1ZhUxAeTXyI1QCn34abP7hdT7gMfItm9-oEcNFYCoJDA/edit]. Everyones feedback is welcome on the document.
+- David
+    - Nothing to share today.
+- Don Richards
+    - Still looking for a full stack developer for Islandora. They are starting interviews.
+- Jonathan Green
+   - Nothing to share today.
+- Marcus Barnes
+   - UTSC doing some work on their digitization workflow. 
+   - Getting ready for a large number of digital collections that are coming in.
+- Michael
+   - Joined the Islandoracon planning committee. 
+- Rosie
+   - Keeping busy with the research data management project. 
+   - Working on defining the boundary of objects in Drupal or Fedora.
+- Wei
+   - No updates this time. 
+- Will
+   - Nothing to discuss today. 
