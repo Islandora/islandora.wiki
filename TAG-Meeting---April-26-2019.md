@@ -29,3 +29,12 @@ https://zoom.us/j/475620899
 2. There were security issues raised recently, and the policy was violated, but it might be a time to review the policy. Danny will take the policy and put it in a google doc, as homework we are all to review it before the next meeting.
 3. Some issues have arisen with PHP 5.3.3 in Travis CI. Danny will put together a proposal in a google doc and forward to all TAG members for review / vote.
 4. Didn't make it to this item, will be on agenda for next time.
+
+## Outcomes
+
+ - Danny
+    - Place security policy in a google doc for review
+    - Craft PHP 5.3.3 policy for review in google doc 
+ - Everyone 
+    - Review security policy and provide feedback for next meeting
+    - Review PHP 5.3.3 policy and vote on its implementation
