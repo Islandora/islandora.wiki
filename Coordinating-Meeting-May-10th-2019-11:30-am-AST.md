@@ -13,6 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business 
 
+* Move [Oral Histories](https://github.com/islandora-interest-groups/Islandora-Oral-Histories-Interest-Group) IG to islandora-deprecated (because it's mission complete)
 
 ## Interest Group Updates
 
