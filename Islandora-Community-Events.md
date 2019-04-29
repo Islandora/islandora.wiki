@@ -2,6 +2,8 @@ This is a list of upcoming conference and events that members of the Islandora c
 
 A similar list is maintained for the larger Fedora community [here](https://wiki.duraspace.org/display/FF/Conferences).
 
+Please feel free to add events, add your name, or [contact us](community@islandora.ca) if you need help making an addition.
+
 ## 2019
 
 | Event | Dates | Location | Call for Proposals | Attendees | Presenters | Islandora Training?|
