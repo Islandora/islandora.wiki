@@ -85,6 +85,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Ben Rosner           | Barnard College                                          | :+1:         | :+1:         |
 | Nick Ruest           | York University                                          | :+1:         | :+1:         |
 | Andrija Sagic        | Milutin Bojic Library                                    | :+1:         | :-1:         |
+| Mark Sandford        | Colgate University                                       | :+1:         | :-1:         |
 | Bethany Seeger       | Amherst College                                          | :+1:         | :-1:         |
 | Seth Shaw            | University of Nevada Las Vegas                           | :+1:         | :-1:         |
 | Adam Soroka          | University of Virginia                                   | :+1:         | :-1:         |
