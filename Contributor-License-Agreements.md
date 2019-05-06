@@ -2,6 +2,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 
 | Committer/Contributor| Institution                                              | iCLA on file | cCLA on file |
 |----------------------|----------------------------------------------------------|--------------|--------------|
+|                      | Arizona State University Library                         |              | :+1:         |
 |                      | Barnard College                                          |              | :+1:         |
 |                      | Catalyst.Net                                             |              | :+1:         |
 |                      | Canadian Writing Research Collaboratory                  |              | :+1:         |
