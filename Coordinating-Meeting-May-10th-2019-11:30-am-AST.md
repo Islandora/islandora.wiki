@@ -79,14 +79,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
     - Work continues with a demo for Monitoring and Dashboards and CI next week.
 
 ## Islandora 8 Update
-    - Announced release date Friday, May 31st for Islandora 8
-    - Working thorough set of manageable issues
-    - Milestones https://github.com/Islandora-CLAW/CLAW/milestone/17 (_Keep tabs here_)
-    - From the testing sprint and feedback from pilot projects: lots of recent changes which has led to nice new features:
-    - Fedora stuff was buried with extra steps. Bubbled all up with pseudo field for URI with Fedora version. Theme-able. Saved several steps.
-    - Using Fedora 5 external content features now. Now can index technical metadata and can refer to files not stored in Fedora 5 e.g. Drupal or AWS.
-    - Thumbnail creation functionality for all rest of types now have PRs up e.g. for thumbnail extraction of pdfs and videos. (_currently only images_)
-    - Communication to follow about the upcoming release etc. along with solicitations to the Islandora community for more needed features.
+- Announced release date Friday, May 31st for Islandora 8
+- Working thorough set of manageable issues
+- Milestones https://github.com/Islandora-CLAW/CLAW/milestone/17 (_Keep tabs here_)
+- From the testing sprint and feedback from pilot projects: lots of recent changes which has led to nice new features:
+- Fedora stuff was buried with extra steps. Bubbled all up with pseudo field for URI with Fedora version. Theme-able. Saved several steps.
+- Using Fedora 5 external content features now. Now can index technical metadata and can refer to files not stored in Fedora 5 e.g. Drupal or AWS.
+- Thumbnail creation functionality for all rest of types now have PRs up e.g. for thumbnail extraction of pdfs and videos. (_currently only images_)
+- Communication to follow about the upcoming release etc. along with solicitations to the Islandora community for more needed features.
 
 
 ## Islandora Camps
