@@ -1,3 +1,5 @@
+**Not maintained. Please visit the [Fedora Conferences List](https://wiki.duraspace.org/display/FF/Conferences) instead.** 
+
 This is a list of upcoming conference and events that members of the Islandora community plan to attend. If you will be attending one of these events and are interested in meeting up with other community members, please add your name to the Attendees or Presenters columns. 
 
 A similar list is maintained for the larger Fedora community [here](https://wiki.duraspace.org/display/FF/Conferences).
