@@ -68,6 +68,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Danny Lamb           | Islandora Foundation                                     | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                                     | :+1:         | :+1:         |
 | Gail Lewis           | FLVC                                                     | :+1:         | :-1:         |
+| Kun Lin              | Whitman College                                          | :+1:         | :-1:         |
 | Peter MacDonald      | Hamilton College                                         | :+1:         | :-1:         |
 | Mitch Mackenzie      |                                                          | :+1:         | :-1:         |
 | Simon Mai            | PALS                                                     | :+1:         | :-1:         |
