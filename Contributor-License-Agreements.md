@@ -34,7 +34,8 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | University of Tennessee                                  |              | :+1:         |
 |                      | University of Toronto Scarborough                        |              | :+1:         |
 |                      | University of Wyoming                                    |              | :+1:         |
-|                      | York University                                          |              | :+1:         |
+|                      | York University                                          |              | :+1:         | 
+|                      | Whitman College                                          |              | :+1:         |
 |                      | Worthington Libraries                                    |              | :+1:         |
 | Sara Allain          | Artefactual                                              | :+1:         | :-1:         |
 | Rashmi Amlani        | Quotient-Inc                                             | :+1:         | :-1:         |
@@ -68,7 +69,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Danny Lamb           | Islandora Foundation                                     | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                                     | :+1:         | :+1:         |
 | Gail Lewis           | FLVC                                                     | :+1:         | :-1:         |
-| Kun Lin              | Whitman College                                          | :+1:         | :-1:         |
+| Kun Lin              | Whitman College                                          | :+1:         | :+1:         | 
 | Peter MacDonald      | Hamilton College                                         | :+1:         | :-1:         |
 | Mitch Mackenzie      |                                                          | :+1:         | :-1:         |
 | Simon Mai            | PALS                                                     | :+1:         | :-1:         |
