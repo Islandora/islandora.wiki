@@ -25,6 +25,8 @@ The Islandora XML Forms module marries the functionality of the Drupal Form API 
 >>> [Element CRUD settings](#element-crud-settings)
 >>>
 >>> [Common scenarios](#common-scenarios)
+>>>
+>>> [Taxonomy Autocomplete](#taxonomy-autocomplete)
 >>
 >
 > [Working Programmatically with XML Forms](#working-programmatically-with-xml-forms)
@@ -184,6 +186,32 @@ Under "More advanced controls":
 - **Attributes**: A set of attributes to add to the form element when it is rendered in Drupal.
 - **Element Validate**: A list of function names of validators to use for this element and/or its children. Drupal includes `element_validate_integer` and `element_validate_integer_positive` to confirm that an element contains an integer and a positive integer, respectively.
 - **User Data**: Used by some Drupal modules to add additional information to the element.
+
+#### Taxonomy Autocomplete
+
+The 'Autocomplete Path' field in "Advanced Controls" can be used to point to URLs providing autocomplete information. This includes the creation of Drupal taxonomy vocabularies whose terms are provided to the autocomplete.
+
+A taxonomy that can be used for autocompletion requires two parts:
+
+* A taxonomy vocabulary (visit admin/structure/taxonomy/add to create one) that implements the standard "Name" field at the top level
+* A field inside that taxomony implementing the "Term Reference" field type
+
+The term reference field can either point to a different taxonomy, or it can be self-referential. The simplest way to do this is to navigate to "Manage Fields" in the taxonomy vocabulary you're creating and add a new field, giving it a decently unique name, selecting "Term reference" as the field type, and "Autocomplete term widget (tagging)" as the field widget.
+
+Note the Machine Name that's auto-generated as you fill in the label; this will be important later.
+
+Upon saving this form, you will be asked what vocabulary this term reference should refer to. It's fine for this to be self-referential to the vocabulary it's in.
+
+You will be asked to configure the field; the default settings are fine.
+
+To add the autocomplete to a form:
+
+* Select either a *textfield* or *tag* type field
+* Under "Advanced controls", in the "Autocomplete path", type in "taxonomy/autocomplete/`machine_name`", where `machine_name` is the term reference field machine name you noted earlier.
+
+To force validation for the autocomplete field:
+
+* Under "More advanced controls", in the "Element Validate" section, add `taxonomy_autocomplete_validate`.
 
 ***
 
