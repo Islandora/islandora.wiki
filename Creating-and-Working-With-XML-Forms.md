@@ -19,14 +19,14 @@ The Islandora XML Forms module marries the functionality of the Drupal Form API 
 >>> [Drupal form element reference chart](#drupal-form-element-reference-chart)
 >>>
 >>> [A few other notable options](#a-few-other-notable-options)
+>>>
+>>> [Taxonomy Autocomplete](#taxonomy-autocomplete)
 >>
 >> [The CRUD system](#the-crud-system)
 >>
 >>> [Element CRUD settings](#element-crud-settings)
 >>>
 >>> [Common scenarios](#common-scenarios)
->>>
->>> [Taxonomy Autocomplete](#taxonomy-autocomplete)
 >>
 >
 > [Working Programmatically with XML Forms](#working-programmatically-with-xml-forms)
