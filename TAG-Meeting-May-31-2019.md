@@ -8,6 +8,7 @@
 - Rosie Le Faive
 - Will Panting
 - Carolyn Moritz
+- Bethany Seeger
 
 ## Agenda
 1. Old Business
