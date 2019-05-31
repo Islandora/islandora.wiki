@@ -18,5 +18,7 @@
     1. How does one de-CLAW a lobster?
 
 ## Notes
+1. Reviewed Islandora Security Response Team workflow. 
+2. Tabled to next meeting.
 
 ## Outcomes
