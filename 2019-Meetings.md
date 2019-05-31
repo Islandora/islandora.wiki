@@ -13,3 +13,4 @@
 
 # Technical Advisory Group
 - [April 26](https://github.com/Islandora/islandora/wiki/TAG-Meeting---April-26-2019)
+- [May 31](https://github.com/Islandora/islandora/wiki/TAG-Meeting-May-31-2019)
