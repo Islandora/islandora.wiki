@@ -7,6 +7,7 @@
 - Jonathan Green ✏️
 - Rosie Le Faive
 - Will Panting
+- Carolyn Moritz
 
 ## Agenda
 1. Old Business
