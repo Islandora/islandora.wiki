@@ -81,6 +81,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Peter Murray         | Index Data                                               | :+1:         | :-1:         |
 | Alexander O'Neill    | UPEI                                                     | :+1:         | :+1:         |
 | Suthira Owlarn       |                                                          | :+1:         | :-1:         |
+| Peter                |                                                          | :+1:         | :-1:         |
 | Kim Pham             | University of Toronto Scarborough                        | :+1:         | :+1:         |
 | Diego Pino           | METRO                                                    | :+1:         | :+1:         |
 | Phil Redmon          | University of Missouri                                   | :+1:         | :-1:         |
