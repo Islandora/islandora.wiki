@@ -9,7 +9,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-24th-2019-11:30-am-AST) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
 * Islandora 7.x-.1.13
 
 ## New Business 
