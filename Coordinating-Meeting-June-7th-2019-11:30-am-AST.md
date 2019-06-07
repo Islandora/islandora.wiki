@@ -7,6 +7,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
+## Welcome to new member
+
+* BC ELN: Brandon Weigel
+
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
