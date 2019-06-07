@@ -26,7 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting June 21
+## Next meeting July 5
 
 * Chair: Martha Tenney
 * Notes: Aaron Choate
