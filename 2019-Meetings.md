@@ -12,8 +12,9 @@
 * [May 24](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-24th-2019-11:30-am-AST)
 * [June 7](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-June-7th-2019-11:30-am-AST)
 * [June 21](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-June-21st-2019-11:30-am-AST)
-* [July 5]()
-* [July 19]()
+* [July 5](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-July-5th-2019-11:30-am-AST)
+* [July 19](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-July-19th-2019-11:30-am-AST)
+* [[August 2]]
 
 # Technical Advisory Group
 - [April 26](https://github.com/Islandora/islandora/wiki/TAG-Meeting---April-26-2019)
