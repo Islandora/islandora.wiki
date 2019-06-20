@@ -11,6 +11,7 @@ Previous meeting notes: https://github.com/Islandora/islandora/wiki/TAG-Meeting-
 
 ### New Business
 1. How does one de-CLAW a lobster?
+    - Ticket with some discussion: https://github.com/Islandora-CLAW/CLAW/issues/1082
 1. More frequent release schedule
 
 ## Notes
