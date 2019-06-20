@@ -1,0 +1,14 @@
+
+## Attending
+
+## Agenda
+1. Old Business
+    1. Security response protocol
+    - current workflow: https://github.com/islandora-interest-groups/Islandora-Security-Interest-Group/blob/master/workflow/ISRT_workflow.md
+1. New Business
+    1. How does one de-CLAW a lobster?
+    1. More frequent release schedule
+
+## Notes
+
+## Outcomes
