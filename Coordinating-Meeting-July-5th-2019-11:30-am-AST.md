@@ -10,8 +10,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
+* Islandora 7.x-1.13 is underway
 
 ## New Business 
+
+* De-CLAWing Islandora 8 (recommendations from the TAG)
+* AGM August 22
 
 
 ## Interest Group Updates
@@ -20,9 +24,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **IR interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
    
-## CLAW
+## Islandora 8
 
 ## Islandora Camps
+
+* Islandoracon
+* iCamps 2020
 
 ## Round Table
 
