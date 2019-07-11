@@ -13,6 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * [De-CLAWing Islandora 8](https://docs.google.com/document/d/1bt_ZOybKlodgtfWNrcGuOkIFxbBi386xj_lSfeEiLYY/edit?usp=sharing) proposal from the TAG
 ## New Business 
 
+* Slack survey results
 
 ## Interest Group Updates
 
@@ -20,7 +21,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **IR interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
    
-## CLAW
+## Islandora 8
 
 ## Islandora Camps
 
