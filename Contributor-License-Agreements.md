@@ -6,6 +6,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | Barnard College                                          |              | :+1:         |
 |                      | Catalyst.Net                                             |              | :+1:         |
 |                      | Canadian Writing Research Collaboratory                  |              | :+1:         |
+|                      | CNR-Ceris                                                |              | :+1:         |
 |                      | Common Media/Born-Digital                                |              | :+1:         |
 |                      | David Thorne, Ltd.                                       |              | :+1:         |
 |                      | discoverygarden inc.                                     |              | :+1:         |
