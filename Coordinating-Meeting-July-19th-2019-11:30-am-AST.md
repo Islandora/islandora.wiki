@@ -10,10 +10,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
-  * [De-CLAWing Islandora 8](https://docs.google.com/document/d/1bt_ZOybKlodgtfWNrcGuOkIFxbBi386xj_lSfeEiLYY/edit?usp=sharing) proposal from the TAG
+  * [Code of Conduct review & revisions](https://docs.google.com/document/d/1HHLQMTXpkH505Fd-4IEpM8uvaRpfUgVcMLKTlqtideA/edit)
+
 ## New Business 
 
-* Slack survey results
+* [Slack survey results](https://docs.google.com/forms/d/1B3KHvlFChQbxY6TTTfdxO0zJHmUkO3QKYxos09Zs0Zg)
+* [AGM report](https://docs.google.com/document/d/1pnnIb_pAsISQ83zzgoztmI1EQuz1BQJuABa4vRQkp2s) early draft
 
 ## Interest Group Updates
 
