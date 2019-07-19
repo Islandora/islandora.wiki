@@ -62,11 +62,11 @@ https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/b
 * **ISLE Interest Group** (Martha or Gavin)
     * Gavin - Isle 1.2.0 will be big (logging overhaul – monitoring – multienvironment setups)
 
-## Islandora 7,x-1.13
-    * Going well
-    * Audits are going well
-    * Documentation updates
-    * Will invite Jarod to next meeting
+## Islandora 7.x-1.13
+* Going well
+* Audits are going well
+* Documentation updates
+* Will invite Jarod to next meeting
     
 ## Islandora 8
 * [Survey results are in](https://islandora.ca/content/islandora-8-survey-results-are)
@@ -82,17 +82,17 @@ https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/b
     * Notes – attempting to streamline - pulled 24 hour window - Hoping not to have to rely on voting in conflict resolution
     
 ## Islandora Camps
-    * Have a logo for the con (6! Entries)
-    * https://islandora.ca/content/islandoracon-2019-has-logo
-    * out of early bird and registrations continue to come in
-    * no camps set for next year yet
+* Have a logo for the con (6! Entries)
+* https://islandora.ca/content/islandoracon-2019-has-logo
+* out of early bird and registrations continue to come in
+* no camps set for next year yet
 
 ## Round Table
-    * Sarah: ICG thinking of metadata standards group meeting – new governance group getting underway – tidying some benefits documentation 
-    * Janice: Have been troubleshooting how they handle non-mods metadata – issue related to notes field going into dc output – example: https://digital.lib.sfu.ca/lastpogo-collection/last-pogo-vancouver-punk-rock-photograph-collection
-    * David: Upcoming sprints for Fedora 6 - https://wiki.duraspace.org/display/FF/2019+Fall+Sprints+-+Fedora+6
-    ** https://wiki.duraspace.org/display/FF/Pilots+-+Fedora+6
-    * Danny: out next week to go to DC for Drupal GOVCON to represent
+* Sarah: ICG thinking of metadata standards group meeting – new governance group getting underway – tidying some benefits documentation 
+* Janice: Have been troubleshooting how they handle non-mods metadata – issue related to notes field going into dc output – example: https://digital.lib.sfu.ca/lastpogo-collection/last-pogo-vancouver-punk-rock-photograph-collection
+* David: Upcoming sprints for Fedora 6 - https://wiki.duraspace.org/display/FF/2019+Fall+Sprints+-+Fedora+6
+    * https://wiki.duraspace.org/display/FF/Pilots+-+Fedora+6
+* Danny: out next week to go to DC for Drupal GOVCON to represent
 
 ## Next meeting August 2
 
