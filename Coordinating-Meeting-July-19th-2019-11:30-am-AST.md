@@ -10,7 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
-  * [Code of Conduct review & revisions](https://docs.google.com/document/d/1HHLQMTXpkH505Fd-4IEpM8uvaRpfUgVcMLKTlqtideA/edit)
+* [Code of Conduct review & revisions](https://docs.google.com/document/d/1HHLQMTXpkH505Fd-4IEpM8uvaRpfUgVcMLKTlqtideA/edit)
 
 ## New Business 
 
