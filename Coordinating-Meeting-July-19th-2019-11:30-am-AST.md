@@ -25,6 +25,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## Islandora 8
 * [Survey results are in](https://islandora.ca/content/islandora-8-survey-results-are)
+* [De-CLAWing Islandora 8](https://docs.google.com/document/d/1bt_ZOybKlodgtfWNrcGuOkIFxbBi386xj_lSfeEiLYY/edit)
 * New Committer: Jonathan Hunt
 * [Islandora 8 Contributing Workflow](https://docs.google.com/document/d/1ZhUxAeTXyI1QCn34abP7hdT7gMfItm9-oEcNFYCoJDA/edit#heading=h.b86dg1grw831)
 
