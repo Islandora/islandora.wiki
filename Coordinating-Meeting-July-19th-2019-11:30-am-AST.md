@@ -24,6 +24,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **ISLE Interest Group** (Martha or Gavin)
    
 ## Islandora 8
+* [Survey results are in](https://islandora.ca/content/islandora-8-survey-results-are)
 
 ## Islandora Camps
 
