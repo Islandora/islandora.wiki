@@ -10,7 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
-* Slack for Islandora - non-profit status/free standard plan set up. [Channel exists](https://islandora.slack.com)
+* Slack for Islandora - non-profit status/free standard plan set up. Comes with unlimited logging. [Channel exists](https://islandora.slack.com). Do we go public?
 * [Draft CoC](https://docs.google.com/document/d/1HHLQMTXpkH505Fd-4IEpM8uvaRpfUgVcMLKTlqtideA) ready to send to community at large?
 
 ## New Business 
