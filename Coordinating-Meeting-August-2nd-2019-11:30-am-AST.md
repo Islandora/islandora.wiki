@@ -4,6 +4,7 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
 * Attending: 
+- Danny Lamb (regrets)
 
 # Agenda
 
@@ -22,7 +23,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **IR interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
    
-## CLAW
+## Islandora 8
+
+Here's a [written update](https://docs.google.com/document/d/16XeF3F39jxWWtIVSg8qgM7CMnt5W1sATVYNdfujToZI/edit?usp=sharing) for everyone covering my experience at Drupal GovCon and all the developments that are going on.
 
 ## Islandora Camps
 
