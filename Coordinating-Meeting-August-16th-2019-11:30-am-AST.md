@@ -23,6 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * Islandora 7.x-.13
+* [Islandora Multitenancy Interest Group](https://github.com/islandora-interest-groups/Islandora-Multitenancy-Interest-Group)
 
 
 ## Interest Group Updates
