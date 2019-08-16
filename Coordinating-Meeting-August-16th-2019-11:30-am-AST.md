@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
+* Islandora Slack
 * Islandora CoC Review
    * [Draft with community comments](https://docs.google.com/document/d/1HHLQMTXpkH505Fd-4IEpM8uvaRpfUgVcMLKTlqtideA)
    * Next steps?
@@ -17,7 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
            * Send draft with Tillay's suggestions to the AGM for approval. 
            * Commit to review and revise regularly
            * Survey was good but limited in responses; asking for community volunteers on working group was very good. How to improve?
-* Islandora Slack
+
            
 
 ## New Business 
