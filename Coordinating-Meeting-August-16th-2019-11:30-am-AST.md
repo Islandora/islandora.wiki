@@ -51,8 +51,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    * 88 participants so far, pretty successful. More conversation happening
    * Looking into ways to remove barrier, of joining, looking at plugin to allow people to self invite. 
    * Creeated Slack channel for CC, will see if useful
-   * CC attendees voted to ratify the changes
-
+ 
 * Islandora CoC Review
    * [Draft with community comments](https://docs.google.com/document/d/1HHLQMTXpkH505Fd-4IEpM8uvaRpfUgVcMLKTlqtideA)
    * Next steps?
@@ -63,6 +62,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
            * Had suggestions for some pretty substantial edits. The smaller group come up with new draft based on suggestions.  
            * Suggestions came from Islandora collaboration code of conduct. Document not yet up to expectations of the community, review yearly
            * CC reviewed and discussed comments and voted on resolving comments and updating language
+           * CC attendees voted to ratify the changes
+
 
 ## New Business 
 
@@ -96,7 +97,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8 
   * (Gold cup day in PEI, no Danny)
   * Did [2nd webinar](https://www.youtube.com/watch?v=XqYyvR8SW_Y&t=2508s)
-  * Will be a 1.0 release before IslandoraCon
+  * Will be a 1.1.0 release before IslandoraCon
   * Will be doing a sprint around paged content. [Sign up sheet](https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo/edit), room for more volunteers. 
 
 ## Islandora Camps
