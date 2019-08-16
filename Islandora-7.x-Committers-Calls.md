@@ -17,6 +17,10 @@ Islandora Committers Calls are a biweekly meeting of the developers of Islandora
 *   [June 21](https://docs.google.com/document/d/1IbpDDwLfxK3_5pqxguquWLuCydiBPGPxb3XsRojsYn0)
 *   [July 19](https://docs.google.com/document/d/1qEfOJ_-DAjWmnYThIq-a1S1-0J2SnwQXNvEuJfpKJ-U)
 *   [August 16](https://docs.google.com/document/d/1rw42f4qfzPwYmULaBFibl8WylOPiSvWmSpJUaHxC7es)
+*   [September 20](https://docs.google.com/document/d/1GfKsWSypOQyN7Ahith4dMzbC4BkCtJGPK_QgtxGhMMs)
+*   [October 18](https://docs.google.com/document/d/1HL1xDoOlNA3WbbFMdgxJd4rBcznGDDSlFk7LPaqHnSE)
+*   [November 15](https://docs.google.com/document/d/1f1hR6NuliNGbWVowXqDWMATqz0xw8niAiIOrBrKSakk)
+*   [December 20](https://docs.google.com/document/d/1w-CNpcT8Rk-MWaUpvuluHYwRbSLnFu0XUsw_KjY7NYA/edit?usp=sharing)
 
 ### 2018
 
