@@ -111,8 +111,7 @@ David Keiser-Clark - [Collaboration Interest group](https://github.com/Islandora
 
 Wei Xuan - trying to redesign UX,  give new look, open to suggestions
 
-Rose Le Faive - on 7th sprint dealing with large files, making a model working on revamping 
-Trying to figure workflow for adding extensions to Islandora 
+Rose Le Faive - on 7th sprint dealing with large files, making a model (working on revamping Islandora Defaults to meet our needs) - Trying to figure workflow for adding extensions to Islandora 
   * Gavin - note of caution about S3 objects and Fedora buckets, locking processes in Fedora don’t react well. 
 
 Melissa  - Annual General Meeting next Thursday.  Danny away next week and Melissa away week after. No staff next Friday… 
