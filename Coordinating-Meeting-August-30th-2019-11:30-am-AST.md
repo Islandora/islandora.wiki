@@ -23,6 +23,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## CLAW
 
 ## Islandora Camps
+* Islandoracon
+    * [Front Desk](https://docs.google.com/spreadsheets/d/19N6YpTunPAW4emo3BokejtYuXGR1Li0ZkLT-f20vaG0) - catering/sponsors are out in public area and we'd rather not leave the desk unattended. Can anyone pick up a shift?
 
 ## Round Table
 
