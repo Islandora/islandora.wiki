@@ -1,3 +1,5 @@
+https://zoom.us/j/968367412
+
 # Attending
 
 # Agenda
