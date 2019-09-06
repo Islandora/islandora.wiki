@@ -87,6 +87,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Peter                |                                                          | :+1:         | :-1:         |
 | Kim Pham             | University of Toronto Scarborough                        | :+1:         | :+1:         |
 | Diego Pino           | METRO                                                    | :+1:         | :+1:         |
+| Minnie Rangel        | University of Texas at Austin                            | :+1:         | :-1:         |
 | Phil Redmon          | University of Missouri                                   | :+1:         | :-1:         |
 | Jonathan Roby        | University of Manitoba                                   | :+1:         | :+1:         |
 | Ben Rosner           | Barnard College                                          | :+1:         | :+1:         |
