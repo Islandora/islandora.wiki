@@ -19,7 +19,7 @@
 * [August 30](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-August-30th-2019-11:30-am-AST)
 * [[September 13]]
 * [[September 27]]
-* [[October 11]]
+* ~~[[October 11]]~~ (Islandoracon)
 * [[October 25]]
 
 
