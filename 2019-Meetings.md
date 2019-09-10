@@ -33,4 +33,6 @@
 - [June 28](https://github.com/Islandora/islandora/wiki/TAG-Meeting---June-28)
 - [July 26](https://github.com/Islandora/islandora/wiki/TAG-Meeting-July-26)
 - [August 30](https://github.com/Islandora/islandora/wiki/TAG-Meeting---August-30-2019)
-- [[September 27]]
+- [[TAG September 27]]
+- [[TAG October 25]]
+- [[TAG November 29]]
