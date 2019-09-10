@@ -28,7 +28,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting October 25
+## Next meeting October 25 (October 11 cancelled for Islandoracon)
 
 * Chair: Don Richards
 * Notes: Donald Moses
