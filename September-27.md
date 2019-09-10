@@ -10,10 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
-* Islandora Code of Conduct Review: Next Steps
-     * Process
-         * Timeline
-         * Ongoing and open-ended? Focussed task group?     
+  
            
 ## New Business 
 
@@ -31,7 +28,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-## Next meeting Sept 27
+## Next meeting October 25
 
 * Chair: Don Richards
 * Notes: Donald Moses
