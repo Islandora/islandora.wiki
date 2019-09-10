@@ -21,6 +21,10 @@
 * [[September 27]]
 * ~~[[October 11]]~~ (Islandoracon)
 * [[October 25]]
+* [[November 8]]
+* [[November 22]]
+* [[December 6]]
+* [[December 20]]
 
 
 # Technical Advisory Group
