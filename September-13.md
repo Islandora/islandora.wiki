@@ -17,6 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
            
 ## New Business 
 
+* [Onboarding document for the ICC](https://docs.google.com/document/d/1ae3CtB3IfvMuvHTdSKr5KqV_gtxmZJseTKbneQqJbzA/edit?usp=sharing)
 
 ## Interest Group Updates
 
