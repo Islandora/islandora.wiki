@@ -69,11 +69,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
        * no meeting schedule yet, but a [document](https://docs.google.com/document/d/1Mz1fxjaHvNjiE34rcdOsnTydN-K6boJID-J6MvE-gqM/edit#) is in the works to gather use cases.
    
 ## Islandora 8
-    * The Paged Content sprint is coming along really well. Significant contributions from non-committers. Paged content will be done!
+* The Paged Content sprint is coming along really well. Significant contributions from non-committers. Paged content will be done!
 
 ## Islandora Camps
-    * Registrations is going great; north of 90 ow and still growing.
-    * Local committee decided to source gifts/prizes, etc from local indigenous artists wherever possible. Speaker's gift will be made to a scholarship for an Aboriginal student to attend UBC's library school. Gavin suggests we open up opportunities to learn more and to give at the conference. Melissa and Janice wil take this back to the committee - should be very doable!
+* Registrations is going great; north of 90 ow and still growing.
+* Local committee decided to source gifts/prizes, etc from local indigenous artists wherever possible. Speaker's gift will be made to a scholarship for an Aboriginal student to attend UBC's library school. Gavin suggests we open up opportunities to learn more and to give at the conference. Melissa and Janice wil take this back to the committee - should be very doable!
 
 ## Round Table
 
