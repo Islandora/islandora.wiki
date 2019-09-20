@@ -7,9 +7,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
+## Welcome new member: Daniel Aitken
+
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
+* [Code of Conduct Survey](https://docs.google.com/forms/d/1rpvqJ6kCH9jnOX2fyZjmRdOJ9yTyoBJ-zwXU-gVty9o/)
   
            
 ## New Business 
@@ -20,7 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
-* ** Multi-tenancy Interest Group (?)
+* **Multi-tenancy Interest Group** (Brandon)
    
 ## Islandora 8
 
