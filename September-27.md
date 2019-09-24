@@ -17,6 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
            
 ## New Business 
 
+* Islandora/Fedora Camp - how to handle discounts?
 
 ## Interest Group Updates
 
