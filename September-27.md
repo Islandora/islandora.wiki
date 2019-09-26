@@ -20,6 +20,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * Islandora/Fedora Camp - how to handle discounts?
+* [Fedora Migrations Path report](https://wiki.duraspace.org/display/FF/Designing+a+Migration+Path+-+Final+Report)
 
 ## Interest Group Updates
 
