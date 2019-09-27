@@ -24,7 +24,7 @@ The Code of Conduct Survey isn't open yet. Would like to release it at the confe
 * [Fedora Migrations Path report](https://wiki.duraspace.org/display/FF/Designing+a+Migration+Path+-+Final+Report)
 How to handle discounts moving forwards for camps and conferences for members?
 
-	Lyrasis does it differently for members and has one set of discounts to Islandora members. Would like to coordinate with Lyrasis to arrange a discounts so that Islandora members get discounts at Lyrasis events and the same for Lyrasis members at Islandora events.
+	Lyrasis does it differently for members than the standard discounts from the IF to Islandora members. Need to arrange a compromise for the joint event.
 	There are multiple tiers of discounts based on the different tiers of memberships within each community. A suggestion on the conference/camp registration page to contact Mellissa directly to have their membership discount(s) applied. Some further discussions will be made to iron out the details and the group will continue to discuss this.
 
 [Fedora migrations Path](https://wiki.duraspace.org/display/FF/2019-04-12+Designing+a+Migration+Path+Meeting) - David Wilcox
