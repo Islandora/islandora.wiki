@@ -12,4 +12,4 @@ Previous meeting notes: https://github.com/Islandora/islandora/wiki/TAG-Meeting-
 
 ## New Business
 
-- ???
+- Should we be meeting less frequently since there hasn't been much to discuss?
