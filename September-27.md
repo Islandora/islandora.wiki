@@ -44,7 +44,7 @@ How to handle discounts moving forwards for camps and conferences for members?
 * **Multi-tenancy Interest Group** (Brandon)
 	Not much is new, once document list of requirements & ratings is ready they will share with the development group to help guide new efforts. 
 ## Islandora 8
-	Still pulling together paged content sprint summary. A book is built off a iiif manifest. Maridor PR if you want to experiment with a different PRs. An ordered collections and a book are basically the same except the tags, ultimately rendering a different view. First performance bug for RAW GB video files was reported. Found a solution and worked it out. Breadcrumbs are missing and caching for page order are known bugs. Danny showed a Demo of a book. Fits and Versioning is still coming. Danny has been working close Don Richards on testing a real world migration test. Don has a few PRs recently merged that are related to the migration process.
+Still pulling together paged content sprint summary. A book is built off a iiif manifest. Maridor PR if you want to experiment with a different PRs. An ordered collections and a book are basically the same except the tags, ultimately rendering a different view. First performance bug for RAW GB video files was reported. Found a solution and worked it out. Breadcrumbs are missing and caching for page order are known bugs. Danny showed a Demo of a book. Fits and Versioning is still coming. Danny has been working close Don Richards on testing a real world migration test. Don has a few PRs recently merged that are related to the migration process.
 
 CLAWit: 
 The audit of Islandora 8. People have signed up to work on the process of auditing. We're looking for volunteers. Please Signup at https://docs.google.com/spreadsheets/d/10KUQGfDP5x4uHnvkVtz8EV_S0pjLFxrJqSYhcMf7-C0/edit
@@ -55,19 +55,15 @@ IslandoraCon is officially the largest IslandoraCon in history. 108 people have 
 The first combined Fedora & Islandora camp will be announced as early as next week.
 
 ## Round Table
-	Melissa, another webinar coming up. Pioneer look at pilots projects and universities sites and efforts. 1st will be UPEI, looking into their research management progress.
+Melissa: another webinar coming up. Pioneer look at pilots projects and universities sites and efforts. 1st will be UPEI, looking into their research management progress.
 
-David
-	Wrapping up 1st of several sprints on Fedora version 6. Next sprint is in November and a couple scheduled for next year. https://wiki.duraspace.org/display/FF/2019+Fall+Sprints+-+Fedora+6
+David: Wrapping up 1st of several sprints on Fedora version 6. Next sprint is in November and a couple scheduled for next year. https://wiki.duraspace.org/display/FF/2019+Fall+Sprints+-+Fedora+6
 
-Jonathan Greene:
-	Planning on the process for a few pilot customers at Lyrasis to try migrating them into Islandora 8.
+Jonathan Greene: Planning on the process for a few pilot customers at Lyrasis to try migrating them into Islandora 8.
 
-Brandon:
-	Will be talking next week at the Canadian Research knowledge networks on the topic of "Access to knowledge". Talking about how to access the usage rights on content within Islandora.
+Brandon: Will be talking next week at the Canadian Research knowledge networks on the topic of "Access to knowledge". Talking about how to access the usage rights on content within Islandora.
 
-Daniel Aiken:
-	We're doing a deep dive into Islandora 8 so we can help onboard people into it, and building a robust set of instructions on Islandora 8.
+Daniel Aiken: We're doing a deep dive into Islandora 8 so we can help onboard people into it, and building a robust set of instructions on Islandora 8.
 
 ## Next meeting October 25 (October 11 cancelled for Islandoracon)
 
