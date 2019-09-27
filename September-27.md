@@ -3,7 +3,7 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: Jess Rubin, Wei Xuan, Brandon Weigel, Daniel Aiken, Rosie Le Faive, David Wilcox, Janice Banser 
+* Attending: Jeff Rubin, Wei Xuan, Brandon Weigel, Daniel Aiken, Rosie Le Faive, David Wilcox, Janice Banser, Danny Lamb, Melissa Anez, Jonathan Green, Don Richards 
 
 # Agenda
 
@@ -16,7 +16,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
 * [Code of Conduct Survey](https://docs.google.com/forms/d/1rpvqJ6kCH9jnOX2fyZjmRdOJ9yTyoBJ-zwXU-gVty9o/)
 
-The Code of Conduct Survey isn't open yet. Would like to release it at the conference in October. Original plan was to open it at the end of the year. Voted is to approve the survey and release before IslandoraCon 2019. Melissa is going to take the survey to the rest of the members for a vote.  
+The Code of Conduct Survey isn't open yet. Would like to release it at the conference in October. Plan is to leave it open until early 2020. Voted is to approve the survey and release before IslandoraCon 2019. Melissa is going to take the survey to the rest of the members for a vote.  
            
 ## New Business
 
