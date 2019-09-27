@@ -6,7 +6,7 @@ https://zoom.us/j/968367412
 
 ## Old Business
 
-Previous meeting notes: https://github.com/Islandora/islandora/wiki/TAG-Meeting---August-30
+Previous meeting notes: https://github.com/Islandora/islandora/wiki/TAG-Meeting---August-30-2019
 
 - More frequent release schedule
 
