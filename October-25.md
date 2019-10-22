@@ -15,14 +15,16 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 - [New Security Workflow from the TAG](https://docs.google.com/document/d/10d4F2_-xtdRam101Mfz_SO0D0rkvNmWgYYUj3NigKaI)
 - [Islandora 8 Committers Workflow (also from the TAG)](https://docs.google.com/document/d/1ZhUxAeTXyI1QCn34abP7hdT7gMfItm9-oEcNFYCoJDA/edit#)
-- Retiring irc in favor of Slack
+- Officially retiring irc in favor of Slack
+- LSAP: [Islandora Cookbook](https://github.com/manez/Islandora-Cookbook)
+     - [Proposal](https://groups.google.com/d/msg/islandora/Ym7zkiTQQ1k/vduACnOdDgAJ)
 
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
-* ** Multi-tenancy Interest Group (?)
+* **Multi-tenancy Interest Group** (Brandon)
    
 ## Islandora 8
 
