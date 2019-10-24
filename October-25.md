@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 - Officially retiring irc in favor of Slack
 - LSAP: [Islandora Cookbook](https://github.com/manez/Islandora-Cookbook)
      - [Proposal](https://groups.google.com/d/msg/islandora/Ym7zkiTQQ1k/vduACnOdDgAJ)
+- Fedora OCFL decision coming up. [Document outlining options](https://docs.google.com/document/d/1RE8M7882JSSCvL5H9QKo5eWGrHWFtZ1uHkkHenTX5mU) - what does the Islandora community want?
 
 ## Interest Group Updates
 
