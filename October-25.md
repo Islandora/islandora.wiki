@@ -76,3 +76,50 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 - Propose that we vote to deprecate IRC where possible
 - vote to approve in chat - 9 yes - 2 abstain
 
+## LSAP: Islandora Cookbook (Melissa)
+- Has been working on it in personal Github and would like to move it to Labs ( will never get into release so makes sense for it to live in labs)
+- Where do we draw the line? - if something becomes core inslandora we will "graduate" it to release - okay to let it be "fuzzy" with the understanding that we can move things back and forth when it makes sense.
+- the goal is to make it more discoverable
+- vote to approve in chat - 9 yes - 0 abstain
+
+## Fedora OCFL decision coming up. (Melissa and Danny)
+- Fedora leadership feels that OCFL needs to be core to Fedora - 
+- But... OCFL is intended to be immutable - that is in opposition to some Fedora installs where things are versioned
+does it work "on" an OCFL file system or does it "create" one?
+- what does that do re: bloat? several options have been explored
+- currently liaising with OCFL to explore versioning/mutable head options
+- would it be better to build a versioning side process?
+- not a final decision point at this moment - but important to be aware and prepped to provide input
+
+## Metadata IG (Rosie)
+- Met last monday - attempted a CSV migration and learned a few lessons - will continue to work with it
+- https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/master/Meetings/2019_10_21.md
+
+## IR interest group (Bryan)
+- Call yesterday - pushed to next month
+
+## ISLE Interest Group (Martha or Gavin)
+- something interesting is happening re: Dockerizing Islandora 8 
+- https://docs.google.com/document/d/1QZH-JFfroIA8NUFJu2NDwbmKV6ygCY7SjW001g8FeOU/edit
+
+## Multi-tenancy Interest Group (Brandon)
+- A lot of progress has been made at IslandoraCon 
+- looking for a meeting to talk about the progress that shows in the github issue
+
+## Islandora 8
+
+- DeClaw process has started and is fairly successful with a few kinks - no builds interrupted
+- gets claw out of all of our URLs - removing Claw URLs from all documentation and code files
+- https://islandora.github.io/documentation/
+- https://docs.google.com/spreadsheets/d/10KUQGfDP5x4uHnvkVtz8EV_S0pjLFxrJqSYhcMf7-C0/edit#gid=0 <- CLAWdit sheet
+
+- trying to push out another version of 8 before the end of the year?  chose to overlap with Fedora 6 because this is a documentation sprint
+- Sign up sheet: https://docs.google.com/spreadsheets/d/1s5GCs9zrJsXevOulyRehpC-wdn4ShOVvEeaHDN_A2eo
+
+- testing sprint possible in December - then possibility of fixes and release in late December
+- Versioning is being worked on by Arizona State - being done and reviewed by the community!
+
+- FITS work by UPEI would be great to pull in
+
+
+
