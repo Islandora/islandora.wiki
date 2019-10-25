@@ -13,7 +13,7 @@ https://github.com/Islandora/islandora/wiki/TAG-September-27
 ## New Business
 
 - Policy on updates between versions?
-    - Fedora 5 now uses the db instead of a filesystem
-    - Installer now targets Ubuntu 18.04
+    - Fedora 5 now uses a relational db for backend instead of a file db.
+    - Installer now targets Ubuntu 18.04.
 - Dockerizing Islandora 8
     - Policy for maintaining an environment?
