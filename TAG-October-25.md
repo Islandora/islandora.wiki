@@ -29,7 +29,12 @@ https://github.com/Islandora/islandora/wiki/TAG-September-27
     - This might all be best solved in documentation that describes upgrades in detail. 
     - Should try an upgrade from 1 - 1.1 to see what it looks like. 
     - Should the playbook be versioned differently from Islandora?   
-    - What is a version in Islandora 8 when it pulls in so many other components?  Want to avoid versioning things every time a release happens, even if they didn't change (gsearch filters). 
+    - What is a version in Islandora 8 when it pulls in so many other components?  Want to avoid versioning things every time a release happens, even if they didn't change (gsearch filters).  Create a compatibility matrix?
     - Having something like ISLE will help, where things are separated and in containers and versions specified.
     - Some folks don't want scripts like Ansible provisioning a machine for them. 
     - Need to be clear about expectations here, both in what we're going to do and what users can expect. 
+    - What is the expectation of support for Islandora 8 in this context?  What are the requirements for upgrades/support? As it can be complicated to support these systems where it brings many separate and non Islandora related tools together.
+  - Preservation - and paths for preservation. Can offer up tools and options for preservation.
+    - bagIt is mostly used for data transitioning.  
+    - Create recommendations about tools you can use to do this stuff and what they do. Detail the best practices - and create them, as a community, as we go forward.
+    
