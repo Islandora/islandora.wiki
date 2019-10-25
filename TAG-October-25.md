@@ -1,6 +1,10 @@
 https://zoom.us/j/968367412
 
 # Attending
+* Danny Lamb
+* Jared Whiklo
+* Jonathan Green
+* Bethany Seeger (notes)
 
 # Agenda
 
