@@ -2,19 +2,20 @@
 * Notes: Aaron Choate
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
-
-Aaron Choate
-Don Richards
-Jeffrey Rubin
-Janice Banser
-Gabriela
-Brandon Weigel
-Rosie Le Faive
-Jonathan Green
-Melissa Anez
-Martha Tenney
-Daniel
-Weixuan
+# Attendees:
+ 
+- Aaron Choate
+- Don Richards
+- Jeffrey Rubin
+- Janice Banser
+- Gabriela
+- Brandon Weigel
+- Rosie Le Faive
+- Jonathan Green
+- Melissa Anez
+- Martha Tenney
+- Daniel
+- Weixuan
 
 # Agenda
 
@@ -52,3 +53,12 @@ Weixuan
 * Notes: Danny Lamb
 
 # Minutes
+
+## New Security Workflow from the TAG (Danny)
+ - Revised workflow for critical vulnerabilities (taken over from security interest group which is on hiatus)
+ - added the fact that it should be advertised when updates get made
+ - why patches only on Wednesdays? (and not Monday and Tuesday) - no change - makes it so people know when to expect it
+ - suggestion for creating a specific list where people who are wanting to be alerted first - added to workflow
+ - PR version on the Islandora page so it is easy to see that we "have" a security update policy
+ - vote to approve in chat - 9 yes - 3 abstain
+
