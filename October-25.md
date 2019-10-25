@@ -121,5 +121,33 @@ does it work "on" an OCFL file system or does it "create" one?
 
 - FITS work by UPEI would be great to pull in
 
+## Islandoracon takeaways
 
+- Sent out survey midweek this week (and advertise the Arizona Cmap) - wants to hold till next meeting
+- early feedback:
+- everybody really loved the food... 
+- most people would like it to next go to East US/Canada
+- liked the format - with slight mods to some of the timing and insert some breaks/transfer time
+- code of conduct progress is on the survey - initial takeaway is to it needs to be emphasized before the workshops
+- accessibilty - push in chairs
+- "agressive aiding" - how to provide guidance from an authoritative source?
+
+- appreciation for the quiet room
+- appreciation of the pronoun and flair stickers
+
+- how to emphasize inclusion and accessibility in location selection
+
+- USEathon extremely successful
+
+- need to be more careful on the dates
+
+##Round Table
+
+Rosie - 
+Still working on RDM work and looking for directions to uploading large files (Tusk?)
+
+Don -
+two open positions
+https://www.lib.utk.edu/employment/position/it-analyst-ii-software-developer/
+trying to work through on testing migrations
 
