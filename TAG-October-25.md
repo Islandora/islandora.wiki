@@ -31,10 +31,10 @@ https://github.com/Islandora/islandora/wiki/TAG-September-27
     - Should the playbook be versioned differently from Islandora?   
     - What is a version in Islandora 8 when it pulls in so many other components?  Want to avoid versioning everything every time a release happens, esp. if they didn't change.  Version things separately and create a compatibility matrix?
     - Having something like ISLE will help, where things are separated and in containers and versions specified.
-    - Some folks don't want scripts like Ansible provisioning a machine for them. 
+    - Some folks don't want scripts like Ansible provisioning a machine for them for security reasons/concerns.
     - Need to be clear about expectations here, both in what we're going to do and what users can expect. 
-    - What is the expectation of support for Islandora 8 in this context?  What are the requirements for upgrades/support? As it can be complicated to support these systems where it brings many separate and non Islandora related tools together.
+    - What _is_ the expectation of support for Islandora 8 in this context?  What are the requirements for upgrades/support? As it can be complicated to support these systems where it brings many separate and non Islandora related tools together.
   - Preservation - and paths for preservation. Can offer up tools and options for preservation.
-    - bagIt is mostly used for data transitioning.  
-    - Create recommendations about tools you can use to do this stuff and what they do. Detail the best practices - and create them, as a community, as we go forward.
+    - bagIt is mostly used for data transitions.  
+    - Create recommendations about tools you can use to do this stuff and what they do. Detail the best practices - and create them, as a community, as we go forward.  Best practices will emerge as the software gets used more and more.
     
