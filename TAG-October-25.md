@@ -18,3 +18,18 @@ https://github.com/Islandora/islandora/wiki/TAG-September-27
     - Installer now targets Ubuntu 18.04.
 - Dockerizing Islandora 8
     - Policy for maintaining an environment?
+
+## Notes
+ - Fedora FYI - Decision of using OCFL with a mutable head, which is not quite in the specification (yet).  
+ - Policy on updates between versions: 
+    - How do we define this as it's complicated.  For example going from Fedora 5 to 6, where the data model changes and something has to be done to the data. But Islandora 8 itself hasn't changed, so how do we make sure that this issue is addressed.
+    - There are things the users are going to have to do that are outside of Islandora 8's concern. 
+    - Ubuntu 16.04 - 18.04 - ISLE (Dockerization) might be able to help with this part. 
+    - configuration changes might fall in this category, too.   
+    - This might all be best solved in documentation that describes upgrades in detail. 
+    - Should try an upgrade from 1 - 1.1 to see what it looks like. 
+    - Should the playbook be versioned differently from Islandora?   
+    - What is a version in Islandora 8 when it pulls in so many other components?  Want to avoid versioning things every time a release happens, even if they didn't change (gsearch filters). 
+    - Having something like ISLE will help, where things are separated and in containers and versions specified.
+    - Some folks don't want scripts like Ansible provisioning a machine for them. 
+    - Need to be clear about expectations here, both in what we're going to do and what users can expect. 
