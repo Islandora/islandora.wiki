@@ -141,13 +141,13 @@ does it work "on" an OCFL file system or does it "create" one?
 
 - need to be more careful on the dates
 
-##Round Table
+## Round Table
 
-Rosie - 
-Still working on RDM work and looking for directions to uploading large files (Tusk?)
+ - Rosie - Still working on RDM work and looking for directions to uploading large files (Tusk?)
 
-Don -
-two open positions
+ - Don - two open positions
+
 https://www.lib.utk.edu/employment/position/it-analyst-ii-software-developer/
+
 trying to work through on testing migrations
 
