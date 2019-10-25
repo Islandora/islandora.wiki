@@ -1,9 +1,20 @@
 * Chair: Don Richards
-* Notes: Donald Moses
+* Notes: Aaron Choate
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
 
-* Attending: 
+Aaron Choate
+Don Richards
+Jeffrey Rubin
+Janice Banser
+Gabriela
+Brandon Weigel
+Rosie Le Faive
+Jonathan Green
+Melissa Anez
+Martha Tenney
+Daniel
+Weixuan
 
 # Agenda
 
