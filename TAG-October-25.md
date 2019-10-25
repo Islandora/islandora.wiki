@@ -27,9 +27,9 @@ https://github.com/Islandora/islandora/wiki/TAG-September-27
     - Ubuntu 16.04 - 18.04 - ISLE (Dockerization) might be able to help with this part. 
     - configuration changes might fall in this category, too.   
     - This might all be best solved in documentation that describes upgrades in detail. 
-    - Should try an upgrade from 1 - 1.1 to see what it looks like. 
+    - Should try an upgrade from 1 - 1.1 to see what it looks like.  Perhaps add this as a test case for each new release: having someone walk through an upgrade from the previous release and document what's involved for each component. 
     - Should the playbook be versioned differently from Islandora?   
-    - What is a version in Islandora 8 when it pulls in so many other components?  Want to avoid versioning things every time a release happens, even if they didn't change (gsearch filters).  Create a compatibility matrix?
+    - What is a version in Islandora 8 when it pulls in so many other components?  Want to avoid versioning everything every time a release happens, esp. if they didn't change.  Version things separately and create a compatibility matrix?
     - Having something like ISLE will help, where things are separated and in containers and versions specified.
     - Some folks don't want scripts like Ansible provisioning a machine for them. 
     - Need to be clear about expectations here, both in what we're going to do and what users can expect. 
