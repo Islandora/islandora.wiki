@@ -18,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Report for the Board](https://docs.google.com/document/d/1x5Dc--3M74n10qtnlQ-DD5JIajYWzWFrBatp2b-GPcc)
 * Bulk Ingest Interest Group?
+* CoC Report
 * Message retention policy for ICC Slack channel
 
 ## Interest Group Updates
