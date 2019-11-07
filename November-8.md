@@ -9,8 +9,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Old Business
 
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
- 
+- [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
+- [New Security Workflow from the TAG](https://docs.google.com/document/d/10d4F2_-xtdRam101Mfz_SO0D0rkvNmWgYYUj3NigKaI) - approved
+- [Islandora 8 Committers Workflow (also from the TAG)](https://docs.google.com/document/d/1ZhUxAeTXyI1QCn34abP7hdT7gMfItm9-oEcNFYCoJDA/edit#) - approved
+- LSAP: [Islandora Cookbook](https://github.com/manez/Islandora-Cookbook) - approved and transferred ownership
            
 ## New Business 
 
