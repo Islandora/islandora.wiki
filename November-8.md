@@ -14,13 +14,15 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
            
 ## New Business 
 
+* [Report for the Board](https://docs.google.com/document/d/1x5Dc--3M74n10qtnlQ-DD5JIajYWzWFrBatp2b-GPcc)
+* Bulk Ingest Interest Group?
 
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
-* **IR interest group** (Bryan)
+* **IR Interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
-* ** Multi-tenancy Interest Group (?)
+* ** Multi-tenancy Interest Group (Brandon)
    
 ## Islandora 8
 
