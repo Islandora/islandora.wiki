@@ -93,8 +93,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   - Rosie LeFaive
     - RDM project is going into its second quarter
     - Gave a sweet webinar yesterday
-  - Melissa
-    - 
   - Gavin Morris
     - Looking forward to working Islandora 8.
   - Brandon Weigel
