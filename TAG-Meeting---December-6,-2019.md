@@ -2,6 +2,13 @@ https://zoom.us/j/968367412
 
 # Attending
 
+- Daniel Lamb
+- Bethany Seeger
+- Jonathan Green
+- Jared Whiklo :stars:
+- Rosie LeFaive
+- Derek Merleaux
+
 # Agenda
 
 ## Old Business
