@@ -21,7 +21,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Don)
 * **ISLE Interest Group** (Martha or Gavin)
-* ** Multi-tenancy Interest Group ** (Brandon)
+* **Multi-tenancy Interest Group** (Brandon)
    
 ## Islandora 8
 
