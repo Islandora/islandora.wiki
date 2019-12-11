@@ -15,6 +15,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 
+* Update LSAP to cover Dev-Ops
+
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
