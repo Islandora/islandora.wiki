@@ -23,7 +23,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan)
 * **ISLE Interest Group** (Martha or Gavin)
-* ** Multi-tenancy Interest Group (?)
+* **Multi-tenancy Interest** Group (Brandon)
    
 ## Islandora 8
 
@@ -34,6 +34,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Next meeting January 17
 
 * Chair: Marcus Barnes
-* Notes: Will Panting
+* Notes: Dan Aitken
 
 # Minutes
