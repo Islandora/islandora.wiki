@@ -15,7 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 
-* Update LSAP to cover Dev-Ops
+* Update LSAP to cover Dev-Ops, Islandora 8
 
 
 ## Interest Group Updates
