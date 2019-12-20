@@ -89,7 +89,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * **Round Table**
 
-  * Janice - working on requirements analysis for migration to of current D6 IR to Islandora 8
+  * Janice - working on requirements analysis for migration of current D6 IR to Islandora 8
   * Brandon - experimenting with ISLE, trying to build a sandbox
   * Rosie - RDM project in last quarter, mini crunch to remove the dependency on Islandora defaults, rebuilding Islandora RDM defaults good example of how to customize Islandora
   * Danny - going thro documentation from QA Dan 
