@@ -45,7 +45,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Islandora Foundation been working with ISLE to make sure process aligns with I8 process
   * Contribution would include about dozen github repos and 10 docker hub repos and documentation 
   * Propose would go into Islandora documentation, would stay up to date same as current Islandora documentation 
-  * Timing before end of Feb would be best, ISLR Mellon grant due by the end of Feb
+  * Timing before end of Feb would be best, ISLE Mellon grant due by the end of Feb
   * Not much involved to modifying the LSAP
   * Danny -- DevOps maintainers should be allowed to maintain own workflow - will bring to another meeting
   * Q: how containers of ILSE 7 maintained? 
