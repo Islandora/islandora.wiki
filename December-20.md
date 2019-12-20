@@ -40,7 +40,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## New Business
   * Update LSAP to include Islandora-Devops 
-  * Propose to [submit ILSE to Islandora 7](https://docs.google.com/document/d/1vm5cNdJ-42RTVn8KFtYTWqWu8lACwHZl03Ye8-F9u84/edit?folder=1gYGQIkuL5RsGDoBMTluDhzVmrJXuDOHX#heading=h.z7msf3st5nfe)
+  * Propose to [submit ISLE to Islandora 7](https://docs.google.com/document/d/1vm5cNdJ-42RTVn8KFtYTWqWu8lACwHZl03Ye8-F9u84/edit?folder=1gYGQIkuL5RsGDoBMTluDhzVmrJXuDOHX#heading=h.z7msf3st5nfe)
   * Islandora-DevOps not covered under LSAP procedure, need to re-write language around that
   * Islandora Foundation been working with ISLE to make sure process aligns with I8 process
   * Contribution would include about dozen github repos and 10 docker hub repos and documentation 
@@ -50,7 +50,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Danny -- DevOps maintainers should be allowed to maintain own workflow - will bring to another meeting
   * Q: how containers of ILSE 7 maintained? 
     * Interim plan to recruit people, for now, Born Digital and David KC will maintain. 
-  * Q: How will this affect tags in the Repos? Will Isle be leveraging tags?
+  * Q: How will this affect tags in the Repos? Will ISLE be leveraging tags?
     * Have been using tagging in 7 would work with Foundation to use appropriate tagging
   * Q: Are there any requirements around maintenance if DevOps made similar to Labs?
     *  Must define a workflow (In LSAP)
