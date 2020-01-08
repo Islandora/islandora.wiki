@@ -40,11 +40,17 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ***
 
-### Committers' Calls
+### Committers' Calls (7.x)
 
 - [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
 
 *** 
+
+### Islandora 8 Tech calls
+
+- Islandora 8 Call (formerly CLAW Call) agendas and notes are in the [Islandora (8) documentation wiki](https://github.com/Islandora/documentation/wiki) (a separate repository).
+
+***
 
 ### Meetings: Coordinating Committee, Technical Advisory Group
 
