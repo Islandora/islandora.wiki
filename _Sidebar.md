@@ -39,6 +39,7 @@ Coordinating Committee Meetings
 * [2017 Meetings](https://github.com/Islandora/islandora/wiki/2017-Meetings)
 * [2018 Meetings](https://github.com/Islandora/islandora/wiki/2018-Meetings)
 * [2019 Meetings](https://github.com/Islandora/islandora/wiki/2019-Meetings)
+* [2020 Meetings](https://github.com/Islandora/islandora/wiki/2020-Meetings)
 
 7.x-1.4 release meetings (legacy)
 * [[7x14-Meetings]]
