@@ -15,6 +15,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
            
 ## New Business 
 
+* [Stats Collection Suggestions from the TAG](https://docs.google.com/document/d/1v6yWm_vWGTiQCtNQExvsm8TMshlZCZkSYvQ_1fXuAIw/edit)
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
@@ -25,13 +27,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
 
 ## Islandora Camps
+
 * Islandora/Fedora Camp
 * iCampPEI
 * iCampEU?
 * Islandoracon 2021
 
 ## Round Table
-
 
 ## Next meeting January 31
 * Chair: Dan Aitken
