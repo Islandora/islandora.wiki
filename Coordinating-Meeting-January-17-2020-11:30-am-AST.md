@@ -10,12 +10,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
- 
+* Website updates
+* Update LSAP to cover Dev-Ops, Islandora 8
            
 ## New Business 
-
-* Update LSAP to cover Dev-Ops, Islandora 8
-
 
 ## Interest Group Updates
 
@@ -27,6 +25,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
 
 ## Islandora Camps
+* Islandora/Fedora Camp
+* iCampPEI
+* iCampEU?
+* Islandoracon 2021
 
 ## Round Table
 
