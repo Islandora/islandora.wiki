@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* [Draft EOI for Islandoracon 2021](https://docs.google.com/document/d/1dhv9wRkdvDyx2am7B_JMShFTYD7DPIX33q1MpmPpiso/edit)
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
