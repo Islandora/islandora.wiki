@@ -44,6 +44,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Melissa Anez         | Islandora Foundation                                     | :+1:         | :+1:         |
 | Jeffery Antoniuk     | CWRC                                                     | :+1:         | :+1:         |
 | Hertzel Armengol     | Born-Digital                                             | :+1:         | :+1:         |
+| Francesca Baird      | Wesleyan University                                      | :+1:         | :-1:         |
 | Nigel Banks          |                                                          | :+1:         | :-1:         |
 | Janice Banser        | Simon Fraser University                                  | :+1:         | :+1:         |
 | Marcus Barnes        | University of Toronto Scarborough                        | :+1:         | :+1:         |
