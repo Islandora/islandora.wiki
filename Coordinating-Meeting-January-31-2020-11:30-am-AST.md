@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
+* [CoC Survey](https://forms.gle/HodMr9Ltz2bX4Q3i8)
             
 ## New Business 
 
@@ -25,6 +26,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
 
 ## Islandora Camps
+* Islandora/Fedora in AZ
+* iCampPEI
 
 ## Round Table
 
