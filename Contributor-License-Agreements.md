@@ -78,6 +78,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Peter MacDonald      | Hamilton College                                         | :+1:         | :-1:         |
 | Mitch Mackenzie      |                                                          | :+1:         | :-1:         |
 | Simon Mai            | PALS                                                     | :+1:         | :-1:         |
+| Mark McFate          | Grinnell College                                         | :+1:         | :-1:         |
 | Matthew Miguez       | Florida State University                                 | :+1:         | :-1:         |
 | Ashok Modi           |                                                          | :+1:         | :-1:         |
 | Althaf Mohamed       | Honeywell                                                | :+1:         | :-1:         |
