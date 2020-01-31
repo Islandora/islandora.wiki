@@ -17,6 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * New LSAP: [ISLE Phase III](https://github.com/Born-Digital-US/isle-dc)
+     * [listserv post](https://groups.google.com/d/msg/islandora/QOEL6pfrzYM/OyHyTGwAAwAJ)
 
 ## Interest Group Updates
 
