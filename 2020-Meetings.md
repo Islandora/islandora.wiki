@@ -11,3 +11,4 @@
 # Technical Advisory Group
 
 - [[TAG - January 10]]
+- [[TAG - January 31]]
