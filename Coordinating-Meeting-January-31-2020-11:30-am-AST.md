@@ -11,10 +11,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2019-Meetings) 
 * [CoC Survey](https://forms.gle/HodMr9Ltz2bX4Q3i8)
+* [Draft EOI for Islandoracon 2021](https://docs.google.com/document/d/1dhv9wRkdvDyx2am7B_JMShFTYD7DPIX33q1MpmPpiso/edit)
+
             
 ## New Business 
 
-* [Draft EOI for Islandoracon 2021](https://docs.google.com/document/d/1dhv9wRkdvDyx2am7B_JMShFTYD7DPIX33q1MpmPpiso/edit)
+* New LSAP: [ISLE Phase III](https://github.com/Born-Digital-US/isle-dc)
 
 ## Interest Group Updates
 
