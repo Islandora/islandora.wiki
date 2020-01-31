@@ -63,7 +63,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 We need to keep our messaging clear around the various options (vagrant, docker, etc). Don is happy to work with this group if anything is needed on the vagrant side.
 
-Vote is called an all present are in favor. melissa will follow-up with absent members by email.
+melissa notes that all parameters in the [LSAP process](https://islandora.ca/developers/lsap) appear to have been met.
+
+Vote is called an all present are in favor. Melissa will follow-up with absent members by email.
 
 
 ## Interest Group Updates
