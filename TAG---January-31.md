@@ -5,7 +5,8 @@ https://zoom.us/j/968367412
 # Agenda
 
 ## Old Business
-[[TAG--January-10]]
+
+https://github.com/Islandora/islandora/wiki/TAG---January-10
 
 ## New Business
 
