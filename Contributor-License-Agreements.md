@@ -111,4 +111,5 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Brandon Weigel       | BCELN                                                    | :+1:         | :-1:         |
 | Jared Whiklo         | University of Manitoba                                   | :+1:         | :+1:         |
 | Megan Will           | University of Texas at Austin                            | :+1:         | :-1:         |
+| Jason Williams       | Johns Hopkins University                                 | :+1:         | :-1:         |
 | John Yobb            | University of Saskatchewan                               | :+1:         | :-1:         |
