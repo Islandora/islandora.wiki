@@ -49,6 +49,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | Janice Banser        | Simon Fraser University                                  | :+1:         | :+1:         |
 | Marcus Barnes        | University of Toronto Scarborough                        | :+1:         | :+1:         |
 | Daniel Bernstein     | LYRASIS                                                  | :+1:         | :+1:         |
+| Aaron Birkland       | Johns Hopkins University                                 | :+1:         | :-1:         |
 | Kevin Bowrin         | Carleton University                                      | :+1:         | :-1:         |
 | Bryan Brown          | Florida State University                                 | :+1:         | :-1:         |
 | Paul Church          | Ryerson University                                       | :+1:         | :-1:         |
