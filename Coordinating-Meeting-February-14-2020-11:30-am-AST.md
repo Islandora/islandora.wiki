@@ -13,10 +13,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* [Report](https://docs.google.com/document/d/1vfOccrx9xb8aqzMKNPBPq3tglU1scVWxPeiGVt5HCck/edit?usp=sharing) for Board of Directors
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
-* **IR interest group** (Bryan)
+* **IR interest group** (Don)
 * **ISLE Interest Group** (Martha or Gavin)
 * **Multi-tenancy Interest** Group (Brandon)
    
