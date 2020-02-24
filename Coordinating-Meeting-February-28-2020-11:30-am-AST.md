@@ -7,6 +7,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
+## Welcome to new members
+* David Kwasny, University of Toronto Scarborough
+
+
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
@@ -16,7 +20,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
-* **IR interest group** (Bryan)
+* **IR interest group** (Don)
 * **ISLE Interest Group** (Martha or Gavin)
 * **Multi-tenancy Interest** Group (Brandon)
    
