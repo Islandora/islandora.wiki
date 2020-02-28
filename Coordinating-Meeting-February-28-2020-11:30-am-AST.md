@@ -90,7 +90,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   * Reviewed MVP document for 8 (created in 2016, not much has changed on doc and needed updates)
   * This month, going over doc again and reviewing what has been built and taken care of.
   * Creating instructions on how to assemble an IR in Drupal 8
-  * Don to followup with notes.
+  * IRIG MVP doc https://docs.google.com/document/d/14IAtsKVhDa4F9Bvjy9ajD4LeEz18HDNUBKu67z8_f6Q
+  * Notes from meeting: https://docs.google.com/document/d/1IpFSUFM8HfEaQIv008W6lxmCUwl_Xm-Wxs0V0fPWEZQ/edit
 
 * **ISLE Interest Group** (Martha or Gavin)
 
