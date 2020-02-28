@@ -123,7 +123,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Round Table
 
-* Don Richards - Created gist for vagrant snapshots and rollback when developing on Islandora 8 and from the Ansible playbook for local developement. https://gist.github.com/DonRichards/ad84282f44fc09e7b4ebf4bd45687db8 
+* Don Richards - Created [gist](https://gist.github.com/DonRichards/ad84282f44fc09e7b4ebf4bd45687db8) for vagrant snapshots and rollback when developing on Islandora 8 and from the Ansible playbook for local developement.  
 
 * Daniel Aitken - Nothing to report.
 
