@@ -10,8 +10,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
+* Launching the new website
             
 ## New Business 
+
+* VPAT for Islandora 
+    8 [listserv link](https://groups.google.com/forum/#!topic/islandora/M-yTiHJIxhs)
 
 ## Interest Group Updates
 
