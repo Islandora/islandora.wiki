@@ -14,8 +14,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* ISLE 7's end game
 * VPAT for Islandora 
-    8 [listserv link](https://groups.google.com/forum/#!topic/islandora/M-yTiHJIxhs)
+    8 [listserv link]- (https://groups.google.com/forum/#!topic/islandora/M-yTiHJIxhs)
 
 ## Interest Group Updates
 
