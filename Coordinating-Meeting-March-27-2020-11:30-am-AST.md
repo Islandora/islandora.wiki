@@ -7,6 +7,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
 
+## Check In
+
+* How are you doing? How are things where you are now? 
+
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
