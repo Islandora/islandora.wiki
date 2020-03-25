@@ -18,6 +18,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * Messaging about resources/community
+* How can we help?
+    * Projects for excess work-from-home time
+    * Resources
+    * Virtual networks
+
 
 ## Interest Group Updates
 
