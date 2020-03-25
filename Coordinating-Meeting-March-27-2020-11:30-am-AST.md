@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* Messaging about resources/community
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
@@ -24,6 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Camps
 
+* Postponing iCampPEI
 ## Round Table
 
 
