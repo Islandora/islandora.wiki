@@ -20,7 +20,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |                      | METRO.org                                                |              | :+1:         |
 |                      | Michigan State University                                |              | :+1:         |
 |                      | New York Academy of Medicine                             |              | :+1:         |
-|                      | NGB Software Consulting                                  | :+1:         | :+1:         |
+|                      | NGB Software Consulting                                  |              | :+1:         |
 |                      | PALS                                                     |              | :+1:         |
 |                      | Queen's University Library                               |              | :+1:         |
 |                      | Simon Fraser University                                  |              | :+1:         |
