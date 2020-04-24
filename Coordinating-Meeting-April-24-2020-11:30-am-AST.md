@@ -32,7 +32,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
 
-## Next meeting April 24 
+## Next meeting May 8
 * Chair: Aaron Choate
 * Notes: Wilhelmina Randtke
 
