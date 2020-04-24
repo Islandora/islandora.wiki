@@ -29,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting June 19
 * Chair: Brandon Weigel
-* Notes: 
+* Notes: Gabriela Mircea
 
 
 ## Minutes 
