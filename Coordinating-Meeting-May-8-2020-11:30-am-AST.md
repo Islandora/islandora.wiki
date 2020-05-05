@@ -10,8 +10,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
 
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
+* Islandora Online: survey results & next steps
             
 ## New Business 
+
+* Testing break out rooms
+* Another vital test: Zoom Pictionary
 
 ## Interest Group Updates
 
@@ -22,7 +26,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
    
 ## Islandora 8
 
-## Islandora Camps
 
 ## Round Table
 
