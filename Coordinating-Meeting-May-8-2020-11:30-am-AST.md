@@ -14,7 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
-* Testing break out rooms
+* [Report for BoD](https://docs.google.com/document/d/1V6OInygX6HsPPOMJqlGAXB9s4r96xOwucBAsZs1hons/edit?usp=sharing)
+* Testing break out rooms (let's save this for the end, in case it breaks the meeting)
 * Another vital test: Zoom Pictionary
 
 ## Interest Group Updates
