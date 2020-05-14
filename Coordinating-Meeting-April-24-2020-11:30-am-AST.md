@@ -87,6 +87,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
   - Wei
     - Having tons of fun WFH
     - Evaluating and exploring Islandora 8 at UManitoba
-  - Wilhemina
+  - Wilhelmina
     - Still doing Digital Library Platform Selection
     - Drupal 7 EOL is coming up fast
