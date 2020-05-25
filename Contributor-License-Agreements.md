@@ -4,6 +4,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 |----------------------|----------------------------------------------------------|--------------|--------------|
 |                      | Arizona State University Library                         |              | :+1:         |
 |                      | Barnard College                                          |              | :+1:         |
+|                      | Bucknell University                                      |              | :+1:         |
 |                      | Catalyst.Net                                             |              | :+1:         |
 |                      | Canadian Writing Research Collaboratory                  |              | :+1:         |
 |                      | Cherry Hill Co.                                          |              | :+1:         |
