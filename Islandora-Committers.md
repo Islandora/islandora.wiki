@@ -44,7 +44,6 @@ The following is an alphabetized list of the current Islandora committers:
 | Mark Jordan      | Simon Fraser University            |
 | Danny Lamb       | Islandora Foundation               |
 | Donald Moses     | University of Prince Edward Island |
-| William Panting  | discoverygarden inc.               |
 | Kim Pham         | University of Toronto Scarborough  |
 | Diego Pino       | Metro.org                          |
 | Paul Pound       | University of Prince Edward Island |
@@ -63,6 +62,7 @@ The following is an alphabetized list of the prior Islandora committers:
 | Nigel Banks      | Independent Contractor             |
 | Rosie Le Faive   | University of Prince Edward Island |
 | Mitch MacKenzie  | Independent Contractor             |
+| William Panting  |                                    |
 | Matthew Perry    |                                    |
 | Nick Ruest       | York University                    |
 
