@@ -23,6 +23,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
 
 ## Islandora Camps
+* [Islandora Online CFP](https://forms.gle/ygSY9QeFj5Uybjfx9) open until the 10th!
+   * please participate!
 
 ## Round Table
 
