@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* Review [LSAP](https://islandora.ca/lsap) - "Three institutions" rule for Core creates a difficult barrier for i8 contributions.
+
 ## Interest Group Updates
 
 * **Metadata IG** (Rosie)
