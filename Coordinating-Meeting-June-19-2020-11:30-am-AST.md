@@ -17,6 +17,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* [LSAP](https://islandora.ca/lsap) for [Islandora Repository Reports](https://groups.google.com/d/msg/islandora/kNuWGyWdcIs/wS3Sd9TSAwAJ)
+
 
 ## Interest Group Updates
 
