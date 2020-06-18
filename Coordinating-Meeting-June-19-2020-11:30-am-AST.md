@@ -31,6 +31,15 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Islandora Online
 
+* [Overall schedule](https://islandora.ca/events/islandora-online-2020) set.
+   * Islandora 8
+   * Metadata
+   * Migrations
+   * IR
+* Need moderators!
+* Lessons learned from CTDA?
+
+
 ## Round Table
 
 
