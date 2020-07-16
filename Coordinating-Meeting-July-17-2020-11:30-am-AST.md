@@ -27,6 +27,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 * Starts next week!
 * Still need moderators!
+* One more game test: skribbl
  
  
 ## Round Table
