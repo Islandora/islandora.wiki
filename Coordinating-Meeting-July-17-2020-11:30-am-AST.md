@@ -28,6 +28,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Starts next week!
 * Still need moderators!
 * One more game test: skribbl
+* Logic problem: [live-captioning](https://www.live-captioning.com/) for accessibility. Can we adapt this to Islandora Online?
  
  
 ## Round Table
