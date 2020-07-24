@@ -42,11 +42,10 @@ The TAG may consult with Islandora Committers about development goals and other 
 
 ## Current Members
 
-* Jared Whiklo (University of Manitoba)
-* Bryan Brown (Florida State University)
-* William Panting (discoverygarden, Inc.)
-* Jonathan Green (LYRASIS)
-* Derek Merleaux (Born-Digital)
-* Rosie Le Faive (University of Prince Edward Island)
-* Bethany Seeger (Amherst College)
-* Carolyn Moritz (Vassar College)
+- Bryan Brown (Florida State University)
+- Jonathan Green (LYRASIS)
+- Rosie Le Faive (University of Prince Edward Island)
+- Derek Merleaux (Born-Digital)
+- Bethany Seeger (Johns Hopkins University)
+- Jared Whiklo (University of Manitoba)
+
