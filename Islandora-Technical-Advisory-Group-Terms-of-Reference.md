@@ -24,7 +24,7 @@ The Technical Advisory Group is nominated and elected by the Board of Directors 
 The TAG will not exceed eight members. Representatives on the TAG should at least include, if possible:
 
 * An Islandora 7.x Committer
-* An Islandora CLAW Committer
+* An Islandora 8 Committer
 * Representatives from two different service providers
 * Representatives from two different university libraries
 
