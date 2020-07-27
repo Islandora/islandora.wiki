@@ -16,6 +16,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Adding another line of conversation for i8: User's Call?
    * Could take the form of a text-based meeting in Slack
+* Renaming our default branch
  
 ## Interest Group Updates
  
