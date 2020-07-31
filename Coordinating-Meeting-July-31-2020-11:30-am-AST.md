@@ -14,6 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* Welcome to new members: Dara Virks
+* Islandora 8 [survey's up!](https://docs.google.com/forms/d/1Y7Gdlq31Jn-OQ8lfPR9fgc7FS0l3k3Vhq3VK99FG-Tw)
 * Adding another line of conversation for i8: User's Call?
    * Could take the form of a text-based meeting in Slack
 * Renaming our default branch
