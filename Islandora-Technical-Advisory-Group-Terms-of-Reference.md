@@ -43,9 +43,11 @@ The TAG may consult with Islandora Committers about development goals and other 
 ## Current Members
 
 - Bryan Brown (Florida State University)
+- Joanna DiPasquale (Union College, ICG)
 - Jonathan Green (LYRASIS)
 - Rosie Le Faive (University of Prince Edward Island)
 - Derek Merleaux (Born-Digital)
 - Bethany Seeger (Johns Hopkins University)
+- Seth Shaw (University of Nevada, Las Vegas)
 - Jared Whiklo (University of Manitoba)
 
