@@ -11,6 +11,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
  
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
+* Islandora 8 [survey](https://docs.google.com/forms/d/1Y7Gdlq31Jn-OQ8lfPR9fgc7FS0l3k3Vhq3VK99FG-Tw) closing today?
+* User Call
             
 ## New Business 
  
