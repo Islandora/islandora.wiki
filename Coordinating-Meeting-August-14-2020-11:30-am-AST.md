@@ -15,6 +15,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * User Call
             
 ## New Business 
+
+* [Report for BoD](https://docs.google.com/document/d/1ig1aZ-QaTo_k1rEYjLUItQCvKMImdapXgW-kLDVilqI/edit?usp=sharing)
  
 ## Interest Group Updates
  
