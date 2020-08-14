@@ -38,3 +38,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
  
 ## Minutes 
+
+- Survey Closes Today?
+  - We've decided to extend the survey for a week and continue promotion to try and get more responses.
+- Users Meeting
+  - First Meeting will be on the 20th of August
+-  
