@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
             
 ## New Business 
+
+* Can we revive the Documentation Interest Group?
  
 ## Interest Group Updates
  
