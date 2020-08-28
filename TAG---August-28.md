@@ -34,3 +34,23 @@ Obstacle: software is disjointed, less coherent than it could be. Priority is to
 Need to:
 * Categorize
 * Note code vs documenting (so we can have parallel paths)
+** Documenting loops back into coding; how to make this process smoother?
+
+Priorities for committers important as well. But the roadmap might help channel everyone's energies.
+
+What do we need to do to make Islandora feel like a DAMS? 
+* Basics (upload your files / here are your files)
+* Categories of functionality
+* Categories of objects
+* Features centralized (e.g., in Islandora menu)
+* Tours implementation of how to configure in 8, or have links to documentation right away (bridging gap from old to new)
+** But easier to edit documentation is desirable goal
+** Tours might be better for wizard-based work
+* Dashboards could be useful
+* Descriptions for fields could also be incredibly useful
+* Getting 7.x people more comfortable with 8.x includes UI, documentation, migration
+
+Priority: get 7.x users to 8.x -- the roadmap should first reflect this
+* Metadata modeling for users that are going to then ingest items into 8.x
+* Hierarchical metadata
+Then: items that are DAMS-focused (batch upload, batch editor), *excellent* and organized documentation
