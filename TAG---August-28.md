@@ -16,8 +16,21 @@ https://zoom.us/j/968367412
 1. Luring in documenters with a special team on islandora/documentation
 
 ## Notes
-Need to develop a roadmap, reviewing survey to do so.
+Need to develop a **roadmap**, reviewing survey to help set priorities.
 Questions around - how to evaluate options for one or a set of modules, documentation that is better than Drupal's but doesn't particularly relate to Islandora, developing what is becoming a knowledge base. How do we keep track of alternatives? How do we surface community evaluation of different modules?
 * Failures section of the Islandora Cookbook?
 * Different use cases would highlight different features.
 * Surfacing language / terminology and features: e.g., tombstoning = this is how we define it, this is what modules use it, this feature can be found in this module.
+
+### Roadmap
+Goal: to get us to Islandora 8.x.1.1 to 8.x.1.2
+Develop a timeline for how often 8.x will have a release / min-max guarantee.
+What things do we need to complete in a block of time, and map this to the roadmap?
+Separating out: code vs not code, implementations of the same thing (e.g., embargoes vs. locking down items).
+Evaluation by the community: do you like it, does it meet your needs, and what can improve? User feedback on existing functions and features could be useful, too. Could focus on this between now and next release.
+
+Obstacle: software is disjointed, less coherent than it could be. Priority is to organize this and disseminate, communicate features out (so you don't need to be fully involved in the community to know what Islandora does). Balancing flexibility and turnkey.
+
+Need to:
+* Categorize
+* Note code vs documenting (so we can have parallel paths)
