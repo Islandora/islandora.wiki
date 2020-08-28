@@ -1,6 +1,12 @@
 https://zoom.us/j/968367412
 
 # Attending
+* Bryan Brown
+* Joanna DiPasquale
+* Danny Lamb
+* Rosie Le Faive
+* Bethany Seeger
+* Jared Whilko
 
 # Agenda
 
@@ -53,4 +59,19 @@ What do we need to do to make Islandora feel like a DAMS?
 Priority: get 7.x users to 8.x -- the roadmap should first reflect this
 * Metadata modeling for users that are going to then ingest items into 8.x
 * Hierarchical metadata
+* Getting feedback on what are pain points: issue tracking, network of dependencies for work that is still outstanding
 Then: items that are DAMS-focused (batch upload, batch editor), *excellent* and organized documentation
+
+MODS XML as a high priority?
+
+Should we sketch out migrator and implementor personae / user profiles for what these users need? May be more information coming from the project that will help. But focusing a big part of the roadmap to 7.x users is going to be really important. (High percentage of respondents were 7.x users.)
+
+More people getting on board for 8.x -- getting migration settled will help.
+Then: features for people using now that would be also beneficial for others / new adopters.
+
+## Concepts (categorizing the survey results for the roadmap development)
+* Improve migration paths
+* Improve UI for people using it
+* Improve documentation
+* Write out use cases
+ 
