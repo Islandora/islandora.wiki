@@ -13,6 +13,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
             
 ## New Business 
+
+* New Committers: Alexander O'Neill, Bryan Brown, Debbie Flitner
  
 ## Interest Group Updates
  
@@ -22,6 +24,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Multi-tenancy Interest** Group (Brandon)
    
 ## Islandora 8
+* Survey -> Roadmap
+* Sprints
+* Islandora Object Typification
  
 ## Islandora Events
 * ISLE Release party - and possible future open meeting events?
