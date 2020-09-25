@@ -11,7 +11,7 @@ https://zoom.us/j/968367412
 
 ## New Business
 
-1. Finalizing the technical roadmap
+1. Finalizing [strategic initiatives](https://docs.google.com/document/d/1kUn_16FRETnHf3SoVFnyriRjkjZZRFlGgzq8Ns5wEJU/edit) for the technical road map
 1. Upcoming Sprints
 
 ## Notes
