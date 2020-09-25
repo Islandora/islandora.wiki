@@ -28,6 +28,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Survey -> Roadmap
 * Sprints
 * Islandora Object Typification
+* Users Call
  
 ## Islandora Events
 * ISLE Release party - and possible future open meeting events?
