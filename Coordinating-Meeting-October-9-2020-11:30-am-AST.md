@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* Soliciting feedback on [Strategic Initiatives](https://docs.google.com/document/d/1kUn_16FRETnHf3SoVFnyriRjkjZZRFlGgzq8Ns5wEJU/edit)
 
 ## Interest Group Updates
  
