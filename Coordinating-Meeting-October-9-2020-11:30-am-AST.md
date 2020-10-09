@@ -27,7 +27,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
-* (Open Meeting)[https://docs.google.com/document/d/1v8i5rgLbiSpVO0BHm2OQeWIR7TwKdM1CfDKbAaTO_4U/edit?usp=sharing]
+* [Open Meeting](https://docs.google.com/document/d/1v8i5rgLbiSpVO0BHm2OQeWIR7TwKdM1CfDKbAaTO_4U/edit?usp=sharing)
  
 ## Round Table
  
