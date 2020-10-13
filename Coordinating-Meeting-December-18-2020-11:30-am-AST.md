@@ -31,6 +31,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
  
  
-## Next meeting December 18
+## Next meeting January 15, 2021
 * Chair: Amy Blau
 * Notes: Mirko Hanke
