@@ -65,6 +65,7 @@ To suggest an agenda item, please contact community@islandora.ca
 * [2018 Meetings](https://github.com/Islandora/islandora/wiki/2018-Meetings)
 * [2019 Meetings](https://github.com/Islandora/islandora/wiki/2019-Meetings)
 * [2020 Meetings](https://github.com/Islandora/islandora/wiki/2020-Meetings)
+* [2021 Meetings](https://github.com/Islandora/islandora/wiki/2021-Meetings)
 
 ***
 
