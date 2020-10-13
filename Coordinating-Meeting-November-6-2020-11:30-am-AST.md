@@ -31,6 +31,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
  
  
-## Next meeting Nov 6
+## Next meeting Nov 20
 * Chair: Dara Virks
 * Notes: Bryan Brown
