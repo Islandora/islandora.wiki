@@ -33,4 +33,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Next meeting December 4
 * Chair: Bryan Brown
-* Notes: 
+* Notes: Jon Green 
