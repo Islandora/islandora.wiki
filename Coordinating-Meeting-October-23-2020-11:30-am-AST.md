@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* [Windows support statement](https://github.com/Islandora/islandora/wiki/Windows-support) - Will be be revising this with ISLE 8?
 
 ## Interest Group Updates
  
