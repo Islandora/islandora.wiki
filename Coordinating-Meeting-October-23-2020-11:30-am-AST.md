@@ -7,6 +7,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 # Agenda
  
+## Welcome to new members
+
+* Bethany Seeger
  
 ## Old Business
  
@@ -15,6 +18,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * [Windows support statement](https://github.com/Islandora/islandora/wiki/Windows-support) - Will be be revising this with ISLE 8?
+* Changing workflow policies for Islandora 8 documentation repo
 
 ## Interest Group Updates
  
@@ -27,6 +31,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
+
+* Open meeting: [outline document](https://docs.google.com/document/d/1v8i5rgLbiSpVO0BHm2OQeWIR7TwKdM1CfDKbAaTO_4U/edit?usp=sharing) - ready to launch? What date?
 
  
 ## Round Table
