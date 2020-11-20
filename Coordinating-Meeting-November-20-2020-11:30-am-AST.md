@@ -15,6 +15,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* New committers:
+    * Willow Gillingham
+    * Don Richards
+    * Bethany Seeger
+* Workflow changes - documentation repo
+
 
 ## Interest Group Updates
  
@@ -25,6 +31,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Documentation Interest Group** (Jeff, Melissa, or Mirko)
    
 ## Islandora 8
+
+* ISLE sprint
+* Future sprints
  
 ## Islandora Events
 
