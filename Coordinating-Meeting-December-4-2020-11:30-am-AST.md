@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+* New Islandora 8 Committers
 * [Open Meeting](https://islandora.ca/content/islandora-8-open-meeting-december-15th-2020) December 15
 * Fedora 6 [alpha release](https://duraspace.org/fedora-6-alpha-release-is-here/) - What's our timeline?
 
