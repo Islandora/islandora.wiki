@@ -106,4 +106,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Amy: Hack-Doc for the ICG coming in January. More info to come.
 * Danny: Dealing with Travis; has made the case that we're an open-source project and should still have access to free tier of service. We've been giving credits in the meantime while our request works up the chain. 
 * Melissa: New member to be announced in January. We've gained two members in 2020! 
-* Bryan: Continuing migration to ISLE on AWS, using Amazon's RDS service, breaking onto own host for auto-scaling (more Drupals running on same Fedora). Als trying to recreate offline ingest features that FLVC used to provide. 
+* Bryan: Continuing migration to ISLE on AWS, using Amazon's RDS service, breaking onto own host for auto-scaling (more Drupals running on same Fedora). Also trying to recreate offline ingest features that FLVC used to provide. 
