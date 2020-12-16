@@ -15,6 +15,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## New Business 
 
 * Community-supported theme for Islandora 8
+* Tracking and sharing "What are you building?" for the community
 
 
 ## Interest Group Updates
