@@ -4,19 +4,19 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
 * Attending: 
-*Daniel Aitken
-*Melissa Anez
-*Janice Banser
-*Amy Blau
-*Jonathan Green
-*Mirko Hanke
-*Danny Lamb
-*Rosie Le Faive
-*Gabriela Mircea
-*Bethany Seeger
-*Dara Virks
-*Brandon Weigel
-*David Wilcox
+Daniel Aitken
+Melissa Anez
+Janice Banser
+Amy Blau
+Jonathan Green
+Mirko Hanke
+Danny Lamb
+Rosie Le Faive
+Gabriela Mircea
+Bethany Seeger
+Dara Virks
+Brandon Weigel
+David Wilcox
  
 # Agenda
  
