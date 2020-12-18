@@ -52,7 +52,7 @@ David Wilcox
  
 ## NOTES
 * Community-supported theme for Islandora 8
- - Born Digital will package Carapace theme, will then switch over to using [Barrio](https://www.drupal.org/project/bootstrap_barrio), then package that and share configurations. Barrio was chosen for compatibility with Drupal 9 and because it was well-supported.  
+ * Born Digital will package Carapace theme, will then switch over to using [Barrio](https://www.drupal.org/project/bootstrap_barrio), then package that and share configurations. Barrio was chosen for compatibility with Drupal 9 and because it was well-supported.  
  - Question raised as to who maintains themes, and what the role of the Foundation is in continuing to maintain them. 
  - Discussion of reasons why having a community theme is important: what appears in the sandbox can help attract users, block and view configurations are complicated and configurations are tied to the theme in I8 unless layout builder effectively allows you to separate them.
  - Decided to call a separate meeting to discuss a community theme. 
