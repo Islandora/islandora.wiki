@@ -51,13 +51,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Notes: Mirko Hanke
  
 ## NOTES
-* Community-supported theme for Islandora 8
+* **Community-supported theme for Islandora 8**
   - Born Digital will package Carapace theme, will then switch over to using [Barrio](https://www.drupal.org/project/bootstrap_barrio), then package that and share configurations. Barrio was chosen for compatibility with Drupal 9 and because it was well-supported.  
   - Question raised as to who maintains themes, and what the role of the Foundation is in continuing to maintain them. 
   - Discussion of reasons why having a community theme is important: what appears in the sandbox can help attract users, block and view configurations are complicated and configurations are tied to the theme in I8 unless layout builder effectively allows you to separate them.
   - Decided to call a separate meeting to discuss a community theme. 
 
-* Tracking and sharing "What are you building?" for the community
+* **Tracking and sharing "What are you building?" for the community**
   - At the I8 Open Meetings people are talking about what they are working on. What are other ways to help Islandora users avoid duplicating efforts?
   - Rewards for sharing and collaborating include publicity and recognition, maybe shout-outs or other publicity from the Foundation could help.
   - Suggestions: have a RoundTable component of the tech call (will definitely be implemented), possibly add a collaborations channel to Slack, and/or provide some kind of guide to the Slack channels, have a periodic message board post with a rundown on collaborations that are out there
@@ -75,7 +75,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Multi-tenancy Interest** Group (Brandon)
   - Haven't met recently, no updates
 
-* **Documentation Interest Group** (Jeff, Melissa, or Mirko)
+* **Documentation Interest Group** (Mirko)
   - Talked about issues in issue queue with documentation tag, talked about theme for documentation. [Notes](https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/blob/main/meetings/2020/16-12-20.md) 
   - Plan to use Material theme for mkdocs because it is feature-rich and well-supported. In looking into features, found that the author of the theme has certain features (such as the ability to create documentation that supports different versions) as [sponsorware](https://squidfunk.github.io/mkdocs-material/insiders/)
   - Question about whether there is danger of features we want not being provided due to funding levels not being met; answer that the sponsorship model doesn't work that way, sponsorship opens up available features to the sponsor. 
