@@ -4,19 +4,20 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
 * Attending: 
-Daniel Aitken
-Melissa Anez
-Janice Banser
-Amy Blau
-Jonathan Green
-Mirko Hanke
-Danny Lamb
-Rosie Le Faive
-Gabriela Mircea
-Bethany Seeger
-Dara Virks
-Brandon Weigel
-David Wilcox
+
+* Daniel Aitken
+* Melissa Anez
+* Janice Banser
+* Amy Blau
+* Jonathan Green
+* Mirko Hanke
+* Danny Lamb
+* Rosie Le Faive
+* Gabriela Mircea
+* Bethany Seeger
+* Dara Virks
+* Brandon Weigel
+* David Wilcox
  
 # Agenda
  
@@ -58,28 +59,28 @@ David Wilcox
   - Decided to call a separate meeting to discuss a community theme. 
 
 * Tracking and sharing "What are you building?" for the community
- - At the I8 Open Meetings people are talking about what they are working on. What are other ways to help Islandora users avoid duplicating efforts?
- - Rewards for sharing and collaborating include publicity and recognition, maybe shout-outs or other publicity from the Foundation could help.
- - Suggestions: have a RoundTable component of the tech call (will definitely be implemented), possibly add a collaborations channel to Slack, and/or provide some kind of guide to the Slack channels, have a periodic message board post with a rundown on collaborations that are out there
+  - At the I8 Open Meetings people are talking about what they are working on. What are other ways to help Islandora users avoid duplicating efforts?
+  - Rewards for sharing and collaborating include publicity and recognition, maybe shout-outs or other publicity from the Foundation could help.
+  - Suggestions: have a RoundTable component of the tech call (will definitely be implemented), possibly add a collaborations channel to Slack, and/or provide some kind of guide to the Slack channels, have a periodic message board post with a rundown on collaborations that are out there
 
 ## Interest Group Updates
 * **Metadata IG** (Rosie)
- - Monday meeting was year-end recap. January will set goals for 2021. [Notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/main/Meetings/2020_12_14.md)
+  - Monday meeting was year-end recap. January will set goals for 2021. [Notes](https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/main/Meetings/2020_12_14.md)
 
 * **IR interest group**
- - No update, last meeting was cancelled
+  - No update, last meeting was cancelled
 
 * **ISLE Interest Group** (Danny)
- - Discussion of work in ISLE, how to distribute that work better. Need to reindex RDF to move things around with ISLE, and there are issues with that. Working on last aspects of implementation. [Notes](https://github.com/islandora-interest-groups/Islandora-ISLE-Interest-Group/blob/main/meetings/2020-12-09.md)
+  - Discussion of work in ISLE, how to distribute that work better. Need to reindex RDF to move things around with ISLE, and there are issues with that. Working on last aspects of implementation. [Notes](https://github.com/islandora-interest-groups/Islandora-ISLE-Interest-Group/blob/main/meetings/2020-12-09.md)
 
 * **Multi-tenancy Interest** Group (Brandon)
- - Haven't met recently, no updates
+  - Haven't met recently, no updates
 
 * **Documentation Interest Group** (Jeff, Melissa, or Mirko)
- - Talked about issues in issue queue with documentation tag, talked about theme for documentation. [Notes](https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/blob/main/meetings/2020/16-12-20.md) 
- - Plan to use Material theme for mkdocs because it is feature-rich and well-supported. In looking into features, found that the author of the theme has certain features (such as the ability to create documentation that supports different versions) as [sponsorware](https://squidfunk.github.io/mkdocs-material/insiders/)
- - Question about whether there is danger of features we want not being provided due to funding levels not being met; answer that the sponsorship model doesn't work that way, sponsorship opens up available features to the sponsor. 
- - Call for approval to spend money ($10 per month) to have access to these features; vote on the call, voting will extend until next week for ICC members not at the meeting.
+  - Talked about issues in issue queue with documentation tag, talked about theme for documentation. [Notes](https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/blob/main/meetings/2020/16-12-20.md) 
+  - Plan to use Material theme for mkdocs because it is feature-rich and well-supported. In looking into features, found that the author of the theme has certain features (such as the ability to create documentation that supports different versions) as [sponsorware](https://squidfunk.github.io/mkdocs-material/insiders/)
+  - Question about whether there is danger of features we want not being provided due to funding levels not being met; answer that the sponsorship model doesn't work that way, sponsorship opens up available features to the sponsor. 
+  - Call for approval to spend money ($10 per month) to have access to these features; vote on the call, voting will extend until next week for ICC members not at the meeting.
 
 ## Islandora 8
 * Drupal 9 sprint wrapped up very successfully, shout outs to ASU, Discovery Garden, Seth Shaw for contributions. 
