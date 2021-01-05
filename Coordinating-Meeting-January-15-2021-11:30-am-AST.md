@@ -7,10 +7,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 # Agenda
  
+## Welcome to new Members:
+
+* Ian Song (SFU)
  
 ## Old Business
  
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2020-Meetings) 
+* Community Theme Working Group
             
 ## New Business 
 
@@ -33,4 +37,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Next meeting January 29
 * Chair: Mirko Hanke
-* Notes: Jeff Rubin
+* Notes: Brandon Weigel
