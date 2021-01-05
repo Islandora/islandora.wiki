@@ -5,7 +5,7 @@
 - [February 12](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-12-2021-11:30-am-AST)
 - [February 26](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-26-2021-11:30-am-AST)
 - [March 12](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-12-2021-11:30-am-AST)
-- [March 26](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-12-2021-11:30-am-AST)
+- [March 26](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-March-26-2021-11:30-am-AST)
 
 
 # Technical Advisory Group
