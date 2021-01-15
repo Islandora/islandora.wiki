@@ -56,18 +56,19 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 - Welcome to Ian! He is taking over from Janice on the ICC for SFU. 
 
 ### Old Buisness
-- Notes from theme sub working group: https://docs.google.com/document/d/1Q4U6g8-LzOlPf2nYdcTspWx0AcdBc1KjqlYh6SXvs9Y/edit
+- Notes from theme sub working group: 
+  - https://docs.google.com/document/d/1Q4U6g8-LzOlPf2nYdcTspWx0AcdBc1KjqlYh6SXvs9Y/edit
 - Rosie: Will this new theme be dependant on islandora_defaults?
 - There was some discussions in the working group meeting about refactoring defaults to be an install profile.
 - Bethany: Maybe we should outline some of these items to be goals for the future sprint so that they are not lost as that sprint progresses.
 
 ### New Business
-No new business to report.
+- No new business to report.
 
 ### Interest Group Updates
 #### MIG
-Notes here:
-https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/main/Meetings/2021_01_11.md
+- Notes here:
+  - https://github.com/islandora-interest-groups/Islandora-Metadata-Interest-Group/blob/main/Meetings/2021_01_11.md
 
 #### IRIG
 - No one from the meeting was at ICC to update. 
