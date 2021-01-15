@@ -1,10 +1,21 @@
 * Chair: Amy Blau
-* Notes: ~Mirko Hanke~ Needed
+* Notes: Jonathan Green
  
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
 * Attending: 
- 
+  - Rosie Le Faive
+  - Jonathan Green
+  - Brandon Weigel
+  - Amy Blau
+  - Danny Lamb
+  - Bethany Seeger
+  - Dara Virks
+  - Ian Song
+  - David Wilcox
+  - Mike Kemezis
+  - David Kwasny 
+
 # Agenda
  
 ## Welcome to new Members:
