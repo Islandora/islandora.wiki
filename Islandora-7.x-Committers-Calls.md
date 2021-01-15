@@ -2,6 +2,10 @@ Islandora Committers Calls are a biweekly meeting of the developers of Islandora
 
 ## Meeting Agendas & Notes
 
+### 2021
+
+*   [January 15](https://docs.google.com/document/d/1ka2z-T2tG3oIQYtgcOOBNDEDolE4KdGG6pdQKskUO8M/edit?usp=sharing)
+
 ### 2020
 
 *   [January 17](https://docs.google.com/document/d/1ACiS2h9T7vIkYUpNt4xlAKQTN6phX4n6-8ipyi6Oex8)
