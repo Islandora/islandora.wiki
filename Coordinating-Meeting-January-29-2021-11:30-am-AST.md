@@ -14,6 +14,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business 
 
+- Governance/Committers communication? Should we have a regular meeting like Fedora does?
 
 ## Interest Group Updates
  
@@ -26,6 +27,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
+
+- Open meeting report
 
  
 ## Round Table
