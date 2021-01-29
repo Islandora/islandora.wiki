@@ -33,4 +33,8 @@ For example, if we go down the road of getting rid of Active MQ and Karaf - thos
 
 Or getting rid of Gemini - a service.  You may not notice this change, but something major has. 
 
-Islandora will work with out services (if you don't install activemq/karaf).  Islandora Default sets up the interactions with services. 
+Islandora will work with out services (if you don't install activemq/karaf).  Islandora Default sets up the interactions with services.
+
+Maybe try to move up sprint to tease apart islandora_defaults. Figure out what all the Islandora puzzle pieces do and then how they fit together - which ones are core and which are are expected to be customized by users. 
+
+
