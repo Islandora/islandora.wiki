@@ -10,6 +10,7 @@
 ## New Business
 
 * Release version 
+  * ICC Proposal: Islandora will move from branding with major version numbers (Islandora 7, Islandora 8, etc), and refer to the platform only as Islandora, with semantic versioning used to distinguish the technical milestones, and (potentially) code names used for individual releases.
   * how do releases work with an env like Islandora (Drupal/microservices/etc)? 
   * what is a breaking change requiring a new major release? 
 * Deployment methods (Bethany)
