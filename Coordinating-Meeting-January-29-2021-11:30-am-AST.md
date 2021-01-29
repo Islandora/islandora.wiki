@@ -101,7 +101,16 @@ Action: Melissa to take the proposal to TAG and Board. ICC will discuss again by
 Demos were recorded and will be shared.
 
 ## Round Table
+* Melissa: AGM soon
+* Danny: UTSC extracted a complex piece of the stack and brought it into Drupal with a nice UI, in a nice way we might want to implement more broadly. https://github.com/digitalutsc/triplestore_indexer
+* Amy: Through ICG, learned of https://www.scomcat.net/ - Islandora should be on this list. Do we want to do this?
+  * There is a form to request an addition. Better to have a user submit than the Foundation?
+  * Amy will ask someone from ICG to do it.
+* Bethany: Wondering about batch ingest options in Islandora 8.
+  * Danny: Also interested in that; several options have been built. Workbench is the best tool; can burn some things we don't need to maintain anymore, try to drive people from Migrate to Workbench, consolidate efforts.
+* David W: Close to a feature complete Fedora 6 beta release in a few weeks, full release in a few months.
 
 ## Next meeting February 12
+* Batch Ingest discussion to be added to next meeting agenda.
 * Chair: Brandon Weigel
 * Notes: Gabriela Mircea
