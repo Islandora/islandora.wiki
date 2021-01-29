@@ -22,3 +22,5 @@ Zoom Link: https://zoom.us/j/968367412
 * Deployment methods (Bethany)
 
 ## Notes
+
+Thoughts: get drupal modules to true semantic versioning, then we can do releases via git tags (that can be branched later, if need be). Also composer.json files can limit to major version, so minor version can upgrades can happen. 
