@@ -37,4 +37,18 @@ Islandora will work with out services (if you don't install activemq/karaf).  Is
 
 Maybe try to move up sprint to tease apart islandora_defaults. Figure out what all the Islandora puzzle pieces do and then how they fit together - which ones are core and which are are expected to be customized by users. 
 
+When we release we will not try to have the same number for everything. Things do not have to have the same tags.   SemVer for all the drupal modules - keep everything to minor updates. Define what constitutes major updates, since the standard definition doesn't fit here.  When we switch to SemVer, Drupal insists that that alone is a major version upgrade - so we'd have to go to 2. 
+
+Talked about possible release process:  Work on dev; then do a sprint to create a Release candidate; then another sprint for testing/documenting. Then cut a release.  The idea of a community tested release is appealing.  We could have a VM release candidate to use for testing to make testing easier. 
+
+About two install methods: 
+Ansible playbook for production - requires rewriting a bit of it.  Ansible is great for development, but once we have folks using docker for dev, it's maybe easier to maybe use the docker stuff (was one thought). 
+
+Docker learning curve is a hindrance. Need to learn more about the process for accessing code and accessing things. 
+
+There are good manual install notes in the documentation. 
+
+
+ 
+
 
