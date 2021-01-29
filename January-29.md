@@ -23,4 +23,8 @@ Zoom Link: https://zoom.us/j/968367412
 
 ## Notes
 
-Thoughts: get drupal modules to true semantic versioning, then we can do releases via git tags (that can be branched later, if need be). Also composer.json files can limit to major version, so minor version can upgrades can happen. 
+Thoughts: get drupal modules to true semantic versioning, then we can do releases via git tags (that can be branched later, if need be). Also composer.json files can limit to major version, so minor version can upgrades can happen.   
+
+Will this lock you down too much.  You can update core first and the later bring the rest of the modules up to speed to work with it. 
+
+What is a breaking change?  Easier to define when looking at drupal service.  Look at what services Islandora core provide and when those things change, those are major.  Little changes in how it does things are not important. 
