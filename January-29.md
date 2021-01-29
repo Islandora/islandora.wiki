@@ -1,7 +1,12 @@
 Zoom Link: https://zoom.us/j/968367412
 
 # Attending
--
+- Danny Lamb
+- Jared Whiklo
+- Rosie Le Faive
+- Bryan Brown
+- Seth Shaw
+- Bethany Seeger
 
 # Agenda
 
