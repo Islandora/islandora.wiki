@@ -28,3 +28,9 @@ Thoughts: get drupal modules to true semantic versioning, then we can do release
 Will this lock you down too much.  You can update core first and the later bring the rest of the modules up to speed to work with it. 
 
 What is a breaking change?  Easier to define when looking at drupal service.  Look at what services Islandora core provide and when those things change, those are major.  Little changes in how it does things are not important. 
+
+For example, if we go down the road of getting rid of Active MQ and Karaf - those could be considered major changes.  
+
+Or getting rid of Gemini - a service.  You may not notice this change, but something major has. 
+
+Islandora will work with out services (if you don't install activemq/karaf).  Islandora Default sets up the interactions with services. 
