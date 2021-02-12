@@ -4,20 +4,20 @@
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
 * Attending:
-- Melissa Anez
-- Danny Lamb
-- Don Richards
-- David Wilcox
-- Wei Xuan
-- Amy Blau
-- Ian Song
-- Mirko Hanke
-- Drew Heles
-- Sean Knowlton
-- Bethany Seeger
-- Gabriela Mircea
-- Mike Kemezis
-- Brian Brown````
+  - Melissa Anez
+  - Danny Lamb
+  - Don Richards
+  - David Wilcox
+  - Wei Xuan
+  - Amy Blau
+  - Ian Song
+  - Mirko Hanke
+  - Drew Heles
+  - Sean Knowlton
+  - Bethany Seeger
+  - Gabriela Mircea
+  - Mike Kemezis
+  - Brian Brown````
  
  
 # Agenda
