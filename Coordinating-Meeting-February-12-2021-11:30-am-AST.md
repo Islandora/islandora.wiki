@@ -17,7 +17,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 - Bethany Seeger
 - Gabriela Mircea
 - Mike Kemezis
-- Brian Brown
+- Brian Brown````
  
  
 # Agenda
@@ -71,8 +71,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Islandora Foundation AGM
 - Coming up March 5. Revamp our bylaws to comply with Canada Not-for-profit Corporations Act. Invitations sent out to all members. Most RSVP-ed. The by-law changes affect the categories of membership, they have to be voted in by a majority of each class of members. 3 votes on each proposal. 34 active institutional members. From each member, one person can vote, more can attend and observe. Melissa will facilitate at the meeting.
 * Bulk ingest options
--	Bethany - at the last meeting asked what the community supported plan was for bulk ingest? Something will be created by the community. Can/should ICC help with this? If new to the project, you may know where to go when moving data from other systems.
--	Marc Jordan’s workbench – is the de facto option. Perhaps someone can help with adding GUI to the  desktop add-on to make it more approachable. Use google sheets instead of csv.
+- Bethany - at the last meeting asked what the community supported plan was for bulk ingest? Something will be created by the community. Can/should ICC help with this? If new to the project, you may know where to go when moving data from other systems.
+- Marc Jordan’s workbench – is the de facto option. Perhaps someone can help with adding GUI to the  desktop add-on to make it more approachable. Use google sheets instead of csv.
 -	If you want to get the workbench you have to know how to do that. There are not separate logins for multiple users. 
 -	It is possible to encapsulate it, so that there is no install. Not sure how. 
 -	Looking for something similar to the upload a zip file in Islandora 7. 
