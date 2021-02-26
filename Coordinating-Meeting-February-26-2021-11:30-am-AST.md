@@ -26,8 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
-* Islandora Open Meeting - February 23 10:00 AM - 2:00 PM Eastern (Details)[https://docs.google.com/document/d/1nZc9oMjFa1aklM9FdizvM-Trtp4jFp1WCPSJR-oL-RE/edit?usp=sharing 
-]
+* Islandora Open Meeting - February 23 10:00 AM - 2:00 PM Eastern [Details](https://docs.google.com/document/d/1nZc9oMjFa1aklM9FdizvM-Trtp4jFp1WCPSJR-oL-RE/edit?usp=sharing)
 
  
 ## Round Table
