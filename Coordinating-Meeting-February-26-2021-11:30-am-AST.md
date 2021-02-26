@@ -94,10 +94,10 @@ Welcome to Arran Griffith! Stepping in temporarily to help with Melissa's absenc
        * Release coming up soon; talking to TAG today about this. Danny has created a document and we will try to make it a more meaningful process we can follow.  Feedback welcome.  https://docs.google.com/document/d/1ueFohEjuXzpOvKW2u5WZnrZzGZtnHT_FKljZ1iUg3XQ/edit
 
 ## Islandora Events
-  Islandora Open Meeting
-    - numbers in attendance: more than previous times 
-    - Seth Shaw presented on his experience - they have a large number of objects in their Islandora now.  Seth shared his review of access control modules and his experiences with them. 
-    - Some folks from FLVC were there - which was great. 
+ * Islandora Open Meeting
+   * numbers in attendance: more than previous times 
+   * Seth Shaw presented on his experience - they have a large number of objects in their Islandora now.  Seth shared his review of access control modules and his experiences with them. 
+   * Some folks from FLVC were there - which was great. 
 
 ## Round Table
  * Gabriela Mircea - no update, work mostly focused on Dspace
