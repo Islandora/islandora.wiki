@@ -102,9 +102,9 @@ Welcome to Arran Griffith! Stepping in temporarily to help with Melissa's absenc
 ## Round Table
  * Gabriela Mircea - no update, work mostly focused on Dspace
  * David Wilcox - Fedora 6 Beta release out (not formally announced yet, but artifacts are currently available). Feature complete, with some number of extra things they want to do.   Hopeful of a production release in the next quarter.  A few user group meetings are coming up.
- * Drew - working with Nigel Banks who is helpiong move I7 to I8 on AWS.  Appreciatingi how things are module and configuratble and the way the community has been fleible with what evn people might use. 
- * Amy - does the group want to have a shared islandora sandbox as people look to migration
- * Bethany - working on setting up I8 to move some material from DSpace into it.  Looking at permissions for limititing access to Collections and Repository Items.  Appreciates the presentation and conversation from last Open Meeting.  We are also working on what the various environments will look like.  
+ * Drew - working with Nigel Banks who is helping move I7 to I8 on AWS.  Appreciating how things in Islandora 8 are modular and configurable and the way the community has been mindful of the different environment adopters might deploy in.  
+ * Amy - The ICG is looking at if the group might want to have a shared islandora sandbox as people look to try out the env. as institutions think about migrating to I8. 
+ * Bethany - the group at JHU are working on setting up I8 to move some material from DSpace into it.  Bethany is looking at permissions for limiting access to Collections and Repository Items.  Appreciates the presentation and conversation from last Open Meeting.  We are also working on what the various environments will look like.  
  * Arran - new here.  does have access to social media for Islandora and community inbox, and also on slack.  Getting feet wet with Islandora. 
  *  Don - working towards developing an install profile. figure out away to share with the community or at least with Danny for a jump-start to that work. Also working to adapt their version of ISLE into Kubernetes.  Don has helped to dockerize Islandora Workbench with Mark Jordan, so you can spin it up in docker. This way you don't have to manage python versions to get it running.  Working on last details. 
 
