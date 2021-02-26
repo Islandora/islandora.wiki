@@ -26,7 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
-
+* Islandora Open Meeting
  
 ## Round Table
  
