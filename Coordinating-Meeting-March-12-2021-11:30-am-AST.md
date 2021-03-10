@@ -7,10 +7,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 # Agenda
  
- 
+
 ## Old Business
  
-* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2021-Meetings) 
+* [Previous meeting notes](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-26-2021-11:30-am-AST) 
             
 ## New Business 
 
