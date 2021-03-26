@@ -96,4 +96,4 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 ## Next meeting April 9
 * Chair: Rosie Le Faive
-* Notes: TBD
+* Notes: David Wilcox
