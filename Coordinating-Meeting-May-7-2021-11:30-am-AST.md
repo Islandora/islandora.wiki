@@ -14,7 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2021-Meetings) 
             
 ## New Business 
-
+* Proposal: Islandora Online 2021?
+ * Is there interest in looking in to organizing an event like this again?
 
 ## Interest Group Updates
  
