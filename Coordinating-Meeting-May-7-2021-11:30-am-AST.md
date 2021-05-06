@@ -1,6 +1,6 @@
-Chair: David Kwasny
+Chair: Dan Aiken
 
-Notes: Dan Aiken
+Notes: Ian Song
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
@@ -33,6 +33,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
 
  
-## Next meeting May 21
-* Chair: Dan Aiken
-* Notes: Ian Song
+## Next meeting June 4
+* Chair: Ian Song
+* Notes: Wei Xuan
