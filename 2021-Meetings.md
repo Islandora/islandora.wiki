@@ -9,7 +9,9 @@
 - [April 9](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-9-2021-11:30-am-AST)
 - [April 23](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-April-23-2021-11:30-am-AST)
 - [May 7](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-7-2021-11:30-am-AST)
-
+- [May 21](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-7-2021-11:30-am-AST)
+- [June 4](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-7-2021-11:30-am-AST)
+- [June 18](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-May-7-2021-11:30-am-AST)
 
 
 
