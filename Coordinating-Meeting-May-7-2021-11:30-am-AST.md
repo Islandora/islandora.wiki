@@ -30,6 +30,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Round Table
  
  
-## Next meeting May 7
-* Chair: David Wilcox
-* Notes: David Kwasny
+## Next meeting May 21
+* Chair: Dan Aiken
+* Notes: Ian Song
