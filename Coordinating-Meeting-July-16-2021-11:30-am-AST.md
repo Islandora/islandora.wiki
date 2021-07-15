@@ -13,6 +13,9 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2021-Meetings) 
             
 ## New Business
+- Welcome to Jenna (she'll be joining around 11 Eastern)
+- Call for proposals for SWIB2021 - online again
+  - With Danny gone, we will rely on community members to carry the conference presentation circuit.
 
 ## Interest Group Updates
  
@@ -24,8 +27,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
+Summer of Islandora - July
+- have 3 speakers planned, thanks to Amy, Rosie and Amy for participating
+- looking for ideas to possibly fill time or interest groups that may want to come and speak or talk about what they've been working on?
 
-Islandora at Open Repositories
+Start to look at planning for August?
+Theme?
+Volunteers for demos based on feedback from first session? Or people to connect Jenna with to reach out too?
+
  
 ## Round Table
  
