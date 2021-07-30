@@ -11,6 +11,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Old Business
  
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2021-Meetings) 
+* Additional discussion of CC role begun in previous meeting
             
 ## New Business
 
@@ -19,11 +20,12 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (David, Melissa, or Mirko)
+* **Documentation Interest Group** (Melissa or Mirko)
    
 ## Islandora 8
  
 ## Islandora Events
+* **Summer of Islandora Aug 31** -- Discuss: panel on community engagement, additional demos, web presence
 
 ## Round Table
  
