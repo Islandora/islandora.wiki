@@ -24,7 +24,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 8
  
 ## Islandora Events
-
+Islandora 8 August 31st
+- Lightning Talk deadline August 12th (1 confirmed presentation)
+- Would like to determine theme in order to start heavily advertising two weeks out (Tues 17th)
+- Final schedule goes out to participants 1 week in advance (Aug 24th)
 ## Round Table
  
  
