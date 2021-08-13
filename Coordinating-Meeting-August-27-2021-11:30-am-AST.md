@@ -19,7 +19,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **Metadata IG** (Rosie)
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
-* **Documentation Interest Group** (David, Melissa, or Mirko)
+* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
    
 ## Islandora 8
  
