@@ -14,6 +14,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
             
 ## New Business
 
+* Proposed IF staffing changes: ICC response?
+
 ## Interest Group Updates
  
 * **Metadata IG** (Rosie)
