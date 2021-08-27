@@ -26,7 +26,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Islandora Events
 * Summer of Islandora
-* ** Event is running next Tuesday! Final schedule has been shared on website, Google groups, and with past participants
+  Event is running next Tuesday! Final schedule has been shared on website, Google groups, and with past participants
 
 ## Round Table
  
