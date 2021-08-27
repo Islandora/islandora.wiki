@@ -12,6 +12,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 * [Previous meeting notes](https://github.com/Islandora/islandora/wiki/2021-Meetings) 
 * IF staffing changes - update?
+* Rosie's work as relates to IF staffing
             
 ## New Business
 1. ICG Report
