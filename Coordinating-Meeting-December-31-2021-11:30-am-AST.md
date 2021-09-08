@@ -1,5 +1,5 @@
-* Chair: 
-* Notes: 
+* Chair: Don Richards
+* Notes: Bryan Brown
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
@@ -33,6 +33,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 # Notes
 
 
-## Next meeting Oct 8th
-* Chair:
-* Notes: 
+## Next meeting Jan 14
+* Chair: Bryan Brown
+* Notes: Drew Heles
