@@ -33,6 +33,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 # Notes
 
 
-## Next meeting Dec 3
+## Next meeting Dec 17
 * Chair: Wei Xuan
 * Notes: Don Richards
