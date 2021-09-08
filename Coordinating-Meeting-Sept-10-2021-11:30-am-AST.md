@@ -13,7 +13,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
             
 ## New Business
-
+* Discussion of Islandora Foundation staffing model with Leadership Group
 
 ## Interest Group Updates
  
