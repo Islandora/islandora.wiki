@@ -91,6 +91,15 @@ All of these visions need to be looked at and should provide a roadmap of “cor
 
 * Kirsta, David and DGI are working on reworking islandora.ca with community input. Looking to have it launched by the end of the year. 
 
+**Next Steps**
+
+* Leadership group will coordinate the outreach to TAG, meet with that group, and work on the next draft of a new response for the future ideas that we discussed here today. Leadership will draft a response, TAG and ICC will make comments before anything is sent out publicly.
+
+* In the event that there is pushback in TAG, we should plan to regroup as a larger group in a week or so to resolve any issues that come up. We don’t anticipate any issues, but just in case.
+
+* Leadership will return to the next meeting on 9/24 to check in on all of this (Jenna to schedule)
+
+
 
 ## Interest Group Updates
 
