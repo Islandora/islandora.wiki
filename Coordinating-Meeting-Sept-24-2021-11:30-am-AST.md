@@ -7,10 +7,11 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 
 # Agenda
-* Touch base/Updates from Leadership re: Sprint/Event planning. 
+* Touch base/Updates from Leadership re: Sprint/Event planning. Are we on the right track?
 * [Islandora Issue Cleaning and Roadmap Development](https://docs.google.com/document/d/1tbeNawheSEPVe9AZPLWcGHNVLYClkXEvKFGN4jFghQk/edit#)
 * [Revised Github Issue Management Procedure](https://docs.google.com/document/d/1GJVl1VCm6opRtfWV5bc2Ii2MNapNFexpFqw1X0Ui0wE/edit#heading=h.2f84hd9r2hxt)
 * [Template for Open Meeting communication to go out today](https://docs.google.com/document/d/1RnGTZoiHz_FclO--YUVEMFnHz0-WWwBgdzZkzMJ0Yko/edit)
+* Kirsta and Gabriela are both part of both ICC and Leadership. We're moving the Leadership meetings to facilitate attendance at both. Kirsta will be the general liaison for the next little while, if that's okay with you?
  
  
 ## Old Business
