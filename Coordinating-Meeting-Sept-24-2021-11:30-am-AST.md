@@ -5,6 +5,16 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Attending: 
  
+* Rosie Le Faive
+* Mike Kemezis
+* Amy Blau
+* Bethany Seeger
+* Kirsta Stapelfeldt
+* David Keiser-Clark
+* Drew Heles
+* Ian Song
+* Mirko Hanke
+* Noah Smith
 
 # Agenda
 * Touch base/Updates from Leadership re: Sprint/Event planning. Are we on the right track?
