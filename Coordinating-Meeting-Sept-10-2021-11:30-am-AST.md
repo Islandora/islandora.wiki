@@ -71,7 +71,7 @@ All of these visions need to be looked at and should provide a roadmap of “cor
 
 * **Drew:** The committers are having trouble running a sprint without a tech lead. Does that group need a tech lead for particular sprints?
 
-* **Kirsta:** On board with her and her staff member to work as the coordinators for the tech group. She is very much for a modular Islandora with sensible defaults. She really wants to help. She has the autonomy and time to take this on temporarily to get to a community sprint. Noah estimates it’s about a 20 hour/week work load.
+* **Kirsta:** On board with her and her staff member to work as the coordinators for the tech group. She is very much for a modular Islandora with sensible defaults. She really wants to help. She has the autonomy and time to take this on temporarily to get to a community sprint. 
 
 * It’s good to have someone familiar with the community that is good at consensus building and doesn’t impose their own vision. Teach lead for a sprint can be from the committer community - a short time frame (2-3 weeks at a few hours a week). A project manager from a community institution would have to dedicate 10+ hours a week. Could we make something like this a 3-6 month commitment?
 
