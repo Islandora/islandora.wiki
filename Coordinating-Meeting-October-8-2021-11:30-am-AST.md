@@ -1,5 +1,5 @@
-* Chair: Mike Kemezis
-* Notes: Rosie Le Faive
+* Chair: Rosie Le Faive
+* Notes: Dan Aitkin  (or Ian Song)
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
@@ -42,5 +42,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 ## Next meeting Oct 22
-* Chair: Rosie Le Faive
-* Notes: David Wilcox
+* Chair: Dan Aitken (or Ian Song)
+* Notes: Wei Xuan
