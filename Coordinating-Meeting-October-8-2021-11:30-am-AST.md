@@ -10,7 +10,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
  
 ## Old Business
- 
+
+ * Previous Meeting Minutes:  https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-Sept-24-2021-11:30-am-AST
             
 ## New Business
 
