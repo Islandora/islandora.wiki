@@ -1,5 +1,5 @@
-* Chair: Wei Xuan
-* Notes: Don Richards
+* Chair: Amy Blau
+* Notes: Mirko Hanke
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
@@ -34,5 +34,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 ## Next meeting December 31
-* Chair: Don Richards
-* Notes: Bryan Brown
+* Chair: Mirko Hanke
+* Notes: Brandon Weigel
