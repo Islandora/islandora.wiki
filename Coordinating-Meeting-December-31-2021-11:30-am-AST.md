@@ -1,5 +1,5 @@
-* Chair: Don Richards
-* Notes: Bryan Brown
+* Chair: Mirko Hanke
+* Notes: Brandon Weigel
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
@@ -34,5 +34,5 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 
 ## Next meeting Jan 14
-* Chair: Bryan Brown
-* Notes: Drew Heles
+* Chair: Brandon Weigel
+* Notes: Gabriela Mircea
