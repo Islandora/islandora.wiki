@@ -34,7 +34,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Islandora Events
 * From Jenna: The next Open Meeting is Tuesday, October 26th. Previously suggested content for this meeting include ISLE workshops (such as "how developers work with ISLE", docker lessons), and some continuation of the Islandora Roadmapping events from the September Open meeting. If this is still of interest, please let me know in the notes or by email/Slack the names of 1-3 topics or presenters that you would like me to pursue. 
-* This meeting will take place after my final day (Oct 15th), and will require a host/facilitator. I can assist with any communication with presenters, or advertising to the community, through this date.
+* This meeting will take place after my final day (Oct 15th), and will require a host/facilitator. I can assist with scheduling & any communication with presenters, or advertising to the community, through this date.
 
 ## Round Table
 
