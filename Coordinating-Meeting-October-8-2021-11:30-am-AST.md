@@ -1,10 +1,22 @@
 * Chair: Rosie Le Faive
-* Notes: Dan Aitkin  (or Ian Song)
+* Notes: Ian Song
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
 ## Attending: 
- 
+•	Rosie Le Faive
+•	Mike Kemezis
+•	Amy Blau
+•	Bethany Seeger
+•	Kirsta Stapelfeldt
+•	Gabriela Micea
+•	Brandon Weigel
+•	Dara Virks
+•	Gabriela Micea
+•	Drew Heles
+•	Ian Song
+•	Mirko Hanke
+
 
 # Agenda
  
