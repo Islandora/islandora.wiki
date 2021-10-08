@@ -1,9 +1,9 @@
 This group was formerly known as the Islandora Roadmap Committee.
 
 ## Purpose
-The Coordinating Committee operates under the [Islandora Foundation’s Bylaws](https://islandora.ca/if/bylaws) - specifically Bylaw 27. Committees of the Board of Directors, which states:
+The Coordinating Committee operates under the [Islandora Foundation’s Bylaws](https://islandora.ca/if/bylaws) - specifically Bylaw 35. Committees, which states:
 
->The board may from time to time appoint any committee or other advisory body, as it deems necessary or appropriate for such purposes and, subject to the Act, with such powers as the board shall see fit. Any such committee may formulate its own rules of procedure, subject to such regulations or directions as the board may from time to time make. Any committee member may be removed by resolution of the board of directors.
+> The board may from time to time appoint any committee or other advisory body as it deems necessary or appropriate for such purposes and, subject to the Act, with such powers as the board shall see fit. Any such committee may formulate its own rules of procedure, subject to such regulations or directions as the board may from time to time make. Any committee member may be removed by resolution of the board of directors.
 
 As such the role of the Islandora Coordinating Committee is to provide core project direction and foster the community by:
 
