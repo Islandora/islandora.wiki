@@ -6,16 +6,16 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Attending: 
 * Rosie Le Faive
 * Mike Kemezis
-•	Amy Blau
-•	Bethany Seeger
-•	Kirsta Stapelfeldt
-•	Gabriela Micea
-•	Brandon Weigel
-•	Dara Virks
-•	Gabriela Micea
-•	Drew Heles
-•	Ian Song
-•	Mirko Hanke
+* Amy Blau
+* Bethany Seeger
+* Kirsta Stapelfeldt
+* Gabriela Micea
+* Brandon Weigel
+* Dara Virks
+* Gabriela Micea
+* Drew Heles
+* Ian Song
+* Mirko Hanke
 
 
 # Agenda
