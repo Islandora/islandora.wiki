@@ -16,6 +16,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 * Kirsta - response from Leadership group on possible tweaks to org structure - present for feedback
 * Kirsta - Hiring short-term administrative support - thoughts from the group
+* Islandora Open Meeting - Logistics
+* L10 discussion (meeting formats)
 
 ## Interest Group Updates
  
