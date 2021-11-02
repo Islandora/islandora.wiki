@@ -25,7 +25,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 2.0
  
 ## Islandora Events
-
+* Open Meeting on Oct 26th 
+    * ca. 30 attendees 
+    * recording: https://www.youtube.com/watch?v=KhPgFkJrqcY
+* Next event dates?
+* Event ideas: 
+    * running/managing/maintaining ISLE
+    * Documentation: how to use sandbox to test/configure and document it; how to write documentation
 
 ## Round Table
 
