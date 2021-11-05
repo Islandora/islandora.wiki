@@ -1,5 +1,5 @@
-* Chair: Wei Xuan
-* Notes: Drew Heles
+* Chair: Drew Heles
+* Notes: Kirsta Stapelfeldt (sorry I interleaved the notes with the agenda)
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
@@ -10,8 +10,10 @@ Drew Heles, Kirsta Stapelfeldt, Amy Blau, Mike Kemezis, Mirko Hanke, Ian Song, B
 # Agenda
 
 * Kirsta: Update on Sprint planning and Governance Redux doc
-* Issues to record for notes: Drew and the political and practical roles of a Tech lead. Amy and ownership and determination of Roadmap. 
+* Drew brought up covering both the political and practical roles of a Tech lead. General appetite for an approach towards practical needs (code develop) that sent development out to tender (bounties on features). For the political roles, general consensus that we need to ensure that the weight of 'deciding' architecture or brokering consensus should not rest on the Tech Lead shoulders alone. 
+* Amy and ownership and determination of Roadmap. 
 * Bethany notes that we call non-committers writing code "contributors" - may want to change the nomenclature to ensure there is limited confusion.
+* Kirsta will add section on Roadmap to governance document at the bottom. 
  
 ## Old Business
 
@@ -34,10 +36,14 @@ Drew Heles, Kirsta Stapelfeldt, Amy Blau, Mike Kemezis, Mirko Hanke, Ian Song, B
 * Open Meeting on Oct 26th 
     * ca. 30 attendees 
     * recording: https://www.youtube.com/watch?v=KhPgFkJrqcY - docker presentation was recorded for the afternoon session. 
+    * General positive feedback about how this went, but we need to give people better heads up for sessions like the one that happened in the afternoon so they know what they are responsible for reading and reviewing materials ahead of time. KS will take feedback to Open Event planning group.
 * Next event dates? - [November Open meeting](https://docs.google.com/document/d/1R2-Zkxft46cvWKJhON9YTfXAnpvFNzdnfqhC-vSveKg/edit?usp=sharing)
+
+Discussion
 * Event ideas: 
-    * running/managing/maintaining ISLE
+    * running/managing/maintaining ISLE - could keep momentum going. Kubernetes could be an excellent topic. 
     * Documentation: how to use sandbox to test/configure and document it; how to write documentation
+    * Sprint related item? (Documentation spring work)
 
 
 ## Next meeting Nov 19th
