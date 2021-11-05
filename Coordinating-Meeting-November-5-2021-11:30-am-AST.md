@@ -5,7 +5,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Attending: 
 
-Drew Heles, Kirsta Stapelfeldt, Amy Blau, Mike Kemezis, Mirko Hanke, Ian Song, 
+Drew Heles, Kirsta Stapelfeldt, Amy Blau, Mike Kemezis, Mirko Hanke, Ian Song, Bethany Seeger
  
 # Agenda
 
