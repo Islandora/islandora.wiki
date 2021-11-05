@@ -10,7 +10,7 @@ Drew Heles, Kirsta Stapelfeldt, Amy Blau, Mike Kemezis, Mirko Hanke, Ian Song, B
 # Agenda
 
 * Kirsta: Update on Sprint planning and Governance Redux doc
-* 
+* Issues to record for notes: Drew and the political and practical roles of a Tech lead. Amy and ownership and determination of Roadmap. 
 * Bethany notes that we call non-committers writing code "contributors" - may want to change the nomenclature to ensure there is limited confusion.
  
 ## Old Business
