@@ -29,7 +29,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * Open Meeting on Oct 26th 
     * ca. 30 attendees 
     * recording: https://www.youtube.com/watch?v=KhPgFkJrqcY
-* Next event dates?
+* Next event dates? - [November Open meeting](https://docs.google.com/document/d/1R2-Zkxft46cvWKJhON9YTfXAnpvFNzdnfqhC-vSveKg/edit?usp=sharing)
 * Event ideas: 
     * running/managing/maintaining ISLE
     * Documentation: how to use sandbox to test/configure and document it; how to write documentation
