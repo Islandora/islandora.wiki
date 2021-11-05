@@ -7,7 +7,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 
 # Agenda
- 
+
+* Kirsta: Update on Sprint planning and Governance Redux doc
  
 ## Old Business
  
