@@ -7,12 +7,10 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 
 # Agenda
- 
- 
-## Old Business
- 
             
 ## New Business
+
+* Operationalizing Governance Plan - start with the [ICC ToR?](https://github.com/Islandora/islandora/wiki/Coordinating-Committee-Terms-of-Reference)
 
 
 ## Interest Group Updates
@@ -25,6 +23,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora 2.0
  
 ## Islandora Events
+
+* Finalize [November Open meeting](https://docs.google.com/document/d/1R2-Zkxft46cvWKJhON9YTfXAnpvFNzdnfqhC-vSveKg/edit?usp=sharing)
 
 
 ## Round Table
