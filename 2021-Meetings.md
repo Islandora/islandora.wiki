@@ -33,8 +33,8 @@
 # Technical Advisory Group
 
 - [January 29](https://github.com/Islandora/islandora/wiki/TAG---January-29)
-- [[February 26]]
-- [[March 26]]
-- [[April 30]]
-- [[August 27]]
+- [February 26](https://github.com/Islandora/islandora/wiki/TAG---February-26)
+- [[March 26](https://github.com/Islandora/islandora/wiki/TAG---March-26)
+- [[April 30](https://github.com/Islandora/islandora/wiki/TAG---April-30)
+- [[August 27]] (https://github.com/Islandora/islandora/wiki/TAG---August-27)
 - [[December 10]]
