@@ -1,4 +1,4 @@
-## Welcome to the islandora wiki!
+## Welcome to the Islandora wiki!
 
 ### Resources 
 Islandora Mailing List:  
@@ -7,7 +7,7 @@ Islandora Development Mailing List:
 http://groups.google.com/group/islandora-dev  
 Islandora Homepage:  
 http://islandora.ca  
-Islandora 7 User Documentation Wiki  
+Islandora Legacy (7) User Documentation Wiki  
 https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ***
@@ -40,15 +40,15 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ***
 
-### Committers' Calls (7.x)
+### Committers' Calls for Islandora Legacy(7.x)
 
 - [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
 
 *** 
 
-### Islandora 8 Tech calls
+### Islandora Tech calls
 
-- Islandora 8 Call (formerly CLAW Call) agendas and notes are in the [Islandora (8) documentation wiki](https://github.com/Islandora/documentation/wiki) (a separate repository).
+- Islandora Callagendas and notes are in the [Islandora documentation wiki](https://github.com/Islandora/documentation/wiki) (a separate repository).
 
 ***
 
@@ -66,13 +66,14 @@ To suggest an agenda item, please contact community@islandora.ca
 * [2019 Meetings](https://github.com/Islandora/islandora/wiki/2019-Meetings)
 * [2020 Meetings](https://github.com/Islandora/islandora/wiki/2020-Meetings)
 * [2021 Meetings](https://github.com/Islandora/islandora/wiki/2021-Meetings)
+* [2022 Meetings](https://github.com/Islandora/islandora/wiki/2022-Meetings)
 
 ***
 
 ### Releases
 
-* [7.x-1.4 Meetings](https://github.com/Islandora/islandora/wiki/7x14-Meetings)
+* [Islandora Legacy 7.x-1.4 Meetings](https://github.com/Islandora/islandora/wiki/7x14-Meetings)
 * [Release Roles](https://github.com/Islandora/islandora/wiki/Release-Team-Roles)
 * [How To Audit, Document, or Test an Islandora Release](https://github.com/Islandora/islandora/wiki/How-To-Audit,-Document,-or-Test-an-Islandora-Release) 
 
-To see all of the current pages on this wiki its best to click the pages link above, as this may not be current.
+To see all of the current pages on this wiki, it's best to click the pages link above, as this may not be current.
