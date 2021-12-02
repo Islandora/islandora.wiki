@@ -48,7 +48,7 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 ### Islandora Tech calls
 
-- Islandora Callagendas and notes are in the [Islandora documentation wiki](https://github.com/Islandora/documentation/wiki) (a separate repository).
+- Islandora Tech Call agendas and notes are in the [Islandora documentation wiki](https://github.com/Islandora/documentation/wiki) (a separate repository).
 
 ***
 
