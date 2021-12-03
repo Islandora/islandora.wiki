@@ -81,7 +81,9 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 
 ## Islandora Events
 
-* January Islandora Open Meeting (next steps) - January 25th
+* January Islandora Open Meeting (next steps) - January 25th...ideas
+
+* Sprint update?
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
