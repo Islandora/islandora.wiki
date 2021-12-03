@@ -72,6 +72,16 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 
 * Need to add a decision making process to the Terms of Reference?
 
+## Interest group updates
+
+* MIG working on docs through the sprint 
+* IR - nothing new. KS reports that we have modules for extending OAI-PMH and providing citations for objects that might be of interest to IR group.
+* ISLE - no fixed updates
+* Documentation - DIG meeting next week. Gave presentation at Islandora Open Meeting. Melissa will attend sprint to encourage documentation changes. 
+
+## Islandora Events
+
+* January Islandora Open Meeting (next steps) - January 25th
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
