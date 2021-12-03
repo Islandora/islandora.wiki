@@ -25,7 +25,7 @@
 - [November 19](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-November-19-2021-11:30-am-AST)
 - [December 3](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-3-2021-11:30-am-AST)
 - [December 17](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-17-2021-11:30-am-AST)
-- [December 31](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-31-2021-11:30-am-AST)
+- [December 31](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-December-31-2021-11:30-am-AST) - cancelled
 
 
 
