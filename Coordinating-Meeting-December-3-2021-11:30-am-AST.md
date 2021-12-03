@@ -45,7 +45,15 @@ Proposal: Perhaps testing framework should be reliant on one active deployment m
 
 Proposal: Code of Conduct goes to all members of the board, and if you are uncomfortable than contact Board members directly (and make sure email addresses of Board on the website). General agreement. Kirsta will draft the change to the Code of Conduct and circulate to the Board and then ICC via email. Goal is to have this wrapped and over by December 17th as there is a lot happening in the community and we need people to have a way to report in case they need to. 
 
-* Assigning a Chair for next year? (Changing Terms of Reference)
+* Assigning a Chair for next year? (Changing Terms of Reference) Terms of reference here: https://github.com/Islandora/islandora/wiki/Coordinating-Committee-Terms-of-Reference
+
+* Recognize points where agreement needs to be reached and call for 
+* Chair the meetings and confirm note-taker at the beginning of the meeting
+* Curate the agenda and confirm that it is up to date on the wiki two days before the meeting
+* Know the members and their email addresses so emails can be sent (onboarding piece)
+* If the chair can't attend, the chair is responsible for making a call for a substitute chair. 
+* The substitute chair takes on the responsibility of the chair for the meeting identified. 
+* Acts as a liaison to other groups and a representative of the ICC as defined in the governance doc and brings back agenda items from those meetings, and proactively forwards agenda items and updates to the other meetings as directed by the ICC. This means also ensuring that when items come up for discussion that require contextual information that the item appears on the relevant complimentary committee agenda with sufficient time to allow that group to review and discuss relevant context.
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
