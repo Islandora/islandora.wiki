@@ -34,9 +34,7 @@ Kirsta, Rosie, Bethany, Gabriela, Mirko, Amy, Ian (Chair)
  
 # Notes
 
-# Agenda
-
-* Debrief re: Open Meeting (recording is in YouTube) - not super well attended in the afternoon (26-28 in the morning and 14 in the afternoon). A few people stayed through to the end and we had a little bit of discussion and questions. Participant said he felt uncomfortable editing, and was guided through the process to feel more comfortable. Another person said he would like to contribute information regarding security to the documentation. 
+* Debrief re: Open Meeting (recording is in YouTube) - (26-28 in the morning and 14 in the afternoon). A few people stayed through to the end and we had a little bit of discussion and questions. Participant said he felt uncomfortable editing, and was guided through the process to feel more comfortable. Another person said he would like to contribute information regarding security to the documentation. 
 * Update re: Islandora Intern (can that person come to this meeting?) - Internship search progressing well and in the reference check phase for top candidate. Kirsta will invite the successful candidate to the ICC meetings so we can all meet them and decide how to work together).
 * Update re: Sprint progress - major planning document here: https://docs.google.com/document/d/1ekVh4ZppRrFnaGvpWhNk8QFHetXyo2jZFWwTr2tmk_0/edit#heading=h.fjii1bfgm95f  
 
