@@ -87,6 +87,8 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 * Migration Roundtable? Amy will coordinate
 https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit?usp=sharing 
 
+* New template should contain "Tor" and "parking lot" for open event ideas. Folder for official documentation for the group (KS can make)
+
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
