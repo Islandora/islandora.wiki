@@ -38,6 +38,8 @@ Kirsta, Rosie, Bethany, Gabriela, Mirko, Amy, Ian (Chair)
 * Update re: Islandora Intern (can that person come to this meeting?) - Internship search progressing well and in the reference check phase for top candidate. Kirsta will invite the successful candidate to the ICC meetings so we can all meet them and decide how to work together).
 * Update re: Sprint progress - major planning document here: https://docs.google.com/document/d/1ekVh4ZppRrFnaGvpWhNk8QFHetXyo2jZFWwTr2tmk_0/edit#heading=h.fjii1bfgm95f Deployment and testing challenges being worked through - compatibility with Drupal 8. Drush version too old (migrate tools problem).  Maybe not requiring migrate tools or having newer version of Drush. We need requirements but it's hard to say these to composer in a way that composer can understand. No documentation of overall requirements for versions and deployment methods. All implicit in the code and it may be good to make explicit. Agreed. 
 
+Proposal: Perhaps testing framework should be reliant on one active deployment method.
+
 * Schedule in the new year and for December (currently a meeting on the 31st?)
 * Code of Conduct change? Community@islandora.ca has become a shared account. Can we use codeofconduct@islandora.ca and to whom should it go (with whom as back-up)?
 * Assigning a Chair for next year? (Changing Terms of Reference)
