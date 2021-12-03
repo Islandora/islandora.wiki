@@ -84,6 +84,9 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 * January Islandora Open Meeting (next steps) - January 25th...ideas
 
 * Sprint update?
+* Migration Roundtable? Amy will coordinate
+https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit?usp=sharing 
+
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
