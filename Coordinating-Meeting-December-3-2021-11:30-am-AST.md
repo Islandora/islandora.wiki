@@ -32,6 +32,14 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 # Notes
 
+# Agenda
+
+* Debrief re: Open Meeting (recording is in YouTube) - not super well attended in the afternoon (26-28 in the morning and 14 in the afternoon). A few people stayed through to the end and we had a little bit of discussion and questions. Participant said he felt uncomfortable editing, and was guided through the process to feel more comfortable. Another person said he would like to contribute information regarding security to the documentation. 
+* Update re: Islandora Intern (can that person come to this meeting?)
+* Update re: Sprint progress
+* Schedule in the new year and for December (currently a meeting on the 31st?)
+* Code of Conduct change? Community@islandora.ca has become a shared account. Can we use codeofconduct@islandora.ca and to whom should it go (with whom as back-up)?
+* Assigning a Chair for next year? (Changing Terms of Reference)
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
