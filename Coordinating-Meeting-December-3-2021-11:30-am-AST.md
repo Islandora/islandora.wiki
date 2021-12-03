@@ -47,6 +47,8 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 
 * Assigning a Chair for next year? (Changing Terms of Reference) Terms of reference here: https://github.com/Islandora/islandora/wiki/Coordinating-Committee-Terms-of-Reference
 
+### Brainstorm on responsibilities
+
 * Recognize points where agreement needs to be reached and call for 
 * Chair the meetings and confirm note-taker at the beginning of the meeting
 * Curate the agenda and confirm that it is up to date on the wiki two days before the meeting
@@ -54,6 +56,20 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 * If the chair can't attend, the chair is responsible for making a call for a substitute chair. 
 * The substitute chair takes on the responsibility of the chair for the meeting identified. 
 * Acts as a liaison to other groups and a representative of the ICC as defined in the governance doc and brings back agenda items from those meetings, and proactively forwards agenda items and updates to the other meetings as directed by the ICC. This means also ensuring that when items come up for discussion that require contextual information that the item appears on the relevant complimentary committee agenda with sufficient time to allow that group to review and discuss relevant context.
+* Length of time for the chair: Minimum 6 months but 1 year preferred - need to add a description of the time commitment to the role.
+* Are there ways that people can share the role? (Co-chairs, or appointing fixed liaisons to other groups).
+
+
+### Brainstorm on process
+
+1. Nomination period
+1. Acceptance of a nomination
+1. Multiple people are nominated - voting or decision making process (by ICC)
+1. Recommendation made to board for Chair to be appointed
+1. Board appoints chair and manages onboarding (shares any access required as well as invitation to meeting)
+
+* Need to add a decision making process to the Terms of Reference?
+
 
 ## Next meeting Dec 17
 * Chair: Wei Xuan
