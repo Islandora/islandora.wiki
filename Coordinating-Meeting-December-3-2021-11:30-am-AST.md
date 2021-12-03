@@ -40,8 +40,11 @@ Kirsta, Rosie, Bethany, Gabriela, Mirko, Amy, Ian (Chair)
 
 Proposal: Perhaps testing framework should be reliant on one active deployment method so tests are automatically updated.
 
-* Schedule in the new year and for December (currently a meeting on the 31st?)
+* Schedule in the new year and for December (currently a meeting on the 31st?) - cancelled the 31st. 
 * Code of Conduct change? Community@islandora.ca has become a shared account. Can we use codeofconduct@islandora.ca and to whom should it go (with whom as back-up)?
+
+Proposal: Code of Conduct goes to all members of the board, and if you are uncomfortable than contact Board members directly (and make sure email addresses of Board on the website). General agreement. Kirsta will draft the change to the Code of Conduct and circulate to the Board and then ICC via email. Goal is to have this wrapped and over by December 17th as there is a lot happening in the community and we need people to have a way to report in case they need to. 
+
 * Assigning a Chair for next year? (Changing Terms of Reference)
 
 ## Next meeting Dec 17
