@@ -68,6 +68,8 @@ Proposal: Code of Conduct goes to all members of the board, and if you are uncom
 1. Recommendation made to board for Chair to be appointed
 1. Board appoints chair and manages onboarding (shares any access required as well as invitation to meeting)
 
+* Forced rotation 1.5 years. 
+
 * Need to add a decision making process to the Terms of Reference?
 
 
