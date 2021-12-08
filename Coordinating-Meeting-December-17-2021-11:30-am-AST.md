@@ -8,11 +8,8 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 
 # Agenda
  
- 
-## Old Business
- 
-            
-## New Business
+* [Revised Terms of Reference](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
+* [Revised Code of Conduct](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
 
 
 ## Interest Group Updates
