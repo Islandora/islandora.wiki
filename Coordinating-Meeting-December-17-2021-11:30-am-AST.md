@@ -18,18 +18,13 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
 * **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
-   
-## Islandora 2.0
  
 ## Islandora Events
+
+* January Open Meeting Agenda
 
 
 ## Round Table
 
  
 # Notes
-
-
-## Next meeting December 31
-* Chair: Mirko Hanke
-* Notes: Brandon Weigel
