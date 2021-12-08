@@ -10,6 +10,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 * [Revised Terms of Reference](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
 * [Revised Code of Conduct](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
+* [Template for meetings in 2022?](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
 
 
 ## Interest Group Updates
@@ -22,9 +23,6 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
 ## Islandora Events
 
 * January Open Meeting Agenda
-
-
-## Round Table
 
  
 # Notes
