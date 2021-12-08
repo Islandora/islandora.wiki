@@ -1,7 +1,5 @@
 # Coordinating Committee
 
-- [Meeting Agenda Template]
-
 - [January 15](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-January-15-2021-11:30-am-AST)
 - [January 29](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-January-29-2021-11:30-am-AST)
 - [February 12](https://github.com/Islandora/islandora/wiki/Coordinating-Meeting-February-12-2021-11:30-am-AST)
