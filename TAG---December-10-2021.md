@@ -45,7 +45,7 @@ Zoom link: TBD
   - Are we an ad-hoc group now? It seems unclear.
   - It may be hard to find a Chair.
   - If everyone is on TAG... is nobody on TAG? Is it something that we can put on a CV? 
-  - This groups needs to meet again, to discuss how to get to a chair and bring a proposal to the Tech/Committers.
+  - This groups needs to meet again, to discuss how to get to a chair and bring a proposal to the Tech/Committers. [next wednesday]
 
 * Statement on Drupal 8
-  - 
+  - Drafting here: https://docs.google.com/document/d/1vNhGkjMKTUSlSmSc59McG2SgrIuqoVkP4vXWvA8FaZs/edit
