@@ -38,3 +38,4 @@
 - April 30
 - [August 27](https://github.com/Islandora/islandora/wiki/TAG---August-27-2021)
 - [December 10](https://github.com/Islandora/islandora/wiki/TAG---December-10-2021)
+- [December 15](https://github.com/Islandora/islandora/wiki/TAG---December-15,-2021)
