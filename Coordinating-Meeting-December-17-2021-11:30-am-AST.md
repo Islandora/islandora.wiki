@@ -22,7 +22,7 @@ Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv
  
 ## Islandora Events
 
-* January Open Meeting Agenda
+* [January Open Meeting Agenda](https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit)
 
  
 # Notes
