@@ -14,6 +14,11 @@
 * [Template for meetings in 2022](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
 
 ## Interest Group Updates
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Bryan or Don)
+* **ISLE Interest Group** (Danny or Bryan)
+* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
  
 ## Islandora Events
 
