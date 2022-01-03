@@ -3,7 +3,9 @@
 
 Per: [Schedule](https://docs.google.com/a/islandora.ca/document/d/1htjJ_HjZ9r8iv3oIGJ2vdAJwtd4-YAaIRoocvZhcIjM/edit#heading=h.yky9repqlqyb)
  
-## Attending: Kirsta Stapelfeldt, Rosie Le Faive, Mike Kemezis, Amy Blau, Bethany Seeger
+## Attending: 
+
+Kirsta Stapelfeldt, Rosie Le Faive, Mike Kemezis, Amy Blau, Bethany Seeger
  
 
 # Agenda
