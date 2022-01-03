@@ -13,6 +13,11 @@
 * Use topics roster spreadsheet to populate agenda items
 
 ## Interest Group Updates
+
+* **Metadata IG** (Rosie)
+* **IR interest group** (Bryan or Don)
+* **ISLE Interest Group** (Danny or Bryan)
+* **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
  
 ## Islandora Events
 
