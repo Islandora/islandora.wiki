@@ -1,2 +1,6 @@
-Coordinating Committee
-Technical Advisory Group
+# Coordinating Committee
+
+* [Meeting Template]
+
+
+# Technical Advisory Group
