@@ -21,6 +21,8 @@
 * **IR interest group** (Bryan or Don)
 * **ISLE Interest Group** (Danny or Bryan)
 * **Documentation Interest Group** (Amy/Yamil, Melissa, or Mirko)
+    * Q: Meeting space, manage Zoom rooms?
+    * Q: Identify code changes/PRs that require new/updated documentation?
  
 ## Islandora Events
 
