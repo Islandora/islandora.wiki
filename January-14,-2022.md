@@ -51,6 +51,6 @@ Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Betha
 * [Revised Terms of Reference for feedback and finalizing](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
 * [Revised Code of Conduct for feedback and finalizing](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
 * [Template for meetings in 2022](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
-* Proposing Google Meet as a replacement for Zoom: https://docs.google.com/document/d/1GkB2zb16th8mA4Cv1ihir2NPA_8_epeKDwtQ18r6sa4/edit?usp=sharing 
+* Discussing [Google Meet as a replacement for Zoom](https://docs.google.com/document/d/1GkB2zb16th8mA4Cv1ihir2NPA_8_epeKDwtQ18r6sa4/edit?usp=sharing) 
 
 
