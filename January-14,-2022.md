@@ -34,6 +34,8 @@ Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Betha
 
 * Kirsta and Isabella will promote open meeting early next week, schedule monthly meetings with TAG (coordinate with Bethany), and move the meeting back to 10:30 (and make next meeting agenda)
 * Amy will carry forward the meeting planning, reaching out to others as necessary to finish coordination.
+* Everybody to review the Terms of Reference and Code of Conduct documents so we can finalize next time. 
+* Put comments and questions on Isabella's document re: meeting platforms so we can move the research forward addressing the particular concerns we have. 
 
  
 # Notes
@@ -51,6 +53,6 @@ Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Betha
 * [Revised Terms of Reference for feedback and finalizing](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
 * [Revised Code of Conduct for feedback and finalizing](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
 * [Template for meetings in 2022](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
-* Discussing [Google Meet as a replacement for Zoom](https://docs.google.com/document/d/1GkB2zb16th8mA4Cv1ihir2NPA_8_epeKDwtQ18r6sa4/edit?usp=sharing) 
+* Discussing [Replacing meeting system](https://docs.google.com/document/d/1GkB2zb16th8mA4Cv1ihir2NPA_8_epeKDwtQ18r6sa4/edit?usp=sharing) For now, meeting coordinators should directly change the meeting invites with whatever meeting system works best for them (and they can request the Islandora Foundation Zoom credentials if they want).
 
 
