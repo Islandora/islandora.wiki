@@ -37,3 +37,6 @@ Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Betha
 * Went through the active list of participants to see who we knew. 
 * Discussed and took notes about the January open meeting. How to manage migration panel and move forward. An open discussion about who should be included and invited, and the best way to shape this session. Amy Blau will reach out to people and ask questions. 
 * Kirsta and Isabella will move the meeting a half hour later (move back to 10:30 start time and communicate accordingly). Also follow up with institutions that don't have representatives. 
+* Thanks to Mike and Bethany! Discussed transition to new members. 
+* [TAG Definition](https://docs.google.com/document/d/13lq1kn7yV3h3DhrcBuryqwm7FJML44ccwhDY7EhsY5U/edit?usp=sharing) <-- discussed new direction of TAG.
+
