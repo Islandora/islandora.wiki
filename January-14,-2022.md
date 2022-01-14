@@ -14,6 +14,7 @@
 * [Revised Code of Conduct for feedback and finalizing](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
 * [Template for meetings in 2022](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
 * Proposing Google Meet
+* [TAG Definition](https://docs.google.com/document/d/13lq1kn7yV3h3DhrcBuryqwm7FJML44ccwhDY7EhsY5U/edit?usp=sharing)
 
 ## Interest Group Updates
 
