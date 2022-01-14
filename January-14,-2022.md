@@ -5,11 +5,12 @@
  
 ## Attending: 
 
-Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel
+Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Rami Sharkey
 
 # Agenda
 
 * Welcome Isabella! 
+* [January Open Meeting](https://docs.google.com/document/d/1xVYPJntsofu8LitlszEnRxFoMbZ7xMxWphFECXvxEnw/edit)
 * [Revised Terms of Reference for feedback and finalizing](https://docs.google.com/document/d/10esZuijNKsb2KKvt3d96mzRpMGrb8aHY16dzONnPwFg/edit?usp=sharing)
 * [Revised Code of Conduct for feedback and finalizing](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
 * [Template for meetings in 2022](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
@@ -32,3 +33,6 @@ Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel
 ## Action Items
  
 # Notes
+
+* Went through the active list of participants to see who we knew. 
+* Discussed and took notes about the January open meeting. How to manage migration panel. 
