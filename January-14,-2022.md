@@ -5,7 +5,7 @@
  
 ## Attending: 
 
-[please add attendees]
+Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel
 
 # Agenda
 
