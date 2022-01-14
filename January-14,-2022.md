@@ -5,7 +5,7 @@
  
 ## Attending: 
 
-Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Rami Sharkey
+Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Bethany
 
 # Agenda
 
