@@ -35,4 +35,4 @@ Isabella, Mirko (Chair), Kirsta (Notes), Drew, Amy, Wei, Rebel, Ian, Mike, Betha
 # Notes
 
 * Went through the active list of participants to see who we knew. 
-* Discussed and took notes about the January open meeting. How to manage migration panel. 
+* Discussed and took notes about the January open meeting. How to manage migration panel and move forward. An open discussion about who should be included and invited, and the best way to shape this session. Amy Blau will reach out to people and ask questions. 
