@@ -29,3 +29,5 @@
 
 
 # Technical Advisory Group
+
+* [[February 9, 2022]]
