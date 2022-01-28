@@ -30,14 +30,14 @@ Kirsta (Chair), Mirko, Amy, Brandon, Drew, Greg, Ian, Rebel, Rosie, Isabella (no
 
 ## Action Items
 * Recording of January open meeting migration panel to be uploaded first unlisted and shared on slack (Isabella)
-* Reminders for ICC meetings to be set up via Slackbot and include link to minutes
+* Reminders for ICC meetings to be set up via Slackbot and include link to minutes (Isabella)
  
 # Notes
 * Revised terms of reference for feedback reviewed
-** LSAP procedure is the process by which repositories become a part of the Islandora Github repository
-** Islandora Ambassadors are envisioned as contributors who are non-committers: the distinction between these roles needs to be outlined further (ex. abilities to squash and merge are for committers)
-** Onboarding strategy for ICC members must be developed to describe things like how to add an agenda item, relevant slack channels, etc.
-** Community members should also be able to add agenda items
+    * LSAP procedure is the process by which repositories become a part of the Islandora Github repository
+    * Islandora Ambassadors are envisioned as contributors who are non-committers: the distinction between these roles needs to be outlined further (ex. abilities to squash and merge are for committers)
+    * Onboarding strategy for ICC members must be developed to describe things like how to add an agenda item, relevant slack channels, etc.
+    * Community members should also be able to add agenda items
 
 
 ## Agenda Items Next Meeting
