@@ -38,8 +38,10 @@ Kirsta (Chair), Mirko, Amy, Brandon, Drew, Greg, Ian, Rebel, Rosie, Isabella (no
     * Islandora Ambassadors are envisioned as contributors who are non-committers: the distinction between these roles needs to be outlined further (ex. abilities to squash and merge are for committers)
     * Onboarding strategy for ICC members must be developed to describe things like how to add an agenda item, relevant slack channels, etc.
     * Community members should also be able to add agenda items
-
+* February AGM
+    * Migration from Islandora 7 remains important topic - what kind of session would be most useful? Tutorial, panel, workshop, etc.
 
 ## Agenda Items Next Meeting
-
+* Items can be added to the agenda for these meetings, but mechanism/protocol needs to be developed to implement their discussion
+* Onboarding for Chair
 
