@@ -12,7 +12,7 @@
 * [Revised Code of Conduct for feedback and finalizing](https://docs.google.com/document/d/1VxyZyIFWDurlIricfDrlzvZ0F_69RPvdELA7i0HEKK4/edit?usp=sharing)
 * [Template for meetings in 2022](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
 * Discussing [Replacing meeting system](https://docs.google.com/document/d/1GkB2zb16th8mA4Cv1ihir2NPA_8_epeKDwtQ18r6sa4/edit?usp=sharing)
-* Roadmap for website
+* Probably for next time: Roadmap for website, and [Islandora Ambassadors program](https://docs.google.com/document/d/15ghhATpxNBt_Vs1bRhvTTVFEzBJmNce3DpBOgugmU_g/edit?usp=sharing)
 
 ## Interest Group Updates
 
