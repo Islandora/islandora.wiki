@@ -12,5 +12,6 @@ Zoom link: TBD
 
 ## New Business
 - Shipping with old code vs Updating islandora sandbox's composer.lock file
+- Roadmap discussion from Tech Call (https://docs.google.com/document/d/16uYNdfAmhxfxw5tU12UfZLmRn3_NNFEQRemcgLhhHG8/edit#)
 
 # Minutes
