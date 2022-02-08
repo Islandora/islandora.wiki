@@ -1,6 +1,6 @@
 # Coordinating Committee
 
-* [Meeting Template](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
+* [ICC Meeting Template](https://github.com/Islandora/islandora/wiki/Meeting-Agenda-Template)
 * [[January 14, 2022]]
 * [[January 28, 2022]]
 * [[February 11, 2022]]
