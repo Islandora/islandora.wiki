@@ -1,4 +1,4 @@
-Zoom link: TBD
+Zoom link: https://us02web.zoom.us/j/968367412
 
 # Attending
 
