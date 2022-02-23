@@ -20,7 +20,7 @@
  
 ## Islandora Events
 * Next Open Meeting March 29
-* other event planning?
+* How involved do you want to be in a hybrid Islandora conference in August 2022 (respond to Kirsta's email?)
 
 ## Action Items
  
