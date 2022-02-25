@@ -2,12 +2,8 @@
 * Topics Roster [L10 Document](https://docs.google.com/spreadsheets/d/1_1Qpd1pF42CxCSFniW-ZysHzi4yVePvQ2I4gZzbaLKE/edit#gid=69632518)
 * [Islandora Coordinating Committee Google Drive Folder](https://drive.google.com/drive/folders/17zssKTB3EAcrIfaBJLBBZ9Of0mRUTUnt?usp=sharing) 
 
-## Chair:
-## Notes:
- 
 ## Attending: 
-
-[please add attendees]
+* Mirko (Chair), Amy, Greg, Rosie, Drew, Rebel, Isabella (notes)
 
 # Agenda
  
@@ -26,6 +22,10 @@
 * How involved do you want to be in a hybrid Islandora conference in August 2022 (respond to Kirsta's email?)
 
 ## Action Items
+* Code of Conduct proposed revisions and comments on doc 
+* Amy to create a feedback form for the community to see what other topics Open Meetings should address
+* March Open Meeting planning
+* Zoom statistics 
  
 # Notes
 * February Open Meeting
