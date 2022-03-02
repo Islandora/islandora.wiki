@@ -1,3 +1,5 @@
+## We are the process of migrating all information from this wiki to https://github.com/Islandora/islandora-community/wiki 
+
 ## Welcome to the Islandora wiki!
 
 ### Resources 
