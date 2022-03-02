@@ -5,7 +5,7 @@
 * [[January 28, 2022]]
 * [[February 11, 2022]]
 * [[February 25, 2022]]
-* [[March 11, 2022]]
+* [[March 11, 2022]] - Same date as AGM
 * [[March 25, 2022]]
 * [[April 8, 2022]]
 * [[April 22, 2022]]
