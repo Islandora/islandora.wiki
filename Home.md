@@ -2,15 +2,7 @@
 
 ## Welcome to the Islandora wiki!
 
-### Resources 
-Islandora Mailing List:  
-http://groups.google.com/group/islandora  
-Islandora Development Mailing List:  
-http://groups.google.com/group/islandora-dev  
-Islandora Homepage:  
-http://islandora.ca  
-Islandora Legacy (7) User Documentation Wiki  
-https://wiki.duraspace.org/display/ISLANDORA/Islandora
+Documentation for developers is available here, as well as archives for the meeting minutes of the Technical Advisory Group, Islandora Coordinating Committee, and Committers Calls for Islandora Legacy(7.x).
 
 ***
 
@@ -46,12 +38,6 @@ https://wiki.duraspace.org/display/ISLANDORA/Islandora
 
 - [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
 
-*** 
-
-### Islandora Tech calls
-
-- Islandora Tech Call agendas and notes are in the [Islandora documentation wiki](https://github.com/Islandora/documentation/wiki) (a separate repository).
-
 ***
 
 ### Meetings: Coordinating Committee, Technical Advisory Group
@@ -77,5 +63,3 @@ To suggest an agenda item, please contact community@islandora.ca
 * [Islandora Legacy 7.x-1.4 Meetings](https://github.com/Islandora/islandora/wiki/7x14-Meetings)
 * [Release Roles](https://github.com/Islandora/islandora/wiki/Release-Team-Roles)
 * [How To Audit, Document, or Test an Islandora Release](https://github.com/Islandora/islandora/wiki/How-To-Audit,-Document,-or-Test-an-Islandora-Release) 
-
-To see all of the current pages on this wiki, it's best to click the pages link above, as this may not be current.
