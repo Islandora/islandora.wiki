@@ -40,9 +40,9 @@ Documentation for developers is available here, as well as archives for the meet
 
 ***
 
-### Meetings: Coordinating Committee, Technical Advisory Group
+### ⚠️ ARCHIVED Meeting Minutes: Coordinating Committee, Technical Advisory Group
 
-To suggest an agenda item, please contact community@islandora.ca
+#### ⚠️ ARCHIVED Coordinating Committee, Technical Advisory Group Meeting Minutes
 
 * [2012 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2012)
 * [2013 Meetings](https://github.com/Islandora/islandora/wiki/Roadmap-Meetings-2013)
