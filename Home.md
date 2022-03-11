@@ -34,12 +34,6 @@ Documentation for developers is available here, as well as archives for the meet
 
 ***
 
-### Committers' Calls for Islandora Legacy(7.x)
-
-- [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
-
-***
-
 ### ⚠️ ARCHIVED Meeting Minutes: Coordinating Committee, Technical Advisory Group
 
 #### ⚠️ ARCHIVED Coordinating Committee, Technical Advisory Group Meeting Minutes
@@ -55,6 +49,11 @@ Documentation for developers is available here, as well as archives for the meet
 * [2020 Meetings](https://github.com/Islandora/islandora/wiki/2020-Meetings)
 * [2021 Meetings](https://github.com/Islandora/islandora/wiki/2021-Meetings)
 * [2022 Meetings](https://github.com/Islandora/islandora/wiki/2022-Meetings)
+
+
+#### ⚠️ ARCHIVED Committers' Calls for Islandora Legacy(7.x)
+
+- [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
 
 ***
 
