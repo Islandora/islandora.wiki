@@ -77,6 +77,7 @@ The Islandora community has generated a wide range of wonderful tools and additi
 | David Keiser-Clark   | Williams College                                         | :+1:         | :-1:         |
 | Aaron Krebeck        | WRLC                                                     | :+1:         | :-1:         |
 | Vlastimil Krejčíř    |                                                          | :+1:         | :-1:         |
+| Thomas Misilo        |                                                          | :+1:         | :-1:         |
 | Danny Lamb           | Islandora Foundation                                     | :+1:         | :+1:         |
 | Rosemary Lefaive     | UPEI                                                     | :+1:         | :+1:         |
 | Gail Lewis           | FLVC                                                     | :+1:         | :-1:         |
