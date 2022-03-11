@@ -55,10 +55,14 @@ Documentation for developers is available here, as well as archives for the meet
 
 - [Committers call agendas & notes](https://github.com/Islandora/islandora/wiki/Islandora-7.x-Committers-Calls)
 
+
+#### ⚠️ ARCHIVED Islandora Legacy 7.x-1.4 Meetings
+
+- [Islandora Legacy 7.x-1.4 Meetings](https://github.com/Islandora/islandora/wiki/7x14-Meetings)
+
 ***
 
 ### Releases
 
-* [Islandora Legacy 7.x-1.4 Meetings](https://github.com/Islandora/islandora/wiki/7x14-Meetings)
 * [Release Roles](https://github.com/Islandora/islandora/wiki/Release-Team-Roles)
 * [How To Audit, Document, or Test an Islandora Release](https://github.com/Islandora/islandora/wiki/How-To-Audit,-Document,-or-Test-an-Islandora-Release) 
