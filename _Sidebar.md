@@ -1,0 +1,1 @@
+This wiki is an archive for past meeting notes. For current minutes as well as onboarding materials, click [here](https://github.com/Islandora/islandora-community/wiki).
