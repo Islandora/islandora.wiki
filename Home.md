@@ -1,8 +1,8 @@
-## We are the process of migrating all information from this wiki to https://github.com/Islandora/islandora-community/wiki 
-
 ## Welcome to the Islandora wiki!
 
-Documentation for developers is available here, as well as archives for the meeting minutes of the Technical Advisory Group, Islandora Coordinating Committee, and Committers Calls for Islandora Legacy(7.x).
+This wiki contains the archives of meeting minutes for the Technical Advisory Group, Islandora Coordinating Committee, and Committers Calls for Islandora Legacy(7.x). Additionally, some archived documentation for developers is available here.
+
+To find **current information and current meeting minutes**, please **visit the** [**islandora-community wiki**](https://github.com/Islandora/islandora-community/wiki)!
 
 ***
 
