@@ -6,39 +6,6 @@ Documentation for developers is available here, as well as archives for the meet
 
 ***
 
-### Documentation for developers
-#### Administrative
-- [[Contributor License Agreements]]
-- [[Islandora Committers]]
-- [[Islandora Committers Workflow]]
-- [[Git guidelines and best practices]]
-
-#### Islandora Code
-- [[Working With Fedora Objects Programmatically Via Tuque]]
-- [[Creating and Working With XML Forms]]
-- [[Programming Solution Packs]]
-- [[Working with Drupal Rules]]
-- [[Render Arrays in Islandora]]
-
-#### Coding Best Practices
-- [[Developing Tests for Islandora Modules]]
-- [[Coding Standards]]  
-- [[Installing and configuring codesniffer]] 
-- [[How Islandora Code Gets Made]]   
-- [[Windows support]]
-
-#### Reference
-- [[LoC transforms]]
-- [[SPARQL-and-ITQL]]
-- [[Content Models]]
-
-### Releases
-
-* [Release Roles](https://github.com/Islandora/islandora/wiki/Release-Team-Roles)
-* [How To Audit, Document, or Test an Islandora Release](https://github.com/Islandora/islandora/wiki/How-To-Audit,-Document,-or-Test-an-Islandora-Release) 
-
-***
-
 ### ⚠️ ARCHIVED Meeting Minutes: Coordinating Committee, Technical Advisory Group
 
 #### ⚠️ ARCHIVED Coordinating Committee, Technical Advisory Group Meeting Minutes
